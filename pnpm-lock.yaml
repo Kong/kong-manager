@@ -31,7 +31,7 @@ importers:
         version: 3.18.10(@kong-ui-public/entities-shared@3.73.9(e78d5e89f0be3a83db215cdbcb640699))(@kong-ui-public/i18n@2.5.1(typescript@5.9.3)(vue@3.5.46(typescript@5.9.3)))(@kong/icons@1.65.0(vue@3.5.46(typescript@5.9.3)))(@kong/kongponents@9.66.19(vue-router@5.4.0(@vue/compiler-sfc@3.5.46)(esbuild@0.27.2)(pinia@4.1.0(@vue/devtools-api@8.2.1)(typescript@5.9.3)(vue@3.5.46(typescript@5.9.3)))(rolldown@1.2.19)(rollup@4.52.5)(vite@8.3.8(@types/node@20.4.2)(esbuild@0.27.2)(sass@1.80.3)(terser@5.51.4)(yaml@2.9.0))(vue@3.5.46(typescript@5.9.3)))(vue@3.5.46(typescript@5.9.3)))(axios@1.21.1)(vue-router@5.4.0(@vue/compiler-sfc@3.5.46)(esbuild@0.27.2)(pinia@4.1.0(@vue/devtools-api@8.2.1)(typescript@5.9.3)(vue@3.5.46(typescript@5.9.3)))(rolldown@1.2.19)(rollup@4.52.5)(vite@8.3.8(@types/node@20.4.2)(esbuild@0.27.2)(sass@1.80.3)(terser@5.51.4)(yaml@2.9.0))(vue@3.5.46(typescript@5.9.3)))(vue@3.5.46(typescript@5.9.3))
       '@kong-ui-public/entities-plugins':
         specifier: 10.4.2
-        version: 10.4.2(2c3ac8f40a1f458f1de31544c8b9505a)
+        version: 10.4.2(18e999ffcd32a4b9338b17347362ab80)
       '@kong-ui-public/entities-plugins-metadata':
         specifier: ^1.19.0
         version: 1.19.0
@@ -100,8 +100,8 @@ importers:
         specifier: ^2.0.3
         version: 2.0.3(stylelint@16.9.0(typescript@5.9.3))
       '@playwright/test':
-        specifier: ^1.64.1
-        version: 1.64.1
+        specifier: ^1.65.0
+        version: 1.65.0
       '@types/lodash-es':
         specifier: ^4.17.12
         version: 4.17.12
@@ -178,8 +178,8 @@ importers:
   tests/playwright:
     devDependencies:
       '@playwright/test':
-        specifier: 1.64.1
-        version: 1.64.1
+        specifier: 1.65.0
+        version: 1.65.0
       axios:
         specifier: ^1.21.1
         version: 1.21.1
@@ -1068,8 +1068,8 @@ packages:
     resolution: {integrity: sha512-QNqXyfVS2wm9hweSYD2O7F0G06uurj9kZ96TRQE5Y9hU7+tgdZwIkbAKc5Ocy1HxEY2kuDQa6cQ1WRs/O5LFKA==}
     engines: {node: ^12.20.0 || ^14.18.0 || >=16.0.0}
 
-  '@playwright/test@1.64.1':
-    resolution: {integrity: sha512-IaYGml/nSOiZWROfPtuIL7neuu9qDOZ3TNvNljUIrhDMxiGTgPjzj/g9p9RxpS2tSepPDRY+UwAaEeiKtUvIAg==}
+  '@playwright/test@1.65.0':
+    resolution: {integrity: sha512-iGURLGuKDLakSEl7Pgfv8h7f+XLT+V861Wfhz0zlEl5nyFuKUopdkFBPKqTllTUp06aOwPuH8iuUEb3yp3MpbQ==}
     engines: {node: '>=20'}
     hasBin: true
 
@@ -1503,6 +1503,7 @@ packages:
 
   '@vue-flow/core@1.48.1':
     resolution: {integrity: sha512-3IxaMBLvWRbznZ4CuK0kVhp4Y4lCDQx9nhi48Swp6PwPw29KNhmiKd2kaBogYeWjGLb/tLjlE9V0s3jEmKCYWw==}
+    deprecated: This package moved to a new home. Please use @xyflow/vue from now on https://vueflow.dev/learn/troubleshooting/migrate-to-v2
     peerDependencies:
       vue: ^3.3.0
 
@@ -3141,13 +3142,13 @@ packages:
   pkg-types@2.3.0:
     resolution: {integrity: sha512-SIqCzDRg0s9npO5XQ3tNZioRY1uK06lA41ynBC1YmFTmnY6FjUjVt6s4LoADmwoig1qqD0oK8h1p/8mlMx8Oig==}
 
-  playwright-core@1.64.1:
-    resolution: {integrity: sha512-BC4s8y6SEVA6Q1rSxZTto8hI1KUI3xXlHGZgvGqP4IqPdI/a6FX9H29IDNz7vKo9l21b6LfYosScPL6M3xxyDQ==}
+  playwright-core@1.65.0:
+    resolution: {integrity: sha512-vNSKgH6YqtN7cdT/L334zo0a+YwkrpicyrHJlWWPIm/Q+Nn2SWInil01oT0mbu96U4GgoRtCYQD9CzJQgju+lA==}
     engines: {node: '>=20'}
     hasBin: true
 
-  playwright@1.64.1:
-    resolution: {integrity: sha512-HCrVhHr5QQuwYoswEUGTb7gGp522yflbv/ST8nF4sFWGuLjQCt17Q/EubpGGSNKYn1tsTCPZxqHhHCfVURu7UA==}
+  playwright@1.65.0:
+    resolution: {integrity: sha512-F3AMWcR44qMBt4kq+6Kb6mX7bjGXshktKFOPULd7reED6ZJWevjbNRqysP7q+AATE9kdPEZBibex1BYsvpVoeA==}
     engines: {node: '>=20'}
     hasBin: true
 
@@ -4302,7 +4303,7 @@ snapshots:
 
   '@kong-ui-public/entities-plugins-metadata@1.19.0': {}
 
-  '@kong-ui-public/entities-plugins@10.4.2(2c3ac8f40a1f458f1de31544c8b9505a)':
+  '@kong-ui-public/entities-plugins@10.4.2(18e999ffcd32a4b9338b17347362ab80)':
     dependencies:
       '@kong-ui-public/entities-consumer-groups': 4.9.11(@kong-ui-public/entities-shared@3.73.9(e78d5e89f0be3a83db215cdbcb640699))(@kong-ui-public/i18n@2.5.1(typescript@5.9.3)(vue@3.5.46(typescript@5.9.3)))(@kong/icons@1.65.0(vue@3.5.46(typescript@5.9.3)))(@kong/kongponents@9.66.19(vue-router@5.4.0(@vue/compiler-sfc@3.5.46)(esbuild@0.27.2)(pinia@4.1.0(@vue/devtools-api@8.2.1)(typescript@5.9.3)(vue@3.5.46(typescript@5.9.3)))(rolldown@1.2.19)(rollup@4.52.5)(vite@8.3.8(@types/node@20.4.2)(esbuild@0.27.2)(sass@1.80.3)(terser@5.51.4)(yaml@2.9.0))(vue@3.5.46(typescript@5.9.3)))(vue@3.5.46(typescript@5.9.3)))(axios@1.21.1)(vue-router@5.4.0(@vue/compiler-sfc@3.5.46)(esbuild@0.27.2)(pinia@4.1.0(@vue/devtools-api@8.2.1)(typescript@5.9.3)(vue@3.5.46(typescript@5.9.3)))(rolldown@1.2.19)(rollup@4.52.5)(vite@8.3.8(@types/node@20.4.2)(esbuild@0.27.2)(sass@1.80.3)(terser@5.51.4)(yaml@2.9.0))(vue@3.5.46(typescript@5.9.3)))(vue@3.5.46(typescript@5.9.3))
       '@kong-ui-public/entities-consumers': 4.10.10(@kong-ui-public/entities-shared@3.73.9(e78d5e89f0be3a83db215cdbcb640699))(@kong-ui-public/i18n@2.5.1(typescript@5.9.3)(vue@3.5.46(typescript@5.9.3)))(@kong/icons@1.65.0(vue@3.5.46(typescript@5.9.3)))(@kong/kongponents@9.66.19(vue-router@5.4.0(@vue/compiler-sfc@3.5.46)(esbuild@0.27.2)(pinia@4.1.0(@vue/devtools-api@8.2.1)(typescript@5.9.3)(vue@3.5.46(typescript@5.9.3)))(rolldown@1.2.19)(rollup@4.52.5)(vite@8.3.8(@types/node@20.4.2)(esbuild@0.27.2)(sass@1.80.3)(terser@5.51.4)(yaml@2.9.0))(vue@3.5.46(typescript@5.9.3)))(vue@3.5.46(typescript@5.9.3)))(axios@1.21.1)(vue-router@5.4.0(@vue/compiler-sfc@3.5.46)(esbuild@0.27.2)(pinia@4.1.0(@vue/devtools-api@8.2.1)(typescript@5.9.3)(vue@3.5.46(typescript@5.9.3)))(rolldown@1.2.19)(rollup@4.52.5)(vite@8.3.8(@types/node@20.4.2)(esbuild@0.27.2)(sass@1.80.3)(terser@5.51.4)(yaml@2.9.0))(vue@3.5.46(typescript@5.9.3)))(vue@3.5.46(typescript@5.9.3))
@@ -4314,7 +4315,7 @@ snapshots:
       '@kong-ui-public/entities-shared': 3.73.9(e78d5e89f0be3a83db215cdbcb640699)
       '@kong-ui-public/entities-vaults': 4.20.10(20f47d4ed0d8ee9a3a7b1e0cc87349c9)
       '@kong-ui-public/forms': 4.36.24(b1452cdee92a6801d8ceb44cdc11f971)
-      '@kong-ui-public/freeform': 0.8.3(6ed51ed054cfb010fa6eacbec2e60e7c)
+      '@kong-ui-public/freeform': 0.8.3(cdffadfef147f527067386868a5b7e19)
       '@kong-ui-public/i18n': 2.5.1(typescript@5.9.3)(vue@3.5.46(typescript@5.9.3))
       '@kong-ui-public/misc-widgets': 2.7.10(@kong-ui-public/i18n@2.5.1(typescript@5.9.3)(vue@3.5.46(typescript@5.9.3)))(@kong/icons@1.65.0(vue@3.5.46(typescript@5.9.3)))(@kong/kongponents@9.66.19(vue-router@5.4.0(@vue/compiler-sfc@3.5.46)(esbuild@0.27.2)(pinia@4.1.0(@vue/devtools-api@8.2.1)(typescript@5.9.3)(vue@3.5.46(typescript@5.9.3)))(rolldown@1.2.19)(rollup@4.52.5)(vite@8.3.8(@types/node@20.4.2)(esbuild@0.27.2)(sass@1.80.3)(terser@5.51.4)(yaml@2.9.0))(vue@3.5.46(typescript@5.9.3)))(vue@3.5.46(typescript@5.9.3)))(vue@3.5.46(typescript@5.9.3))
       '@kong-ui-public/monaco-editor': 0.28.4(@kong-ui-public/i18n@2.5.1(typescript@5.9.3)(vue@3.5.46(typescript@5.9.3)))(@kong/icons@1.65.0(vue@3.5.46(typescript@5.9.3)))(@kong/kongponents@9.66.19(vue-router@5.4.0(@vue/compiler-sfc@3.5.46)(esbuild@0.27.2)(pinia@4.1.0(@vue/devtools-api@8.2.1)(typescript@5.9.3)(vue@3.5.46(typescript@5.9.3)))(rolldown@1.2.19)(rollup@4.52.5)(vite@8.3.8(@types/node@20.4.2)(esbuild@0.27.2)(sass@1.80.3)(terser@5.51.4)(yaml@2.9.0))(vue@3.5.46(typescript@5.9.3)))(vue@3.5.46(typescript@5.9.3)))(@shikijs/monaco@4.5.0)(monaco-editor@0.52.2)(shiki@4.6.0)(vue@3.5.46(typescript@5.9.3))(zod@4.1.4)
@@ -4338,7 +4339,7 @@ snapshots:
       vue-router: 5.4.0(@vue/compiler-sfc@3.5.46)(esbuild@0.27.2)(pinia@4.1.0(@vue/devtools-api@8.2.1)(typescript@5.9.3)(vue@3.5.46(typescript@5.9.3)))(rolldown@1.2.19)(rollup@4.52.5)(vite@8.3.8(@types/node@20.4.2)(esbuild@0.27.2)(sass@1.80.3)(terser@5.51.4)(yaml@2.9.0))(vue@3.5.46(typescript@5.9.3))
       zod: 4.1.4
     optionalDependencies:
-      '@playwright/test': 1.64.1
+      '@playwright/test': 1.65.0
     transitivePeerDependencies:
       - '@kong/design-tokens'
       - '@peculiar/asn1-schema'
@@ -4457,7 +4458,7 @@ snapshots:
       lodash-es: 4.18.1
       vue: 3.5.46(typescript@5.9.3)
 
-  '@kong-ui-public/freeform@0.8.3(6ed51ed054cfb010fa6eacbec2e60e7c)':
+  '@kong-ui-public/freeform@0.8.3(cdffadfef147f527067386868a5b7e19)':
     dependencies:
       '@kong-ui-public/forms': 4.36.24(b1452cdee92a6801d8ceb44cdc11f971)
       '@kong-ui-public/i18n': 2.5.1(typescript@5.9.3)(vue@3.5.46(typescript@5.9.3))
@@ -4472,7 +4473,7 @@ snapshots:
       marked: 18.1.1
       vue: 3.5.46(typescript@5.9.3)
     optionalDependencies:
-      '@playwright/test': 1.64.1
+      '@playwright/test': 1.65.0
 
   '@kong-ui-public/i18n@2.5.1(typescript@5.9.3)(vue@3.5.46(typescript@5.9.3))':
     dependencies:
@@ -4763,9 +4764,9 @@ snapshots:
 
   '@pkgr/core@0.2.9': {}
 
-  '@playwright/test@1.64.1':
+  '@playwright/test@1.65.0':
     dependencies:
-      playwright: 1.64.1
+      playwright: 1.65.0
 
   '@popperjs/core@2.11.8': {}
 
@@ -6787,11 +6788,11 @@ snapshots:
       exsolve: 1.0.8
       pathe: 2.0.3
 
-  playwright-core@1.64.1: {}
+  playwright-core@1.65.0: {}
 
-  playwright@1.64.1:
+  playwright@1.65.0:
     dependencies:
-      playwright-core: 1.64.1
+      playwright-core: 1.65.0
 
   postcss-html@1.7.0:
     dependencies:
