@@ -3270,18 +3270,13 @@ packages:
   scule@1.3.0:
     resolution: {integrity: sha512-6FtHJEvt+pVMIB9IBY+IcCJ6Z5f1iQnytgyfKMhDKgmzYG+TeH/wx1y3l27rshSbLiSanrR9ffZDrEsmjlQF2g==}
 
-  semver@7.6.1:
-    resolution: {integrity: sha512-f/vbBsu+fOiYt+lmwZV0rVwJScl46HppnOA1ZvIuBWKOTlllpyJ3bfVax76/OrhCH38dyxoDIA8K7uB963IYgA==}
-    engines: {node: '>=10'}
-    hasBin: true
-
-  semver@7.7.2:
-    resolution: {integrity: sha512-RF0Fw+rO5AMf9MAyaRXI4AV0Ulj5lMHqVxxdSgiVbixSCXoEmmX/jk0CuJw4+3SqroYO9VoUh+HcuJivvtJemA==}
-    engines: {node: '>=10'}
-    hasBin: true
-
   semver@7.7.3:
     resolution: {integrity: sha512-SdsKMrI9TdgjdweUSR9MweHA4EJ8YxHn8DFaDisvhVlUOe4BF1tLD7GAj0lIqWVl+dPb/rExr0Btby5loQm20Q==}
+    engines: {node: '>=10'}
+    hasBin: true
+
+  semver@7.8.6:
+    resolution: {integrity: sha512-9lpSSU4Mly3mrtruwLs1eLK6+gzbzqeBFwRNjIjE+9LuDpWdYctrQlQ3ej1Ilgi7gknpsTRnPoLP8DpCHqHIJw==}
     engines: {node: '>=10'}
     hasBin: true
 
@@ -5715,12 +5710,12 @@ snapshots:
   eslint-compat-utils@0.5.1(eslint@9.9.1):
     dependencies:
       eslint: 9.9.1
-      semver: 7.7.3
+      semver: 7.8.6
 
   eslint-compat-utils@0.6.5(eslint@9.9.1):
     dependencies:
       eslint: 9.9.1
-      semver: 7.7.3
+      semver: 7.8.6
 
   eslint-json-compat-utils@0.2.1(eslint@9.9.1)(jsonc-eslint-parser@2.4.1):
     dependencies:
@@ -5765,7 +5760,7 @@ snapshots:
       globals: 15.15.0
       globrex: 0.1.2
       ignore: 5.3.2
-      semver: 7.7.3
+      semver: 7.8.6
       ts-declaration-location: 1.0.7(typescript@5.9.3)
     transitivePeerDependencies:
       - typescript
@@ -5792,7 +5787,7 @@ snapshots:
       natural-compare: 1.4.0
       nth-check: 2.1.1
       postcss-selector-parser: 6.1.5
-      semver: 7.7.3
+      semver: 7.8.6
       vue-eslint-parser: 10.2.0(eslint@9.9.1)
       xml-name-validator: 4.0.0
     optionalDependencies:
@@ -6269,7 +6264,7 @@ snapshots:
       acorn: 8.16.0
       eslint-visitor-keys: 3.4.3
       espree: 9.6.1
-      semver: 7.7.3
+      semver: 7.8.6
 
   jsonfile@6.1.0:
     dependencies:
@@ -6826,11 +6821,9 @@ snapshots:
 
   scule@1.3.0: {}
 
-  semver@7.6.1: {}
-
-  semver@7.7.2: {}
-
   semver@7.7.3: {}
+
+  semver@7.8.6: {}
 
   shebang-command@2.0.0:
     dependencies:
@@ -6940,7 +6933,7 @@ snapshots:
   stylelint-config-recommended-vue@1.5.0(postcss-html@1.7.0)(stylelint@16.9.0(typescript@5.9.3)):
     dependencies:
       postcss-html: 1.7.0
-      semver: 7.6.1
+      semver: 7.8.6
       stylelint: 16.9.0(typescript@5.9.3)
       stylelint-config-html: 1.1.0(postcss-html@1.7.0)(stylelint@16.9.0(typescript@5.9.3))
       stylelint-config-recommended: 14.0.1(stylelint@16.9.0(typescript@5.9.3))
@@ -7247,7 +7240,7 @@ snapshots:
       eslint-visitor-keys: 4.2.1
       espree: 10.4.0
       esquery: 1.6.0
-      semver: 7.7.3
+      semver: 7.8.6
     transitivePeerDependencies:
       - supports-color
 
@@ -7260,7 +7253,7 @@ snapshots:
       espree: 9.6.1
       esquery: 1.6.0
       lodash: 4.18.1
-      semver: 7.7.2
+      semver: 7.8.6
     transitivePeerDependencies:
       - supports-color
 
