@@ -10,64 +10,64 @@ importers:
     dependencies:
       '@kong-ui-public/app-layout':
         specifier: ^5.1.17
-        version: 5.1.17(@kong/kongponents@9.66.19(vue-router@5.6.1(@vue/compiler-sfc@3.5.47)(esbuild@0.27.2)(pinia@4.1.1(@vue/devtools-api@8.2.1)(typescript@5.9.3)(vue@3.5.47(typescript@5.9.3)))(rolldown@1.6.0)(rollup@4.52.5)(vite@8.4.6(@types/node@20.4.2)(esbuild@0.27.2)(sass@1.80.3)(terser@5.51.4)(yaml@2.9.0))(vue@3.5.47(typescript@5.9.3)))(vue@3.5.47(typescript@5.9.3)))(vue-router@5.6.1(@vue/compiler-sfc@3.5.47)(esbuild@0.27.2)(pinia@4.1.1(@vue/devtools-api@8.2.1)(typescript@5.9.3)(vue@3.5.47(typescript@5.9.3)))(rolldown@1.6.0)(rollup@4.52.5)(vite@8.4.6(@types/node@20.4.2)(esbuild@0.27.2)(sass@1.80.3)(terser@5.51.4)(yaml@2.9.0))(vue@3.5.47(typescript@5.9.3)))(vue@3.5.47(typescript@5.9.3))
+        version: 5.1.17(@kong/kongponents@9.66.19(vue-router@5.6.1(@vue/compiler-sfc@3.5.48)(esbuild@0.27.2)(pinia@4.1.1(@vue/devtools-api@8.2.1)(typescript@5.9.3)(vue@3.5.48(typescript@5.9.3)))(rolldown@1.6.0)(rollup@4.52.5)(vite@8.4.6(@types/node@20.4.2)(esbuild@0.27.2)(sass@1.80.3)(terser@5.51.4)(yaml@2.9.0))(vue@3.5.48(typescript@5.9.3)))(vue@3.5.48(typescript@5.9.3)))(vue-router@5.6.1(@vue/compiler-sfc@3.5.48)(esbuild@0.27.2)(pinia@4.1.1(@vue/devtools-api@8.2.1)(typescript@5.9.3)(vue@3.5.48(typescript@5.9.3)))(rolldown@1.6.0)(rollup@4.52.5)(vite@8.4.6(@types/node@20.4.2)(esbuild@0.27.2)(sass@1.80.3)(terser@5.51.4)(yaml@2.9.0))(vue@3.5.48(typescript@5.9.3)))(vue@3.5.48(typescript@5.9.3))
       '@kong-ui-public/entities-certificates':
         specifier: ^3.19.22
-        version: 3.19.22(@kong-ui-public/entities-shared@3.76.1(4cf17781a8880ccc0e319e3813cc3d9d))(@kong-ui-public/entities-vaults@4.21.1(c2b9d1357156c707a7893c992840c9b7))(@kong-ui-public/i18n@2.5.2(vue@3.5.47(typescript@5.9.3)))(@kong/icons@1.65.0(vue@3.5.47(typescript@5.9.3)))(@kong/kongponents@9.66.19(vue-router@5.6.1(@vue/compiler-sfc@3.5.47)(esbuild@0.27.2)(pinia@4.1.1(@vue/devtools-api@8.2.1)(typescript@5.9.3)(vue@3.5.47(typescript@5.9.3)))(rolldown@1.6.0)(rollup@4.52.5)(vite@8.4.6(@types/node@20.4.2)(esbuild@0.27.2)(sass@1.80.3)(terser@5.51.4)(yaml@2.9.0))(vue@3.5.47(typescript@5.9.3)))(vue@3.5.47(typescript@5.9.3)))(@peculiar/asn1-schema@2.11.1)(asn1js@3.1.0)(axios@1.22.0)(vue-router@5.6.1(@vue/compiler-sfc@3.5.47)(esbuild@0.27.2)(pinia@4.1.1(@vue/devtools-api@8.2.1)(typescript@5.9.3)(vue@3.5.47(typescript@5.9.3)))(rolldown@1.6.0)(rollup@4.52.5)(vite@8.4.6(@types/node@20.4.2)(esbuild@0.27.2)(sass@1.80.3)(terser@5.51.4)(yaml@2.9.0))(vue@3.5.47(typescript@5.9.3)))(vue@3.5.47(typescript@5.9.3))
+        version: 3.19.22(@kong-ui-public/entities-shared@3.76.1(0434bb85b16bb0e006f6716113b21fac))(@kong-ui-public/entities-vaults@4.21.1(bb6f5ab5f51626998308ca14302bf1e4))(@kong-ui-public/i18n@2.5.2(vue@3.5.48(typescript@5.9.3)))(@kong/icons@1.65.0(vue@3.5.48(typescript@5.9.3)))(@kong/kongponents@9.66.19(vue-router@5.6.1(@vue/compiler-sfc@3.5.48)(esbuild@0.27.2)(pinia@4.1.1(@vue/devtools-api@8.2.1)(typescript@5.9.3)(vue@3.5.48(typescript@5.9.3)))(rolldown@1.6.0)(rollup@4.52.5)(vite@8.4.6(@types/node@20.4.2)(esbuild@0.27.2)(sass@1.80.3)(terser@5.51.4)(yaml@2.9.0))(vue@3.5.48(typescript@5.9.3)))(vue@3.5.48(typescript@5.9.3)))(@peculiar/asn1-schema@2.11.1)(asn1js@3.1.0)(axios@1.22.0)(vue-router@5.6.1(@vue/compiler-sfc@3.5.48)(esbuild@0.27.2)(pinia@4.1.1(@vue/devtools-api@8.2.1)(typescript@5.9.3)(vue@3.5.48(typescript@5.9.3)))(rolldown@1.6.0)(rollup@4.52.5)(vite@8.4.6(@types/node@20.4.2)(esbuild@0.27.2)(sass@1.80.3)(terser@5.51.4)(yaml@2.9.0))(vue@3.5.48(typescript@5.9.3)))(vue@3.5.48(typescript@5.9.3))
       '@kong-ui-public/entities-consumer-credentials':
         specifier: ^3.12.33
-        version: 3.12.33(@kong-ui-public/entities-shared@3.76.1(4cf17781a8880ccc0e319e3813cc3d9d))(@kong-ui-public/i18n@2.5.2(vue@3.5.47(typescript@5.9.3)))(@kong/icons@1.65.0(vue@3.5.47(typescript@5.9.3)))(@kong/kongponents@9.66.19(vue-router@5.6.1(@vue/compiler-sfc@3.5.47)(esbuild@0.27.2)(pinia@4.1.1(@vue/devtools-api@8.2.1)(typescript@5.9.3)(vue@3.5.47(typescript@5.9.3)))(rolldown@1.6.0)(rollup@4.52.5)(vite@8.4.6(@types/node@20.4.2)(esbuild@0.27.2)(sass@1.80.3)(terser@5.51.4)(yaml@2.9.0))(vue@3.5.47(typescript@5.9.3)))(vue@3.5.47(typescript@5.9.3)))(axios@1.22.0)(vue-router@5.6.1(@vue/compiler-sfc@3.5.47)(esbuild@0.27.2)(pinia@4.1.1(@vue/devtools-api@8.2.1)(typescript@5.9.3)(vue@3.5.47(typescript@5.9.3)))(rolldown@1.6.0)(rollup@4.52.5)(vite@8.4.6(@types/node@20.4.2)(esbuild@0.27.2)(sass@1.80.3)(terser@5.51.4)(yaml@2.9.0))(vue@3.5.47(typescript@5.9.3)))(vue@3.5.47(typescript@5.9.3))
+        version: 3.12.33(@kong-ui-public/entities-shared@3.76.1(0434bb85b16bb0e006f6716113b21fac))(@kong-ui-public/i18n@2.5.2(vue@3.5.48(typescript@5.9.3)))(@kong/icons@1.65.0(vue@3.5.48(typescript@5.9.3)))(@kong/kongponents@9.66.19(vue-router@5.6.1(@vue/compiler-sfc@3.5.48)(esbuild@0.27.2)(pinia@4.1.1(@vue/devtools-api@8.2.1)(typescript@5.9.3)(vue@3.5.48(typescript@5.9.3)))(rolldown@1.6.0)(rollup@4.52.5)(vite@8.4.6(@types/node@20.4.2)(esbuild@0.27.2)(sass@1.80.3)(terser@5.51.4)(yaml@2.9.0))(vue@3.5.48(typescript@5.9.3)))(vue@3.5.48(typescript@5.9.3)))(axios@1.22.0)(vue-router@5.6.1(@vue/compiler-sfc@3.5.48)(esbuild@0.27.2)(pinia@4.1.1(@vue/devtools-api@8.2.1)(typescript@5.9.3)(vue@3.5.48(typescript@5.9.3)))(rolldown@1.6.0)(rollup@4.52.5)(vite@8.4.6(@types/node@20.4.2)(esbuild@0.27.2)(sass@1.80.3)(terser@5.51.4)(yaml@2.9.0))(vue@3.5.48(typescript@5.9.3)))(vue@3.5.48(typescript@5.9.3))
       '@kong-ui-public/entities-consumers':
         specifier: ^4.11.1
-        version: 4.11.1(@kong-ui-public/entities-shared@3.76.1(4cf17781a8880ccc0e319e3813cc3d9d))(@kong-ui-public/i18n@2.5.2(vue@3.5.47(typescript@5.9.3)))(@kong/icons@1.65.0(vue@3.5.47(typescript@5.9.3)))(@kong/kongponents@9.66.19(vue-router@5.6.1(@vue/compiler-sfc@3.5.47)(esbuild@0.27.2)(pinia@4.1.1(@vue/devtools-api@8.2.1)(typescript@5.9.3)(vue@3.5.47(typescript@5.9.3)))(rolldown@1.6.0)(rollup@4.52.5)(vite@8.4.6(@types/node@20.4.2)(esbuild@0.27.2)(sass@1.80.3)(terser@5.51.4)(yaml@2.9.0))(vue@3.5.47(typescript@5.9.3)))(vue@3.5.47(typescript@5.9.3)))(axios@1.22.0)(vue-router@5.6.1(@vue/compiler-sfc@3.5.47)(esbuild@0.27.2)(pinia@4.1.1(@vue/devtools-api@8.2.1)(typescript@5.9.3)(vue@3.5.47(typescript@5.9.3)))(rolldown@1.6.0)(rollup@4.52.5)(vite@8.4.6(@types/node@20.4.2)(esbuild@0.27.2)(sass@1.80.3)(terser@5.51.4)(yaml@2.9.0))(vue@3.5.47(typescript@5.9.3)))(vue@3.5.47(typescript@5.9.3))
+        version: 4.11.1(@kong-ui-public/entities-shared@3.76.1(0434bb85b16bb0e006f6716113b21fac))(@kong-ui-public/i18n@2.5.2(vue@3.5.48(typescript@5.9.3)))(@kong/icons@1.65.0(vue@3.5.48(typescript@5.9.3)))(@kong/kongponents@9.66.19(vue-router@5.6.1(@vue/compiler-sfc@3.5.48)(esbuild@0.27.2)(pinia@4.1.1(@vue/devtools-api@8.2.1)(typescript@5.9.3)(vue@3.5.48(typescript@5.9.3)))(rolldown@1.6.0)(rollup@4.52.5)(vite@8.4.6(@types/node@20.4.2)(esbuild@0.27.2)(sass@1.80.3)(terser@5.51.4)(yaml@2.9.0))(vue@3.5.48(typescript@5.9.3)))(vue@3.5.48(typescript@5.9.3)))(axios@1.22.0)(vue-router@5.6.1(@vue/compiler-sfc@3.5.48)(esbuild@0.27.2)(pinia@4.1.1(@vue/devtools-api@8.2.1)(typescript@5.9.3)(vue@3.5.48(typescript@5.9.3)))(rolldown@1.6.0)(rollup@4.52.5)(vite@8.4.6(@types/node@20.4.2)(esbuild@0.27.2)(sass@1.80.3)(terser@5.51.4)(yaml@2.9.0))(vue@3.5.48(typescript@5.9.3)))(vue@3.5.48(typescript@5.9.3))
       '@kong-ui-public/entities-gateway-services':
         specifier: ^3.32.2
-        version: 3.32.2(@kong-ui-public/entities-shared@3.76.1(4cf17781a8880ccc0e319e3813cc3d9d))(@kong-ui-public/i18n@2.5.2(vue@3.5.47(typescript@5.9.3)))(@kong/icons@1.65.0(vue@3.5.47(typescript@5.9.3)))(@kong/kongponents@9.66.19(vue-router@5.6.1(@vue/compiler-sfc@3.5.47)(esbuild@0.27.2)(pinia@4.1.1(@vue/devtools-api@8.2.1)(typescript@5.9.3)(vue@3.5.47(typescript@5.9.3)))(rolldown@1.6.0)(rollup@4.52.5)(vite@8.4.6(@types/node@20.4.2)(esbuild@0.27.2)(sass@1.80.3)(terser@5.51.4)(yaml@2.9.0))(vue@3.5.47(typescript@5.9.3)))(vue@3.5.47(typescript@5.9.3)))(@peculiar/asn1-schema@2.11.1)(asn1js@3.1.0)(axios@1.22.0)(vue-router@5.6.1(@vue/compiler-sfc@3.5.47)(esbuild@0.27.2)(pinia@4.1.1(@vue/devtools-api@8.2.1)(typescript@5.9.3)(vue@3.5.47(typescript@5.9.3)))(rolldown@1.6.0)(rollup@4.52.5)(vite@8.4.6(@types/node@20.4.2)(esbuild@0.27.2)(sass@1.80.3)(terser@5.51.4)(yaml@2.9.0))(vue@3.5.47(typescript@5.9.3)))(vue@3.5.47(typescript@5.9.3))
+        version: 3.32.2(@kong-ui-public/entities-shared@3.76.1(0434bb85b16bb0e006f6716113b21fac))(@kong-ui-public/i18n@2.5.2(vue@3.5.48(typescript@5.9.3)))(@kong/icons@1.65.0(vue@3.5.48(typescript@5.9.3)))(@kong/kongponents@9.66.19(vue-router@5.6.1(@vue/compiler-sfc@3.5.48)(esbuild@0.27.2)(pinia@4.1.1(@vue/devtools-api@8.2.1)(typescript@5.9.3)(vue@3.5.48(typescript@5.9.3)))(rolldown@1.6.0)(rollup@4.52.5)(vite@8.4.6(@types/node@20.4.2)(esbuild@0.27.2)(sass@1.80.3)(terser@5.51.4)(yaml@2.9.0))(vue@3.5.48(typescript@5.9.3)))(vue@3.5.48(typescript@5.9.3)))(@peculiar/asn1-schema@2.11.1)(asn1js@3.1.0)(axios@1.22.0)(vue-router@5.6.1(@vue/compiler-sfc@3.5.48)(esbuild@0.27.2)(pinia@4.1.1(@vue/devtools-api@8.2.1)(typescript@5.9.3)(vue@3.5.48(typescript@5.9.3)))(rolldown@1.6.0)(rollup@4.52.5)(vite@8.4.6(@types/node@20.4.2)(esbuild@0.27.2)(sass@1.80.3)(terser@5.51.4)(yaml@2.9.0))(vue@3.5.48(typescript@5.9.3)))(vue@3.5.48(typescript@5.9.3))
       '@kong-ui-public/entities-key-sets':
         specifier: ^3.17.1
-        version: 3.17.1(@kong-ui-public/entities-shared@3.76.1(4cf17781a8880ccc0e319e3813cc3d9d))(@kong-ui-public/i18n@2.5.2(vue@3.5.47(typescript@5.9.3)))(@kong/icons@1.65.0(vue@3.5.47(typescript@5.9.3)))(@kong/kongponents@9.66.19(vue-router@5.6.1(@vue/compiler-sfc@3.5.47)(esbuild@0.27.2)(pinia@4.1.1(@vue/devtools-api@8.2.1)(typescript@5.9.3)(vue@3.5.47(typescript@5.9.3)))(rolldown@1.6.0)(rollup@4.52.5)(vite@8.4.6(@types/node@20.4.2)(esbuild@0.27.2)(sass@1.80.3)(terser@5.51.4)(yaml@2.9.0))(vue@3.5.47(typescript@5.9.3)))(vue@3.5.47(typescript@5.9.3)))(axios@1.22.0)(vue-router@5.6.1(@vue/compiler-sfc@3.5.47)(esbuild@0.27.2)(pinia@4.1.1(@vue/devtools-api@8.2.1)(typescript@5.9.3)(vue@3.5.47(typescript@5.9.3)))(rolldown@1.6.0)(rollup@4.52.5)(vite@8.4.6(@types/node@20.4.2)(esbuild@0.27.2)(sass@1.80.3)(terser@5.51.4)(yaml@2.9.0))(vue@3.5.47(typescript@5.9.3)))(vue@3.5.47(typescript@5.9.3))
+        version: 3.17.1(@kong-ui-public/entities-shared@3.76.1(0434bb85b16bb0e006f6716113b21fac))(@kong-ui-public/i18n@2.5.2(vue@3.5.48(typescript@5.9.3)))(@kong/icons@1.65.0(vue@3.5.48(typescript@5.9.3)))(@kong/kongponents@9.66.19(vue-router@5.6.1(@vue/compiler-sfc@3.5.48)(esbuild@0.27.2)(pinia@4.1.1(@vue/devtools-api@8.2.1)(typescript@5.9.3)(vue@3.5.48(typescript@5.9.3)))(rolldown@1.6.0)(rollup@4.52.5)(vite@8.4.6(@types/node@20.4.2)(esbuild@0.27.2)(sass@1.80.3)(terser@5.51.4)(yaml@2.9.0))(vue@3.5.48(typescript@5.9.3)))(vue@3.5.48(typescript@5.9.3)))(axios@1.22.0)(vue-router@5.6.1(@vue/compiler-sfc@3.5.48)(esbuild@0.27.2)(pinia@4.1.1(@vue/devtools-api@8.2.1)(typescript@5.9.3)(vue@3.5.48(typescript@5.9.3)))(rolldown@1.6.0)(rollup@4.52.5)(vite@8.4.6(@types/node@20.4.2)(esbuild@0.27.2)(sass@1.80.3)(terser@5.51.4)(yaml@2.9.0))(vue@3.5.48(typescript@5.9.3)))(vue@3.5.48(typescript@5.9.3))
       '@kong-ui-public/entities-keys':
         specifier: ^3.19.1
-        version: 3.19.1(@kong-ui-public/entities-shared@3.76.1(4cf17781a8880ccc0e319e3813cc3d9d))(@kong-ui-public/i18n@2.5.2(vue@3.5.47(typescript@5.9.3)))(@kong/icons@1.65.0(vue@3.5.47(typescript@5.9.3)))(@kong/kongponents@9.66.19(vue-router@5.6.1(@vue/compiler-sfc@3.5.47)(esbuild@0.27.2)(pinia@4.1.1(@vue/devtools-api@8.2.1)(typescript@5.9.3)(vue@3.5.47(typescript@5.9.3)))(rolldown@1.6.0)(rollup@4.52.5)(vite@8.4.6(@types/node@20.4.2)(esbuild@0.27.2)(sass@1.80.3)(terser@5.51.4)(yaml@2.9.0))(vue@3.5.47(typescript@5.9.3)))(vue@3.5.47(typescript@5.9.3)))(axios@1.22.0)(vue-router@5.6.1(@vue/compiler-sfc@3.5.47)(esbuild@0.27.2)(pinia@4.1.1(@vue/devtools-api@8.2.1)(typescript@5.9.3)(vue@3.5.47(typescript@5.9.3)))(rolldown@1.6.0)(rollup@4.52.5)(vite@8.4.6(@types/node@20.4.2)(esbuild@0.27.2)(sass@1.80.3)(terser@5.51.4)(yaml@2.9.0))(vue@3.5.47(typescript@5.9.3)))(vue@3.5.47(typescript@5.9.3))
+        version: 3.19.1(@kong-ui-public/entities-shared@3.76.1(0434bb85b16bb0e006f6716113b21fac))(@kong-ui-public/i18n@2.5.2(vue@3.5.48(typescript@5.9.3)))(@kong/icons@1.65.0(vue@3.5.48(typescript@5.9.3)))(@kong/kongponents@9.66.19(vue-router@5.6.1(@vue/compiler-sfc@3.5.48)(esbuild@0.27.2)(pinia@4.1.1(@vue/devtools-api@8.2.1)(typescript@5.9.3)(vue@3.5.48(typescript@5.9.3)))(rolldown@1.6.0)(rollup@4.52.5)(vite@8.4.6(@types/node@20.4.2)(esbuild@0.27.2)(sass@1.80.3)(terser@5.51.4)(yaml@2.9.0))(vue@3.5.48(typescript@5.9.3)))(vue@3.5.48(typescript@5.9.3)))(axios@1.22.0)(vue-router@5.6.1(@vue/compiler-sfc@3.5.48)(esbuild@0.27.2)(pinia@4.1.1(@vue/devtools-api@8.2.1)(typescript@5.9.3)(vue@3.5.48(typescript@5.9.3)))(rolldown@1.6.0)(rollup@4.52.5)(vite@8.4.6(@types/node@20.4.2)(esbuild@0.27.2)(sass@1.80.3)(terser@5.51.4)(yaml@2.9.0))(vue@3.5.48(typescript@5.9.3)))(vue@3.5.48(typescript@5.9.3))
       '@kong-ui-public/entities-plugins':
         specifier: 10.4.2
-        version: 10.4.2(d49f2e4c294a5a09e5dfc73cc1a0eec9)
+        version: 10.4.2(375e28f7c5be6c9ed9ef2556c8171596)
       '@kong-ui-public/entities-plugins-metadata':
         specifier: ^1.19.0
         version: 1.19.0
       '@kong-ui-public/entities-routes':
         specifier: 3.30.1
-        version: 3.30.1(48694f6539a325ca4e4313df9d14cb64)
+        version: 3.30.1(d6e2114d384f2c91b5efe739f58e919e)
       '@kong-ui-public/entities-shared':
         specifier: ^3.76.1
-        version: 3.76.1(4cf17781a8880ccc0e319e3813cc3d9d)
+        version: 3.76.1(0434bb85b16bb0e006f6716113b21fac)
       '@kong-ui-public/entities-snis':
         specifier: ^3.17.1
-        version: 3.17.1(@kong-ui-public/entities-shared@3.76.1(4cf17781a8880ccc0e319e3813cc3d9d))(@kong-ui-public/i18n@2.5.2(vue@3.5.47(typescript@5.9.3)))(@kong/icons@1.65.0(vue@3.5.47(typescript@5.9.3)))(@kong/kongponents@9.66.19(vue-router@5.6.1(@vue/compiler-sfc@3.5.47)(esbuild@0.27.2)(pinia@4.1.1(@vue/devtools-api@8.2.1)(typescript@5.9.3)(vue@3.5.47(typescript@5.9.3)))(rolldown@1.6.0)(rollup@4.52.5)(vite@8.4.6(@types/node@20.4.2)(esbuild@0.27.2)(sass@1.80.3)(terser@5.51.4)(yaml@2.9.0))(vue@3.5.47(typescript@5.9.3)))(vue@3.5.47(typescript@5.9.3)))(axios@1.22.0)(vue-router@5.6.1(@vue/compiler-sfc@3.5.47)(esbuild@0.27.2)(pinia@4.1.1(@vue/devtools-api@8.2.1)(typescript@5.9.3)(vue@3.5.47(typescript@5.9.3)))(rolldown@1.6.0)(rollup@4.52.5)(vite@8.4.6(@types/node@20.4.2)(esbuild@0.27.2)(sass@1.80.3)(terser@5.51.4)(yaml@2.9.0))(vue@3.5.47(typescript@5.9.3)))(vue@3.5.47(typescript@5.9.3))
+        version: 3.17.1(@kong-ui-public/entities-shared@3.76.1(0434bb85b16bb0e006f6716113b21fac))(@kong-ui-public/i18n@2.5.2(vue@3.5.48(typescript@5.9.3)))(@kong/icons@1.65.0(vue@3.5.48(typescript@5.9.3)))(@kong/kongponents@9.66.19(vue-router@5.6.1(@vue/compiler-sfc@3.5.48)(esbuild@0.27.2)(pinia@4.1.1(@vue/devtools-api@8.2.1)(typescript@5.9.3)(vue@3.5.48(typescript@5.9.3)))(rolldown@1.6.0)(rollup@4.52.5)(vite@8.4.6(@types/node@20.4.2)(esbuild@0.27.2)(sass@1.80.3)(terser@5.51.4)(yaml@2.9.0))(vue@3.5.48(typescript@5.9.3)))(vue@3.5.48(typescript@5.9.3)))(axios@1.22.0)(vue-router@5.6.1(@vue/compiler-sfc@3.5.48)(esbuild@0.27.2)(pinia@4.1.1(@vue/devtools-api@8.2.1)(typescript@5.9.3)(vue@3.5.48(typescript@5.9.3)))(rolldown@1.6.0)(rollup@4.52.5)(vite@8.4.6(@types/node@20.4.2)(esbuild@0.27.2)(sass@1.80.3)(terser@5.51.4)(yaml@2.9.0))(vue@3.5.48(typescript@5.9.3)))(vue@3.5.48(typescript@5.9.3))
       '@kong-ui-public/entities-upstreams-targets':
         specifier: ^3.21.1
-        version: 3.21.1(@kong-ui-public/entities-shared@3.76.1(4cf17781a8880ccc0e319e3813cc3d9d))(@kong-ui-public/i18n@2.5.2(vue@3.5.47(typescript@5.9.3)))(@kong/icons@1.65.0(vue@3.5.47(typescript@5.9.3)))(@kong/kongponents@9.66.19(vue-router@5.6.1(@vue/compiler-sfc@3.5.47)(esbuild@0.27.2)(pinia@4.1.1(@vue/devtools-api@8.2.1)(typescript@5.9.3)(vue@3.5.47(typescript@5.9.3)))(rolldown@1.6.0)(rollup@4.52.5)(vite@8.4.6(@types/node@20.4.2)(esbuild@0.27.2)(sass@1.80.3)(terser@5.51.4)(yaml@2.9.0))(vue@3.5.47(typescript@5.9.3)))(vue@3.5.47(typescript@5.9.3)))(axios@1.22.0)(vue-router@5.6.1(@vue/compiler-sfc@3.5.47)(esbuild@0.27.2)(pinia@4.1.1(@vue/devtools-api@8.2.1)(typescript@5.9.3)(vue@3.5.47(typescript@5.9.3)))(rolldown@1.6.0)(rollup@4.52.5)(vite@8.4.6(@types/node@20.4.2)(esbuild@0.27.2)(sass@1.80.3)(terser@5.51.4)(yaml@2.9.0))(vue@3.5.47(typescript@5.9.3)))(vue@3.5.47(typescript@5.9.3))
+        version: 3.21.1(@kong-ui-public/entities-shared@3.76.1(0434bb85b16bb0e006f6716113b21fac))(@kong-ui-public/i18n@2.5.2(vue@3.5.48(typescript@5.9.3)))(@kong/icons@1.65.0(vue@3.5.48(typescript@5.9.3)))(@kong/kongponents@9.66.19(vue-router@5.6.1(@vue/compiler-sfc@3.5.48)(esbuild@0.27.2)(pinia@4.1.1(@vue/devtools-api@8.2.1)(typescript@5.9.3)(vue@3.5.48(typescript@5.9.3)))(rolldown@1.6.0)(rollup@4.52.5)(vite@8.4.6(@types/node@20.4.2)(esbuild@0.27.2)(sass@1.80.3)(terser@5.51.4)(yaml@2.9.0))(vue@3.5.48(typescript@5.9.3)))(vue@3.5.48(typescript@5.9.3)))(axios@1.22.0)(vue-router@5.6.1(@vue/compiler-sfc@3.5.48)(esbuild@0.27.2)(pinia@4.1.1(@vue/devtools-api@8.2.1)(typescript@5.9.3)(vue@3.5.48(typescript@5.9.3)))(rolldown@1.6.0)(rollup@4.52.5)(vite@8.4.6(@types/node@20.4.2)(esbuild@0.27.2)(sass@1.80.3)(terser@5.51.4)(yaml@2.9.0))(vue@3.5.48(typescript@5.9.3)))(vue@3.5.48(typescript@5.9.3))
       '@kong-ui-public/entities-vaults':
         specifier: ^4.21.1
-        version: 4.21.1(c2b9d1357156c707a7893c992840c9b7)
+        version: 4.21.1(bb6f5ab5f51626998308ca14302bf1e4)
       '@kong-ui-public/forms':
         specifier: 4.36.37
-        version: 4.36.37(96e6358cddc3c3d6b290869e66ad40ab)
+        version: 4.36.37(b7af1866135e0c5a520100ccdead85f2)
       '@kong-ui-public/i18n':
         specifier: ^2.5.2
-        version: 2.5.2(vue@3.5.47(typescript@5.9.3))
+        version: 2.5.2(vue@3.5.48(typescript@5.9.3))
       '@kong-ui-public/misc-widgets':
         specifier: ^2.7.14
-        version: 2.7.14(@kong-ui-public/i18n@2.5.2(vue@3.5.47(typescript@5.9.3)))(@kong/icons@1.65.0(vue@3.5.47(typescript@5.9.3)))(@kong/kongponents@9.66.19(vue-router@5.6.1(@vue/compiler-sfc@3.5.47)(esbuild@0.27.2)(pinia@4.1.1(@vue/devtools-api@8.2.1)(typescript@5.9.3)(vue@3.5.47(typescript@5.9.3)))(rolldown@1.6.0)(rollup@4.52.5)(vite@8.4.6(@types/node@20.4.2)(esbuild@0.27.2)(sass@1.80.3)(terser@5.51.4)(yaml@2.9.0))(vue@3.5.47(typescript@5.9.3)))(vue@3.5.47(typescript@5.9.3)))(vue@3.5.47(typescript@5.9.3))
+        version: 2.7.14(@kong-ui-public/i18n@2.5.2(vue@3.5.48(typescript@5.9.3)))(@kong/icons@1.65.0(vue@3.5.48(typescript@5.9.3)))(@kong/kongponents@9.66.19(vue-router@5.6.1(@vue/compiler-sfc@3.5.48)(esbuild@0.27.2)(pinia@4.1.1(@vue/devtools-api@8.2.1)(typescript@5.9.3)(vue@3.5.48(typescript@5.9.3)))(rolldown@1.6.0)(rollup@4.52.5)(vite@8.4.6(@types/node@20.4.2)(esbuild@0.27.2)(sass@1.80.3)(terser@5.51.4)(yaml@2.9.0))(vue@3.5.48(typescript@5.9.3)))(vue@3.5.48(typescript@5.9.3)))(vue@3.5.48(typescript@5.9.3))
       '@kong-ui-public/monaco-editor':
         specifier: ^0.28.10
-        version: 0.28.10(@kong-ui-public/i18n@2.5.2(vue@3.5.47(typescript@5.9.3)))(@kong/icons@1.65.0(vue@3.5.47(typescript@5.9.3)))(@kong/kongponents@9.66.19(vue-router@5.6.1(@vue/compiler-sfc@3.5.47)(esbuild@0.27.2)(pinia@4.1.1(@vue/devtools-api@8.2.1)(typescript@5.9.3)(vue@3.5.47(typescript@5.9.3)))(rolldown@1.6.0)(rollup@4.52.5)(vite@8.4.6(@types/node@20.4.2)(esbuild@0.27.2)(sass@1.80.3)(terser@5.51.4)(yaml@2.9.0))(vue@3.5.47(typescript@5.9.3)))(vue@3.5.47(typescript@5.9.3)))(@shikijs/monaco@4.5.0)(monaco-editor@0.52.2)(shiki@4.8.2)(vue@3.5.47(typescript@5.9.3))(zod@4.1.4)
+        version: 0.28.10(@kong-ui-public/i18n@2.5.2(vue@3.5.48(typescript@5.9.3)))(@kong/icons@1.65.0(vue@3.5.48(typescript@5.9.3)))(@kong/kongponents@9.66.19(vue-router@5.6.1(@vue/compiler-sfc@3.5.48)(esbuild@0.27.2)(pinia@4.1.1(@vue/devtools-api@8.2.1)(typescript@5.9.3)(vue@3.5.48(typescript@5.9.3)))(rolldown@1.6.0)(rollup@4.52.5)(vite@8.4.6(@types/node@20.4.2)(esbuild@0.27.2)(sass@1.80.3)(terser@5.51.4)(yaml@2.9.0))(vue@3.5.48(typescript@5.9.3)))(vue@3.5.48(typescript@5.9.3)))(@shikijs/monaco@4.5.0)(monaco-editor@0.52.2)(shiki@4.8.2)(vue@3.5.48(typescript@5.9.3))(zod@4.1.4)
       '@kong/icons':
         specifier: ^1.65.0
-        version: 1.65.0(vue@3.5.47(typescript@5.9.3))
+        version: 1.65.0(vue@3.5.48(typescript@5.9.3))
       '@kong/kongponents':
         specifier: 9.66.19
-        version: 9.66.19(vue-router@5.6.1(@vue/compiler-sfc@3.5.47)(esbuild@0.27.2)(pinia@4.1.1(@vue/devtools-api@8.2.1)(typescript@5.9.3)(vue@3.5.47(typescript@5.9.3)))(rolldown@1.6.0)(rollup@4.52.5)(vite@8.4.6(@types/node@20.4.2)(esbuild@0.27.2)(sass@1.80.3)(terser@5.51.4)(yaml@2.9.0))(vue@3.5.47(typescript@5.9.3)))(vue@3.5.47(typescript@5.9.3))
+        version: 9.66.19(vue-router@5.6.1(@vue/compiler-sfc@3.5.48)(esbuild@0.27.2)(pinia@4.1.1(@vue/devtools-api@8.2.1)(typescript@5.9.3)(vue@3.5.48(typescript@5.9.3)))(rolldown@1.6.0)(rollup@4.52.5)(vite@8.4.6(@types/node@20.4.2)(esbuild@0.27.2)(sass@1.80.3)(terser@5.51.4)(yaml@2.9.0))(vue@3.5.48(typescript@5.9.3)))(vue@3.5.48(typescript@5.9.3))
       '@material-design-icons/font':
         specifier: ^0.14.13
         version: 0.14.13
@@ -82,13 +82,13 @@ importers:
         version: 0.52.2
       pinia:
         specifier: ^4.1.1
-        version: 4.1.1(@vue/devtools-api@8.2.1)(typescript@5.9.3)(vue@3.5.47(typescript@5.9.3))
+        version: 4.1.1(@vue/devtools-api@8.2.1)(typescript@5.9.3)(vue@3.5.48(typescript@5.9.3))
       vue:
-        specifier: ^3.5.47
-        version: 3.5.47(typescript@5.9.3)
+        specifier: ^3.5.48
+        version: 3.5.48(typescript@5.9.3)
       vue-router:
         specifier: ^5.6.1
-        version: 5.6.1(@vue/compiler-sfc@3.5.47)(esbuild@0.27.2)(pinia@4.1.1(@vue/devtools-api@8.2.1)(typescript@5.9.3)(vue@3.5.47(typescript@5.9.3)))(rolldown@1.6.0)(rollup@4.52.5)(vite@8.4.6(@types/node@20.4.2)(esbuild@0.27.2)(sass@1.80.3)(terser@5.51.4)(yaml@2.9.0))(vue@3.5.47(typescript@5.9.3))
+        version: 5.6.1(@vue/compiler-sfc@3.5.48)(esbuild@0.27.2)(pinia@4.1.1(@vue/devtools-api@8.2.1)(typescript@5.9.3)(vue@3.5.48(typescript@5.9.3)))(rolldown@1.6.0)(rollup@4.52.5)(vite@8.4.6(@types/node@20.4.2)(esbuild@0.27.2)(sass@1.80.3)(terser@5.51.4)(yaml@2.9.0))(vue@3.5.48(typescript@5.9.3))
     devDependencies:
       '@kong/design-tokens':
         specifier: ^3.6.1
@@ -110,13 +110,13 @@ importers:
         version: 20.4.2
       '@vitejs/plugin-vue':
         specifier: ^6.0.11
-        version: 6.0.11(vite@8.4.6(@types/node@20.4.2)(esbuild@0.27.2)(sass@1.80.3)(terser@5.51.4)(yaml@2.9.0))(vue@3.5.47(typescript@5.9.3))
+        version: 6.0.11(vite@8.4.6(@types/node@20.4.2)(esbuild@0.27.2)(sass@1.80.3)(terser@5.51.4)(yaml@2.9.0))(vue@3.5.48(typescript@5.9.3))
       '@vue/devtools-api':
         specifier: ^8.2.1
         version: 8.2.1
       '@vue/tsconfig':
         specifier: ^0.9.1
-        version: 0.9.1(typescript@5.9.3)(vue@3.5.47(typescript@5.9.3))
+        version: 0.9.1(typescript@5.9.3)(vue@3.5.48(typescript@5.9.3))
       autoprefixer:
         specifier: ^10.4.20
         version: 10.4.20(postcss@8.5.26)
@@ -1467,23 +1467,29 @@ packages:
       vue:
         optional: true
 
-  '@vue/compiler-core@3.5.44':
-    resolution: {integrity: sha512-k34nCytbK8PQ1gR2mGROYOw6Pnv/mumqIdrZ3x2tbyXZDWm7ViKGLTfdB+DRrWqEQsLgGJvn0WN9jBif5zCTLQ==}
-
   '@vue/compiler-core@3.5.47':
     resolution: {integrity: sha512-xbUKXtPx9xM48gdpGatozxMydqwwCxwa3N3HRH2bsDwlwgwVPPAY5Of7Zjn9tRuf1bQi9IrNEUvfriA7xYALhA==}
 
-  '@vue/compiler-dom@3.5.44':
-    resolution: {integrity: sha512-W5AoBFWdw1lQAKiHowkfgFKFab82oSRT6sGsPfw/q1GRjsy/ZJFLHGhJyBRIFN9APLTUduDH9U2JAiPOIyKuYg==}
+  '@vue/compiler-core@3.5.48':
+    resolution: {integrity: sha512-CmXQCSb3UJMwFzkKU1fHj6q/Ab36BsNwfSmeHF1L1DRNVGwkzOhVoIFtNb3oro0E24OoZWKp2mAe/LYi3wPFjg==}
 
   '@vue/compiler-dom@3.5.47':
     resolution: {integrity: sha512-FSRyMXkIo+qfYNAUFpPipSvXzsbH7uQ2cIcNIk4/kpcSwoy2osIIrVyuPNG1vW6Anvf6kU8Oib+iYs2hBRoikA==}
 
+  '@vue/compiler-dom@3.5.48':
+    resolution: {integrity: sha512-KDOIgoJuUh6kyFpNLG7My2dqSZqlPetdjT7sFXa5WjVgWK07DlBDK17gqhb7uct/OEaxDJ9+CbQKVFbmDZiGEQ==}
+
   '@vue/compiler-sfc@3.5.47':
     resolution: {integrity: sha512-T2DRi7JtfgcHcrs8Anx3nR04DXmNvyQ63H6zAWCgKSybqZJFlH+U1A6tMwapFrxJLZC7fklLDP8C9BxIuLnHLQ==}
 
+  '@vue/compiler-sfc@3.5.48':
+    resolution: {integrity: sha512-rrjRGfB2DJ46s65ZY7dXjsxaG44inSUEemPYp06WibTFQib8+7lm/eRWuvg5eOT/8+xK/24CFKHg3nihJLvxFQ==}
+
   '@vue/compiler-ssr@3.5.47':
     resolution: {integrity: sha512-7Ck+2eIkftCCw/07GaGJhPoH5UB2GLmP4XQz5BjyVyuL0CEKw0WQvLVb0iTdhMsSdcvcWfKTC+/Tf/NJGOa27w==}
+
+  '@vue/compiler-ssr@3.5.48':
+    resolution: {integrity: sha512-rxudMgbXZf8jf0/mUsCtEZd8i/M12aaShdDArimKTMq52saExdGsCR33yt7ylSJHwDFVF3WZp/IGnfRCAMFN1Q==}
 
   '@vue/devtools-api@8.2.1':
     resolution: {integrity: sha512-6u4vXBlIBAC1wMplIZgpyPn7uh/s4Bf6F5bMzvLv+EdJ0aHs/+4B7Ygv864EStQSjRbsRzTko/kUG1A1IejQ3A==}
@@ -1497,23 +1503,23 @@ packages:
   '@vue/language-core@3.3.14':
     resolution: {integrity: sha512-kRB+3hHg0c+BdD1XLAvwjVMQd5pC05zijSlPDRI3ERvC/s04JlRs5upy2KjeMg/9m9oD5zuMVh9yVvkKfZqoJg==}
 
-  '@vue/reactivity@3.5.47':
-    resolution: {integrity: sha512-6iuspHOyn9yenqhwELQiOeBa+JX3bpLVadwg8cwNkslqcOJZHuSUsbF7EUw92nV4ifKjZzF78EQnLThHwOnfAA==}
+  '@vue/reactivity@3.5.48':
+    resolution: {integrity: sha512-WRxdFLPq8nEx7/jMx69G36OE42K5eTqTYu/2j0Bq+CnaCnMWluWRrFTLCKzu5hVC/tTBwVvAElhR2weLnViY/g==}
 
-  '@vue/runtime-core@3.5.47':
-    resolution: {integrity: sha512-hd5oji/0YlB14d4kLvma8nj9q0ltYuWLS9Oi7IBNdqhNTPNxzmMRi4iRfI6X7I6uf6a7GtD7PZYdGZb/9fvixw==}
+  '@vue/runtime-core@3.5.48':
+    resolution: {integrity: sha512-aYR0CwrCpmObCzv/zAVmXTHGYmwANgobZohLw7AHP8Ixctcm3pIv62P8FgYgn0SiZfqFQeXURYQckf0sBbIyWg==}
 
-  '@vue/runtime-dom@3.5.47':
-    resolution: {integrity: sha512-uESQlsglAWF40lkSuO9Ymto+NCagWP1DbLpZpMvXNCV+AADqxuH5aaxJruy//Yuy0Vt2th/25PYcEawPl3YnBw==}
+  '@vue/runtime-dom@3.5.48':
+    resolution: {integrity: sha512-vypjP3sRZAfzfIjLjeFp2u7qwtQpuQFaML1fuXt6lRuYl5L5ssuJESHLO/nO9i5L5vBr3brf0Cd+7gqImeYu+A==}
 
-  '@vue/server-renderer@3.5.47':
-    resolution: {integrity: sha512-WoHtOIi0msvWk85150TcCEWdKfeEcPO2wo8yQ0lWi1UWiNjiVWi+5ZKYhO4gHe4D5Nb0uBVBzZJOtJfS+JAstA==}
-
-  '@vue/shared@3.5.44':
-    resolution: {integrity: sha512-H82XLH0DjmSOdbEwO15x3QTo1f5PWEtv237eLpYKc0mqLu+B8hnq16lFWmuBmNurkeiG3wr+oM1FhOll/YVFRg==}
+  '@vue/server-renderer@3.5.48':
+    resolution: {integrity: sha512-8g8cj+B4v4FpusFq9GUSfK4MVEelMAo+0KW1Qb9T4MghAAfl1HL7QkvdsQWHoxcSwpSQrwXiniqJiuifSb9rKg==}
 
   '@vue/shared@3.5.47':
     resolution: {integrity: sha512-MrIBiAoWPEs9NBg2ZElTghaUMDfpVL+Zbogw31saY9vmHXShBncOAUzuYkAVASRWB3AsDhgCcn8L9LDG7Lez2Q==}
+
+  '@vue/shared@3.5.48':
+    resolution: {integrity: sha512-ikUHOOKXU+tw2kbPWqEh++rIOXac/ruO7RCEn+iQV0QrtwZUTdBrfmx+i54QyNXLMx5FKxtXcX8jJolwA1WVgw==}
 
   '@vue/tsconfig@0.9.1':
     resolution: {integrity: sha512-buvjm+9NzLCJL29KY1j1991YYJ5e6275OiK+G4jtmfIb+z4POywbdm0wXusT9adVWqe0xqg70TbI7+mRx4uU9w==}
@@ -3745,8 +3751,8 @@ packages:
     peerDependencies:
       typescript: '>=5.0.0'
 
-  vue@3.5.47:
-    resolution: {integrity: sha512-eb2WX28Y895u9wSVVDXr5pvipHb3U8wSvYqoT5UUqG5idmNjT169BDnhigOfkEP+zI6nDVnhHqZgrERpJ90M0w==}
+  vue@3.5.48:
+    resolution: {integrity: sha512-gKZNTRN5XnjUZsCxzP8FmJPh2CjeyQhigwnmCFugna0DrXhPFm6MQJvq2VBaE5sFcargITTOkpExdhUXzn6SOQ==}
     peerDependencies:
       typescript: '*'
     peerDependenciesMeta:
@@ -4006,11 +4012,11 @@ snapshots:
 
   '@floating-ui/utils@0.2.11': {}
 
-  '@floating-ui/vue@1.1.11(vue@3.5.47(typescript@5.9.3))':
+  '@floating-ui/vue@1.1.11(vue@3.5.48(typescript@5.9.3))':
     dependencies:
       '@floating-ui/dom': 1.7.6
       '@floating-ui/utils': 0.2.11
-      vue-demi: 0.14.10(vue@3.5.47(typescript@5.9.3))
+      vue-demi: 0.14.10(vue@3.5.48(typescript@5.9.3))
     transitivePeerDependencies:
       - '@vue/composition-api'
       - vue
@@ -4057,150 +4063,150 @@ snapshots:
       '@jridgewell/resolve-uri': 3.1.0
       '@jridgewell/sourcemap-codec': 1.6.0
 
-  '@kong-ui-public/app-layout@5.1.17(@kong/kongponents@9.66.19(vue-router@5.6.1(@vue/compiler-sfc@3.5.47)(esbuild@0.27.2)(pinia@4.1.1(@vue/devtools-api@8.2.1)(typescript@5.9.3)(vue@3.5.47(typescript@5.9.3)))(rolldown@1.6.0)(rollup@4.52.5)(vite@8.4.6(@types/node@20.4.2)(esbuild@0.27.2)(sass@1.80.3)(terser@5.51.4)(yaml@2.9.0))(vue@3.5.47(typescript@5.9.3)))(vue@3.5.47(typescript@5.9.3)))(vue-router@5.6.1(@vue/compiler-sfc@3.5.47)(esbuild@0.27.2)(pinia@4.1.1(@vue/devtools-api@8.2.1)(typescript@5.9.3)(vue@3.5.47(typescript@5.9.3)))(rolldown@1.6.0)(rollup@4.52.5)(vite@8.4.6(@types/node@20.4.2)(esbuild@0.27.2)(sass@1.80.3)(terser@5.51.4)(yaml@2.9.0))(vue@3.5.47(typescript@5.9.3)))(vue@3.5.47(typescript@5.9.3))':
+  '@kong-ui-public/app-layout@5.1.17(@kong/kongponents@9.66.19(vue-router@5.6.1(@vue/compiler-sfc@3.5.48)(esbuild@0.27.2)(pinia@4.1.1(@vue/devtools-api@8.2.1)(typescript@5.9.3)(vue@3.5.48(typescript@5.9.3)))(rolldown@1.6.0)(rollup@4.52.5)(vite@8.4.6(@types/node@20.4.2)(esbuild@0.27.2)(sass@1.80.3)(terser@5.51.4)(yaml@2.9.0))(vue@3.5.48(typescript@5.9.3)))(vue@3.5.48(typescript@5.9.3)))(vue-router@5.6.1(@vue/compiler-sfc@3.5.48)(esbuild@0.27.2)(pinia@4.1.1(@vue/devtools-api@8.2.1)(typescript@5.9.3)(vue@3.5.48(typescript@5.9.3)))(rolldown@1.6.0)(rollup@4.52.5)(vite@8.4.6(@types/node@20.4.2)(esbuild@0.27.2)(sass@1.80.3)(terser@5.51.4)(yaml@2.9.0))(vue@3.5.48(typescript@5.9.3)))(vue@3.5.48(typescript@5.9.3))':
     dependencies:
-      '@kong/icons': 1.65.0(vue@3.5.47(typescript@5.9.3))
-      '@kong/kongponents': 9.66.19(vue-router@5.6.1(@vue/compiler-sfc@3.5.47)(esbuild@0.27.2)(pinia@4.1.1(@vue/devtools-api@8.2.1)(typescript@5.9.3)(vue@3.5.47(typescript@5.9.3)))(rolldown@1.6.0)(rollup@4.52.5)(vite@8.4.6(@types/node@20.4.2)(esbuild@0.27.2)(sass@1.80.3)(terser@5.51.4)(yaml@2.9.0))(vue@3.5.47(typescript@5.9.3)))(vue@3.5.47(typescript@5.9.3))
-      '@vueuse/core': 15.1.0(vue@3.5.47(typescript@5.9.3))
+      '@kong/icons': 1.65.0(vue@3.5.48(typescript@5.9.3))
+      '@kong/kongponents': 9.66.19(vue-router@5.6.1(@vue/compiler-sfc@3.5.48)(esbuild@0.27.2)(pinia@4.1.1(@vue/devtools-api@8.2.1)(typescript@5.9.3)(vue@3.5.48(typescript@5.9.3)))(rolldown@1.6.0)(rollup@4.52.5)(vite@8.4.6(@types/node@20.4.2)(esbuild@0.27.2)(sass@1.80.3)(terser@5.51.4)(yaml@2.9.0))(vue@3.5.48(typescript@5.9.3)))(vue@3.5.48(typescript@5.9.3))
+      '@vueuse/core': 15.1.0(vue@3.5.48(typescript@5.9.3))
       focus-trap: 8.2.6
-      focus-trap-vue: 4.1.0(focus-trap@8.2.6)(vue@3.5.47(typescript@5.9.3))
+      focus-trap-vue: 4.1.0(focus-trap@8.2.6)(vue@3.5.48(typescript@5.9.3))
       lodash.clonedeep: 4.5.0
-      vue: 3.5.47(typescript@5.9.3)
-      vue-router: 5.6.1(@vue/compiler-sfc@3.5.47)(esbuild@0.27.2)(pinia@4.1.1(@vue/devtools-api@8.2.1)(typescript@5.9.3)(vue@3.5.47(typescript@5.9.3)))(rolldown@1.6.0)(rollup@4.52.5)(vite@8.4.6(@types/node@20.4.2)(esbuild@0.27.2)(sass@1.80.3)(terser@5.51.4)(yaml@2.9.0))(vue@3.5.47(typescript@5.9.3))
+      vue: 3.5.48(typescript@5.9.3)
+      vue-router: 5.6.1(@vue/compiler-sfc@3.5.48)(esbuild@0.27.2)(pinia@4.1.1(@vue/devtools-api@8.2.1)(typescript@5.9.3)(vue@3.5.48(typescript@5.9.3)))(rolldown@1.6.0)(rollup@4.52.5)(vite@8.4.6(@types/node@20.4.2)(esbuild@0.27.2)(sass@1.80.3)(terser@5.51.4)(yaml@2.9.0))(vue@3.5.48(typescript@5.9.3))
 
-  '@kong-ui-public/core@1.13.22(axios@1.22.0)(vue@3.5.47(typescript@5.9.3))':
+  '@kong-ui-public/core@1.13.22(axios@1.22.0)(vue@3.5.48(typescript@5.9.3))':
     dependencies:
       axios: 1.22.0
       date-fns: 4.4.0
-      vue: 3.5.47(typescript@5.9.3)
+      vue: 3.5.48(typescript@5.9.3)
 
-  ? '@kong-ui-public/entities-certificates@3.19.22(@kong-ui-public/entities-shared@3.76.1(4cf17781a8880ccc0e319e3813cc3d9d))(@kong-ui-public/entities-vaults@4.21.1(c2b9d1357156c707a7893c992840c9b7))(@kong-ui-public/i18n@2.5.2(vue@3.5.47(typescript@5.9.3)))(@kong/icons@1.65.0(vue@3.5.47(typescript@5.9.3)))(@kong/kongponents@9.66.19(vue-router@5.6.1(@vue/compiler-sfc@3.5.47)(esbuild@0.27.2)(pinia@4.1.1(@vue/devtools-api@8.2.1)(typescript@5.9.3)(vue@3.5.47(typescript@5.9.3)))(rolldown@1.6.0)(rollup@4.52.5)(vite@8.4.6(@types/node@20.4.2)(esbuild@0.27.2)(sass@1.80.3)(terser@5.51.4)(yaml@2.9.0))(vue@3.5.47(typescript@5.9.3)))(vue@3.5.47(typescript@5.9.3)))(@peculiar/asn1-schema@2.11.1)(asn1js@3.1.0)(axios@1.22.0)(vue-router@5.6.1(@vue/compiler-sfc@3.5.47)(esbuild@0.27.2)(pinia@4.1.1(@vue/devtools-api@8.2.1)(typescript@5.9.3)(vue@3.5.47(typescript@5.9.3)))(rolldown@1.6.0)(rollup@4.52.5)(vite@8.4.6(@types/node@20.4.2)(esbuild@0.27.2)(sass@1.80.3)(terser@5.51.4)(yaml@2.9.0))(vue@3.5.47(typescript@5.9.3)))(vue@3.5.47(typescript@5.9.3))'
+  ? '@kong-ui-public/entities-certificates@3.19.22(@kong-ui-public/entities-shared@3.76.1(0434bb85b16bb0e006f6716113b21fac))(@kong-ui-public/entities-vaults@4.21.1(bb6f5ab5f51626998308ca14302bf1e4))(@kong-ui-public/i18n@2.5.2(vue@3.5.48(typescript@5.9.3)))(@kong/icons@1.65.0(vue@3.5.48(typescript@5.9.3)))(@kong/kongponents@9.66.19(vue-router@5.6.1(@vue/compiler-sfc@3.5.48)(esbuild@0.27.2)(pinia@4.1.1(@vue/devtools-api@8.2.1)(typescript@5.9.3)(vue@3.5.48(typescript@5.9.3)))(rolldown@1.6.0)(rollup@4.52.5)(vite@8.4.6(@types/node@20.4.2)(esbuild@0.27.2)(sass@1.80.3)(terser@5.51.4)(yaml@2.9.0))(vue@3.5.48(typescript@5.9.3)))(vue@3.5.48(typescript@5.9.3)))(@peculiar/asn1-schema@2.11.1)(asn1js@3.1.0)(axios@1.22.0)(vue-router@5.6.1(@vue/compiler-sfc@3.5.48)(esbuild@0.27.2)(pinia@4.1.1(@vue/devtools-api@8.2.1)(typescript@5.9.3)(vue@3.5.48(typescript@5.9.3)))(rolldown@1.6.0)(rollup@4.52.5)(vite@8.4.6(@types/node@20.4.2)(esbuild@0.27.2)(sass@1.80.3)(terser@5.51.4)(yaml@2.9.0))(vue@3.5.48(typescript@5.9.3)))(vue@3.5.48(typescript@5.9.3))'
   : dependencies:
-      '@kong-ui-public/entities-shared': 3.76.1(4cf17781a8880ccc0e319e3813cc3d9d)
-      '@kong-ui-public/entities-vaults': 4.21.1(c2b9d1357156c707a7893c992840c9b7)
-      '@kong-ui-public/i18n': 2.5.2(vue@3.5.47(typescript@5.9.3))
-      '@kong/icons': 1.65.0(vue@3.5.47(typescript@5.9.3))
-      '@kong/kongponents': 9.66.19(vue-router@5.6.1(@vue/compiler-sfc@3.5.47)(esbuild@0.27.2)(pinia@4.1.1(@vue/devtools-api@8.2.1)(typescript@5.9.3)(vue@3.5.47(typescript@5.9.3)))(rolldown@1.6.0)(rollup@4.52.5)(vite@8.4.6(@types/node@20.4.2)(esbuild@0.27.2)(sass@1.80.3)(terser@5.51.4)(yaml@2.9.0))(vue@3.5.47(typescript@5.9.3)))(vue@3.5.47(typescript@5.9.3))
+      '@kong-ui-public/entities-shared': 3.76.1(0434bb85b16bb0e006f6716113b21fac)
+      '@kong-ui-public/entities-vaults': 4.21.1(bb6f5ab5f51626998308ca14302bf1e4)
+      '@kong-ui-public/i18n': 2.5.2(vue@3.5.48(typescript@5.9.3))
+      '@kong/icons': 1.65.0(vue@3.5.48(typescript@5.9.3))
+      '@kong/kongponents': 9.66.19(vue-router@5.6.1(@vue/compiler-sfc@3.5.48)(esbuild@0.27.2)(pinia@4.1.1(@vue/devtools-api@8.2.1)(typescript@5.9.3)(vue@3.5.48(typescript@5.9.3)))(rolldown@1.6.0)(rollup@4.52.5)(vite@8.4.6(@types/node@20.4.2)(esbuild@0.27.2)(sass@1.80.3)(terser@5.51.4)(yaml@2.9.0))(vue@3.5.48(typescript@5.9.3)))(vue@3.5.48(typescript@5.9.3))
       '@peculiar/x509': 3.1.0(@peculiar/asn1-schema@2.11.1)(asn1js@3.1.0)
       axios: 1.22.0
       reflect-metadata: 0.2.2
-      vue: 3.5.47(typescript@5.9.3)
-      vue-router: 5.6.1(@vue/compiler-sfc@3.5.47)(esbuild@0.27.2)(pinia@4.1.1(@vue/devtools-api@8.2.1)(typescript@5.9.3)(vue@3.5.47(typescript@5.9.3)))(rolldown@1.6.0)(rollup@4.52.5)(vite@8.4.6(@types/node@20.4.2)(esbuild@0.27.2)(sass@1.80.3)(terser@5.51.4)(yaml@2.9.0))(vue@3.5.47(typescript@5.9.3))
+      vue: 3.5.48(typescript@5.9.3)
+      vue-router: 5.6.1(@vue/compiler-sfc@3.5.48)(esbuild@0.27.2)(pinia@4.1.1(@vue/devtools-api@8.2.1)(typescript@5.9.3)(vue@3.5.48(typescript@5.9.3)))(rolldown@1.6.0)(rollup@4.52.5)(vite@8.4.6(@types/node@20.4.2)(esbuild@0.27.2)(sass@1.80.3)(terser@5.51.4)(yaml@2.9.0))(vue@3.5.48(typescript@5.9.3))
     transitivePeerDependencies:
       - '@peculiar/asn1-schema'
       - asn1js
 
-  '@kong-ui-public/entities-consumer-credentials@3.12.33(@kong-ui-public/entities-shared@3.76.1(4cf17781a8880ccc0e319e3813cc3d9d))(@kong-ui-public/i18n@2.5.2(vue@3.5.47(typescript@5.9.3)))(@kong/icons@1.65.0(vue@3.5.47(typescript@5.9.3)))(@kong/kongponents@9.66.19(vue-router@5.6.1(@vue/compiler-sfc@3.5.47)(esbuild@0.27.2)(pinia@4.1.1(@vue/devtools-api@8.2.1)(typescript@5.9.3)(vue@3.5.47(typescript@5.9.3)))(rolldown@1.6.0)(rollup@4.52.5)(vite@8.4.6(@types/node@20.4.2)(esbuild@0.27.2)(sass@1.80.3)(terser@5.51.4)(yaml@2.9.0))(vue@3.5.47(typescript@5.9.3)))(vue@3.5.47(typescript@5.9.3)))(axios@1.22.0)(vue-router@5.6.1(@vue/compiler-sfc@3.5.47)(esbuild@0.27.2)(pinia@4.1.1(@vue/devtools-api@8.2.1)(typescript@5.9.3)(vue@3.5.47(typescript@5.9.3)))(rolldown@1.6.0)(rollup@4.52.5)(vite@8.4.6(@types/node@20.4.2)(esbuild@0.27.2)(sass@1.80.3)(terser@5.51.4)(yaml@2.9.0))(vue@3.5.47(typescript@5.9.3)))(vue@3.5.47(typescript@5.9.3))':
+  '@kong-ui-public/entities-consumer-credentials@3.12.33(@kong-ui-public/entities-shared@3.76.1(0434bb85b16bb0e006f6716113b21fac))(@kong-ui-public/i18n@2.5.2(vue@3.5.48(typescript@5.9.3)))(@kong/icons@1.65.0(vue@3.5.48(typescript@5.9.3)))(@kong/kongponents@9.66.19(vue-router@5.6.1(@vue/compiler-sfc@3.5.48)(esbuild@0.27.2)(pinia@4.1.1(@vue/devtools-api@8.2.1)(typescript@5.9.3)(vue@3.5.48(typescript@5.9.3)))(rolldown@1.6.0)(rollup@4.52.5)(vite@8.4.6(@types/node@20.4.2)(esbuild@0.27.2)(sass@1.80.3)(terser@5.51.4)(yaml@2.9.0))(vue@3.5.48(typescript@5.9.3)))(vue@3.5.48(typescript@5.9.3)))(axios@1.22.0)(vue-router@5.6.1(@vue/compiler-sfc@3.5.48)(esbuild@0.27.2)(pinia@4.1.1(@vue/devtools-api@8.2.1)(typescript@5.9.3)(vue@3.5.48(typescript@5.9.3)))(rolldown@1.6.0)(rollup@4.52.5)(vite@8.4.6(@types/node@20.4.2)(esbuild@0.27.2)(sass@1.80.3)(terser@5.51.4)(yaml@2.9.0))(vue@3.5.48(typescript@5.9.3)))(vue@3.5.48(typescript@5.9.3))':
     dependencies:
-      '@kong-ui-public/entities-shared': 3.76.1(4cf17781a8880ccc0e319e3813cc3d9d)
-      '@kong-ui-public/i18n': 2.5.2(vue@3.5.47(typescript@5.9.3))
-      '@kong/icons': 1.65.0(vue@3.5.47(typescript@5.9.3))
-      '@kong/kongponents': 9.66.19(vue-router@5.6.1(@vue/compiler-sfc@3.5.47)(esbuild@0.27.2)(pinia@4.1.1(@vue/devtools-api@8.2.1)(typescript@5.9.3)(vue@3.5.47(typescript@5.9.3)))(rolldown@1.6.0)(rollup@4.52.5)(vite@8.4.6(@types/node@20.4.2)(esbuild@0.27.2)(sass@1.80.3)(terser@5.51.4)(yaml@2.9.0))(vue@3.5.47(typescript@5.9.3)))(vue@3.5.47(typescript@5.9.3))
+      '@kong-ui-public/entities-shared': 3.76.1(0434bb85b16bb0e006f6716113b21fac)
+      '@kong-ui-public/i18n': 2.5.2(vue@3.5.48(typescript@5.9.3))
+      '@kong/icons': 1.65.0(vue@3.5.48(typescript@5.9.3))
+      '@kong/kongponents': 9.66.19(vue-router@5.6.1(@vue/compiler-sfc@3.5.48)(esbuild@0.27.2)(pinia@4.1.1(@vue/devtools-api@8.2.1)(typescript@5.9.3)(vue@3.5.48(typescript@5.9.3)))(rolldown@1.6.0)(rollup@4.52.5)(vite@8.4.6(@types/node@20.4.2)(esbuild@0.27.2)(sass@1.80.3)(terser@5.51.4)(yaml@2.9.0))(vue@3.5.48(typescript@5.9.3)))(vue@3.5.48(typescript@5.9.3))
       axios: 1.22.0
-      vue: 3.5.47(typescript@5.9.3)
-      vue-router: 5.6.1(@vue/compiler-sfc@3.5.47)(esbuild@0.27.2)(pinia@4.1.1(@vue/devtools-api@8.2.1)(typescript@5.9.3)(vue@3.5.47(typescript@5.9.3)))(rolldown@1.6.0)(rollup@4.52.5)(vite@8.4.6(@types/node@20.4.2)(esbuild@0.27.2)(sass@1.80.3)(terser@5.51.4)(yaml@2.9.0))(vue@3.5.47(typescript@5.9.3))
+      vue: 3.5.48(typescript@5.9.3)
+      vue-router: 5.6.1(@vue/compiler-sfc@3.5.48)(esbuild@0.27.2)(pinia@4.1.1(@vue/devtools-api@8.2.1)(typescript@5.9.3)(vue@3.5.48(typescript@5.9.3)))(rolldown@1.6.0)(rollup@4.52.5)(vite@8.4.6(@types/node@20.4.2)(esbuild@0.27.2)(sass@1.80.3)(terser@5.51.4)(yaml@2.9.0))(vue@3.5.48(typescript@5.9.3))
 
-  '@kong-ui-public/entities-consumer-groups@4.9.11(@kong-ui-public/entities-shared@3.76.1(4cf17781a8880ccc0e319e3813cc3d9d))(@kong-ui-public/i18n@2.5.2(vue@3.5.47(typescript@5.9.3)))(@kong/icons@1.65.0(vue@3.5.47(typescript@5.9.3)))(@kong/kongponents@9.66.19(vue-router@5.6.1(@vue/compiler-sfc@3.5.47)(esbuild@0.27.2)(pinia@4.1.1(@vue/devtools-api@8.2.1)(typescript@5.9.3)(vue@3.5.47(typescript@5.9.3)))(rolldown@1.6.0)(rollup@4.52.5)(vite@8.4.6(@types/node@20.4.2)(esbuild@0.27.2)(sass@1.80.3)(terser@5.51.4)(yaml@2.9.0))(vue@3.5.47(typescript@5.9.3)))(vue@3.5.47(typescript@5.9.3)))(axios@1.22.0)(vue-router@5.6.1(@vue/compiler-sfc@3.5.47)(esbuild@0.27.2)(pinia@4.1.1(@vue/devtools-api@8.2.1)(typescript@5.9.3)(vue@3.5.47(typescript@5.9.3)))(rolldown@1.6.0)(rollup@4.52.5)(vite@8.4.6(@types/node@20.4.2)(esbuild@0.27.2)(sass@1.80.3)(terser@5.51.4)(yaml@2.9.0))(vue@3.5.47(typescript@5.9.3)))(vue@3.5.47(typescript@5.9.3))':
+  '@kong-ui-public/entities-consumer-groups@4.9.11(@kong-ui-public/entities-shared@3.76.1(0434bb85b16bb0e006f6716113b21fac))(@kong-ui-public/i18n@2.5.2(vue@3.5.48(typescript@5.9.3)))(@kong/icons@1.65.0(vue@3.5.48(typescript@5.9.3)))(@kong/kongponents@9.66.19(vue-router@5.6.1(@vue/compiler-sfc@3.5.48)(esbuild@0.27.2)(pinia@4.1.1(@vue/devtools-api@8.2.1)(typescript@5.9.3)(vue@3.5.48(typescript@5.9.3)))(rolldown@1.6.0)(rollup@4.52.5)(vite@8.4.6(@types/node@20.4.2)(esbuild@0.27.2)(sass@1.80.3)(terser@5.51.4)(yaml@2.9.0))(vue@3.5.48(typescript@5.9.3)))(vue@3.5.48(typescript@5.9.3)))(axios@1.22.0)(vue-router@5.6.1(@vue/compiler-sfc@3.5.48)(esbuild@0.27.2)(pinia@4.1.1(@vue/devtools-api@8.2.1)(typescript@5.9.3)(vue@3.5.48(typescript@5.9.3)))(rolldown@1.6.0)(rollup@4.52.5)(vite@8.4.6(@types/node@20.4.2)(esbuild@0.27.2)(sass@1.80.3)(terser@5.51.4)(yaml@2.9.0))(vue@3.5.48(typescript@5.9.3)))(vue@3.5.48(typescript@5.9.3))':
     dependencies:
-      '@kong-ui-public/entities-shared': 3.76.1(4cf17781a8880ccc0e319e3813cc3d9d)
-      '@kong-ui-public/i18n': 2.5.2(vue@3.5.47(typescript@5.9.3))
-      '@kong/icons': 1.65.0(vue@3.5.47(typescript@5.9.3))
-      '@kong/kongponents': 9.66.19(vue-router@5.6.1(@vue/compiler-sfc@3.5.47)(esbuild@0.27.2)(pinia@4.1.1(@vue/devtools-api@8.2.1)(typescript@5.9.3)(vue@3.5.47(typescript@5.9.3)))(rolldown@1.6.0)(rollup@4.52.5)(vite@8.4.6(@types/node@20.4.2)(esbuild@0.27.2)(sass@1.80.3)(terser@5.51.4)(yaml@2.9.0))(vue@3.5.47(typescript@5.9.3)))(vue@3.5.47(typescript@5.9.3))
+      '@kong-ui-public/entities-shared': 3.76.1(0434bb85b16bb0e006f6716113b21fac)
+      '@kong-ui-public/i18n': 2.5.2(vue@3.5.48(typescript@5.9.3))
+      '@kong/icons': 1.65.0(vue@3.5.48(typescript@5.9.3))
+      '@kong/kongponents': 9.66.19(vue-router@5.6.1(@vue/compiler-sfc@3.5.48)(esbuild@0.27.2)(pinia@4.1.1(@vue/devtools-api@8.2.1)(typescript@5.9.3)(vue@3.5.48(typescript@5.9.3)))(rolldown@1.6.0)(rollup@4.52.5)(vite@8.4.6(@types/node@20.4.2)(esbuild@0.27.2)(sass@1.80.3)(terser@5.51.4)(yaml@2.9.0))(vue@3.5.48(typescript@5.9.3)))(vue@3.5.48(typescript@5.9.3))
       axios: 1.22.0
-      vue: 3.5.47(typescript@5.9.3)
-      vue-router: 5.6.1(@vue/compiler-sfc@3.5.47)(esbuild@0.27.2)(pinia@4.1.1(@vue/devtools-api@8.2.1)(typescript@5.9.3)(vue@3.5.47(typescript@5.9.3)))(rolldown@1.6.0)(rollup@4.52.5)(vite@8.4.6(@types/node@20.4.2)(esbuild@0.27.2)(sass@1.80.3)(terser@5.51.4)(yaml@2.9.0))(vue@3.5.47(typescript@5.9.3))
+      vue: 3.5.48(typescript@5.9.3)
+      vue-router: 5.6.1(@vue/compiler-sfc@3.5.48)(esbuild@0.27.2)(pinia@4.1.1(@vue/devtools-api@8.2.1)(typescript@5.9.3)(vue@3.5.48(typescript@5.9.3)))(rolldown@1.6.0)(rollup@4.52.5)(vite@8.4.6(@types/node@20.4.2)(esbuild@0.27.2)(sass@1.80.3)(terser@5.51.4)(yaml@2.9.0))(vue@3.5.48(typescript@5.9.3))
 
-  '@kong-ui-public/entities-consumers@4.11.1(@kong-ui-public/entities-shared@3.76.1(4cf17781a8880ccc0e319e3813cc3d9d))(@kong-ui-public/i18n@2.5.2(vue@3.5.47(typescript@5.9.3)))(@kong/icons@1.65.0(vue@3.5.47(typescript@5.9.3)))(@kong/kongponents@9.66.19(vue-router@5.6.1(@vue/compiler-sfc@3.5.47)(esbuild@0.27.2)(pinia@4.1.1(@vue/devtools-api@8.2.1)(typescript@5.9.3)(vue@3.5.47(typescript@5.9.3)))(rolldown@1.6.0)(rollup@4.52.5)(vite@8.4.6(@types/node@20.4.2)(esbuild@0.27.2)(sass@1.80.3)(terser@5.51.4)(yaml@2.9.0))(vue@3.5.47(typescript@5.9.3)))(vue@3.5.47(typescript@5.9.3)))(axios@1.22.0)(vue-router@5.6.1(@vue/compiler-sfc@3.5.47)(esbuild@0.27.2)(pinia@4.1.1(@vue/devtools-api@8.2.1)(typescript@5.9.3)(vue@3.5.47(typescript@5.9.3)))(rolldown@1.6.0)(rollup@4.52.5)(vite@8.4.6(@types/node@20.4.2)(esbuild@0.27.2)(sass@1.80.3)(terser@5.51.4)(yaml@2.9.0))(vue@3.5.47(typescript@5.9.3)))(vue@3.5.47(typescript@5.9.3))':
+  '@kong-ui-public/entities-consumers@4.11.1(@kong-ui-public/entities-shared@3.76.1(0434bb85b16bb0e006f6716113b21fac))(@kong-ui-public/i18n@2.5.2(vue@3.5.48(typescript@5.9.3)))(@kong/icons@1.65.0(vue@3.5.48(typescript@5.9.3)))(@kong/kongponents@9.66.19(vue-router@5.6.1(@vue/compiler-sfc@3.5.48)(esbuild@0.27.2)(pinia@4.1.1(@vue/devtools-api@8.2.1)(typescript@5.9.3)(vue@3.5.48(typescript@5.9.3)))(rolldown@1.6.0)(rollup@4.52.5)(vite@8.4.6(@types/node@20.4.2)(esbuild@0.27.2)(sass@1.80.3)(terser@5.51.4)(yaml@2.9.0))(vue@3.5.48(typescript@5.9.3)))(vue@3.5.48(typescript@5.9.3)))(axios@1.22.0)(vue-router@5.6.1(@vue/compiler-sfc@3.5.48)(esbuild@0.27.2)(pinia@4.1.1(@vue/devtools-api@8.2.1)(typescript@5.9.3)(vue@3.5.48(typescript@5.9.3)))(rolldown@1.6.0)(rollup@4.52.5)(vite@8.4.6(@types/node@20.4.2)(esbuild@0.27.2)(sass@1.80.3)(terser@5.51.4)(yaml@2.9.0))(vue@3.5.48(typescript@5.9.3)))(vue@3.5.48(typescript@5.9.3))':
     dependencies:
-      '@kong-ui-public/entities-shared': 3.76.1(4cf17781a8880ccc0e319e3813cc3d9d)
-      '@kong-ui-public/i18n': 2.5.2(vue@3.5.47(typescript@5.9.3))
-      '@kong/icons': 1.65.0(vue@3.5.47(typescript@5.9.3))
-      '@kong/kongponents': 9.66.19(vue-router@5.6.1(@vue/compiler-sfc@3.5.47)(esbuild@0.27.2)(pinia@4.1.1(@vue/devtools-api@8.2.1)(typescript@5.9.3)(vue@3.5.47(typescript@5.9.3)))(rolldown@1.6.0)(rollup@4.52.5)(vite@8.4.6(@types/node@20.4.2)(esbuild@0.27.2)(sass@1.80.3)(terser@5.51.4)(yaml@2.9.0))(vue@3.5.47(typescript@5.9.3)))(vue@3.5.47(typescript@5.9.3))
+      '@kong-ui-public/entities-shared': 3.76.1(0434bb85b16bb0e006f6716113b21fac)
+      '@kong-ui-public/i18n': 2.5.2(vue@3.5.48(typescript@5.9.3))
+      '@kong/icons': 1.65.0(vue@3.5.48(typescript@5.9.3))
+      '@kong/kongponents': 9.66.19(vue-router@5.6.1(@vue/compiler-sfc@3.5.48)(esbuild@0.27.2)(pinia@4.1.1(@vue/devtools-api@8.2.1)(typescript@5.9.3)(vue@3.5.48(typescript@5.9.3)))(rolldown@1.6.0)(rollup@4.52.5)(vite@8.4.6(@types/node@20.4.2)(esbuild@0.27.2)(sass@1.80.3)(terser@5.51.4)(yaml@2.9.0))(vue@3.5.48(typescript@5.9.3)))(vue@3.5.48(typescript@5.9.3))
       axios: 1.22.0
-      vue: 3.5.47(typescript@5.9.3)
-      vue-router: 5.6.1(@vue/compiler-sfc@3.5.47)(esbuild@0.27.2)(pinia@4.1.1(@vue/devtools-api@8.2.1)(typescript@5.9.3)(vue@3.5.47(typescript@5.9.3)))(rolldown@1.6.0)(rollup@4.52.5)(vite@8.4.6(@types/node@20.4.2)(esbuild@0.27.2)(sass@1.80.3)(terser@5.51.4)(yaml@2.9.0))(vue@3.5.47(typescript@5.9.3))
+      vue: 3.5.48(typescript@5.9.3)
+      vue-router: 5.6.1(@vue/compiler-sfc@3.5.48)(esbuild@0.27.2)(pinia@4.1.1(@vue/devtools-api@8.2.1)(typescript@5.9.3)(vue@3.5.48(typescript@5.9.3)))(rolldown@1.6.0)(rollup@4.52.5)(vite@8.4.6(@types/node@20.4.2)(esbuild@0.27.2)(sass@1.80.3)(terser@5.51.4)(yaml@2.9.0))(vue@3.5.48(typescript@5.9.3))
 
-  '@kong-ui-public/entities-gateway-services@3.32.2(@kong-ui-public/entities-shared@3.76.1(4cf17781a8880ccc0e319e3813cc3d9d))(@kong-ui-public/i18n@2.5.2(vue@3.5.47(typescript@5.9.3)))(@kong/icons@1.65.0(vue@3.5.47(typescript@5.9.3)))(@kong/kongponents@9.66.19(vue-router@5.6.1(@vue/compiler-sfc@3.5.47)(esbuild@0.27.2)(pinia@4.1.1(@vue/devtools-api@8.2.1)(typescript@5.9.3)(vue@3.5.47(typescript@5.9.3)))(rolldown@1.6.0)(rollup@4.52.5)(vite@8.4.6(@types/node@20.4.2)(esbuild@0.27.2)(sass@1.80.3)(terser@5.51.4)(yaml@2.9.0))(vue@3.5.47(typescript@5.9.3)))(vue@3.5.47(typescript@5.9.3)))(@peculiar/asn1-schema@2.11.1)(asn1js@3.1.0)(axios@1.22.0)(vue-router@5.6.1(@vue/compiler-sfc@3.5.47)(esbuild@0.27.2)(pinia@4.1.1(@vue/devtools-api@8.2.1)(typescript@5.9.3)(vue@3.5.47(typescript@5.9.3)))(rolldown@1.6.0)(rollup@4.52.5)(vite@8.4.6(@types/node@20.4.2)(esbuild@0.27.2)(sass@1.80.3)(terser@5.51.4)(yaml@2.9.0))(vue@3.5.47(typescript@5.9.3)))(vue@3.5.47(typescript@5.9.3))':
+  '@kong-ui-public/entities-gateway-services@3.32.2(@kong-ui-public/entities-shared@3.76.1(0434bb85b16bb0e006f6716113b21fac))(@kong-ui-public/i18n@2.5.2(vue@3.5.48(typescript@5.9.3)))(@kong/icons@1.65.0(vue@3.5.48(typescript@5.9.3)))(@kong/kongponents@9.66.19(vue-router@5.6.1(@vue/compiler-sfc@3.5.48)(esbuild@0.27.2)(pinia@4.1.1(@vue/devtools-api@8.2.1)(typescript@5.9.3)(vue@3.5.48(typescript@5.9.3)))(rolldown@1.6.0)(rollup@4.52.5)(vite@8.4.6(@types/node@20.4.2)(esbuild@0.27.2)(sass@1.80.3)(terser@5.51.4)(yaml@2.9.0))(vue@3.5.48(typescript@5.9.3)))(vue@3.5.48(typescript@5.9.3)))(@peculiar/asn1-schema@2.11.1)(asn1js@3.1.0)(axios@1.22.0)(vue-router@5.6.1(@vue/compiler-sfc@3.5.48)(esbuild@0.27.2)(pinia@4.1.1(@vue/devtools-api@8.2.1)(typescript@5.9.3)(vue@3.5.48(typescript@5.9.3)))(rolldown@1.6.0)(rollup@4.52.5)(vite@8.4.6(@types/node@20.4.2)(esbuild@0.27.2)(sass@1.80.3)(terser@5.51.4)(yaml@2.9.0))(vue@3.5.48(typescript@5.9.3)))(vue@3.5.48(typescript@5.9.3))':
     dependencies:
-      '@kong-ui-public/entities-shared': 3.76.1(4cf17781a8880ccc0e319e3813cc3d9d)
-      '@kong-ui-public/i18n': 2.5.2(vue@3.5.47(typescript@5.9.3))
-      '@kong/icons': 1.65.0(vue@3.5.47(typescript@5.9.3))
-      '@kong/kongponents': 9.66.19(vue-router@5.6.1(@vue/compiler-sfc@3.5.47)(esbuild@0.27.2)(pinia@4.1.1(@vue/devtools-api@8.2.1)(typescript@5.9.3)(vue@3.5.47(typescript@5.9.3)))(rolldown@1.6.0)(rollup@4.52.5)(vite@8.4.6(@types/node@20.4.2)(esbuild@0.27.2)(sass@1.80.3)(terser@5.51.4)(yaml@2.9.0))(vue@3.5.47(typescript@5.9.3)))(vue@3.5.47(typescript@5.9.3))
+      '@kong-ui-public/entities-shared': 3.76.1(0434bb85b16bb0e006f6716113b21fac)
+      '@kong-ui-public/i18n': 2.5.2(vue@3.5.48(typescript@5.9.3))
+      '@kong/icons': 1.65.0(vue@3.5.48(typescript@5.9.3))
+      '@kong/kongponents': 9.66.19(vue-router@5.6.1(@vue/compiler-sfc@3.5.48)(esbuild@0.27.2)(pinia@4.1.1(@vue/devtools-api@8.2.1)(typescript@5.9.3)(vue@3.5.48(typescript@5.9.3)))(rolldown@1.6.0)(rollup@4.52.5)(vite@8.4.6(@types/node@20.4.2)(esbuild@0.27.2)(sass@1.80.3)(terser@5.51.4)(yaml@2.9.0))(vue@3.5.48(typescript@5.9.3)))(vue@3.5.48(typescript@5.9.3))
       '@peculiar/x509': 3.1.0(@peculiar/asn1-schema@2.11.1)(asn1js@3.1.0)
       axios: 1.22.0
       reflect-metadata: 0.2.2
-      vue: 3.5.47(typescript@5.9.3)
-      vue-router: 5.6.1(@vue/compiler-sfc@3.5.47)(esbuild@0.27.2)(pinia@4.1.1(@vue/devtools-api@8.2.1)(typescript@5.9.3)(vue@3.5.47(typescript@5.9.3)))(rolldown@1.6.0)(rollup@4.52.5)(vite@8.4.6(@types/node@20.4.2)(esbuild@0.27.2)(sass@1.80.3)(terser@5.51.4)(yaml@2.9.0))(vue@3.5.47(typescript@5.9.3))
+      vue: 3.5.48(typescript@5.9.3)
+      vue-router: 5.6.1(@vue/compiler-sfc@3.5.48)(esbuild@0.27.2)(pinia@4.1.1(@vue/devtools-api@8.2.1)(typescript@5.9.3)(vue@3.5.48(typescript@5.9.3)))(rolldown@1.6.0)(rollup@4.52.5)(vite@8.4.6(@types/node@20.4.2)(esbuild@0.27.2)(sass@1.80.3)(terser@5.51.4)(yaml@2.9.0))(vue@3.5.48(typescript@5.9.3))
     transitivePeerDependencies:
       - '@peculiar/asn1-schema'
       - asn1js
 
-  '@kong-ui-public/entities-key-sets@3.17.1(@kong-ui-public/entities-shared@3.76.1(4cf17781a8880ccc0e319e3813cc3d9d))(@kong-ui-public/i18n@2.5.2(vue@3.5.47(typescript@5.9.3)))(@kong/icons@1.65.0(vue@3.5.47(typescript@5.9.3)))(@kong/kongponents@9.66.19(vue-router@5.6.1(@vue/compiler-sfc@3.5.47)(esbuild@0.27.2)(pinia@4.1.1(@vue/devtools-api@8.2.1)(typescript@5.9.3)(vue@3.5.47(typescript@5.9.3)))(rolldown@1.6.0)(rollup@4.52.5)(vite@8.4.6(@types/node@20.4.2)(esbuild@0.27.2)(sass@1.80.3)(terser@5.51.4)(yaml@2.9.0))(vue@3.5.47(typescript@5.9.3)))(vue@3.5.47(typescript@5.9.3)))(axios@1.22.0)(vue-router@5.6.1(@vue/compiler-sfc@3.5.47)(esbuild@0.27.2)(pinia@4.1.1(@vue/devtools-api@8.2.1)(typescript@5.9.3)(vue@3.5.47(typescript@5.9.3)))(rolldown@1.6.0)(rollup@4.52.5)(vite@8.4.6(@types/node@20.4.2)(esbuild@0.27.2)(sass@1.80.3)(terser@5.51.4)(yaml@2.9.0))(vue@3.5.47(typescript@5.9.3)))(vue@3.5.47(typescript@5.9.3))':
+  '@kong-ui-public/entities-key-sets@3.17.1(@kong-ui-public/entities-shared@3.76.1(0434bb85b16bb0e006f6716113b21fac))(@kong-ui-public/i18n@2.5.2(vue@3.5.48(typescript@5.9.3)))(@kong/icons@1.65.0(vue@3.5.48(typescript@5.9.3)))(@kong/kongponents@9.66.19(vue-router@5.6.1(@vue/compiler-sfc@3.5.48)(esbuild@0.27.2)(pinia@4.1.1(@vue/devtools-api@8.2.1)(typescript@5.9.3)(vue@3.5.48(typescript@5.9.3)))(rolldown@1.6.0)(rollup@4.52.5)(vite@8.4.6(@types/node@20.4.2)(esbuild@0.27.2)(sass@1.80.3)(terser@5.51.4)(yaml@2.9.0))(vue@3.5.48(typescript@5.9.3)))(vue@3.5.48(typescript@5.9.3)))(axios@1.22.0)(vue-router@5.6.1(@vue/compiler-sfc@3.5.48)(esbuild@0.27.2)(pinia@4.1.1(@vue/devtools-api@8.2.1)(typescript@5.9.3)(vue@3.5.48(typescript@5.9.3)))(rolldown@1.6.0)(rollup@4.52.5)(vite@8.4.6(@types/node@20.4.2)(esbuild@0.27.2)(sass@1.80.3)(terser@5.51.4)(yaml@2.9.0))(vue@3.5.48(typescript@5.9.3)))(vue@3.5.48(typescript@5.9.3))':
     dependencies:
-      '@kong-ui-public/entities-shared': 3.76.1(4cf17781a8880ccc0e319e3813cc3d9d)
-      '@kong-ui-public/i18n': 2.5.2(vue@3.5.47(typescript@5.9.3))
-      '@kong/icons': 1.65.0(vue@3.5.47(typescript@5.9.3))
-      '@kong/kongponents': 9.66.19(vue-router@5.6.1(@vue/compiler-sfc@3.5.47)(esbuild@0.27.2)(pinia@4.1.1(@vue/devtools-api@8.2.1)(typescript@5.9.3)(vue@3.5.47(typescript@5.9.3)))(rolldown@1.6.0)(rollup@4.52.5)(vite@8.4.6(@types/node@20.4.2)(esbuild@0.27.2)(sass@1.80.3)(terser@5.51.4)(yaml@2.9.0))(vue@3.5.47(typescript@5.9.3)))(vue@3.5.47(typescript@5.9.3))
+      '@kong-ui-public/entities-shared': 3.76.1(0434bb85b16bb0e006f6716113b21fac)
+      '@kong-ui-public/i18n': 2.5.2(vue@3.5.48(typescript@5.9.3))
+      '@kong/icons': 1.65.0(vue@3.5.48(typescript@5.9.3))
+      '@kong/kongponents': 9.66.19(vue-router@5.6.1(@vue/compiler-sfc@3.5.48)(esbuild@0.27.2)(pinia@4.1.1(@vue/devtools-api@8.2.1)(typescript@5.9.3)(vue@3.5.48(typescript@5.9.3)))(rolldown@1.6.0)(rollup@4.52.5)(vite@8.4.6(@types/node@20.4.2)(esbuild@0.27.2)(sass@1.80.3)(terser@5.51.4)(yaml@2.9.0))(vue@3.5.48(typescript@5.9.3)))(vue@3.5.48(typescript@5.9.3))
       axios: 1.22.0
-      vue: 3.5.47(typescript@5.9.3)
-      vue-router: 5.6.1(@vue/compiler-sfc@3.5.47)(esbuild@0.27.2)(pinia@4.1.1(@vue/devtools-api@8.2.1)(typescript@5.9.3)(vue@3.5.47(typescript@5.9.3)))(rolldown@1.6.0)(rollup@4.52.5)(vite@8.4.6(@types/node@20.4.2)(esbuild@0.27.2)(sass@1.80.3)(terser@5.51.4)(yaml@2.9.0))(vue@3.5.47(typescript@5.9.3))
+      vue: 3.5.48(typescript@5.9.3)
+      vue-router: 5.6.1(@vue/compiler-sfc@3.5.48)(esbuild@0.27.2)(pinia@4.1.1(@vue/devtools-api@8.2.1)(typescript@5.9.3)(vue@3.5.48(typescript@5.9.3)))(rolldown@1.6.0)(rollup@4.52.5)(vite@8.4.6(@types/node@20.4.2)(esbuild@0.27.2)(sass@1.80.3)(terser@5.51.4)(yaml@2.9.0))(vue@3.5.48(typescript@5.9.3))
 
-  '@kong-ui-public/entities-keys@3.19.1(@kong-ui-public/entities-shared@3.76.1(4cf17781a8880ccc0e319e3813cc3d9d))(@kong-ui-public/i18n@2.5.2(vue@3.5.47(typescript@5.9.3)))(@kong/icons@1.65.0(vue@3.5.47(typescript@5.9.3)))(@kong/kongponents@9.66.19(vue-router@5.6.1(@vue/compiler-sfc@3.5.47)(esbuild@0.27.2)(pinia@4.1.1(@vue/devtools-api@8.2.1)(typescript@5.9.3)(vue@3.5.47(typescript@5.9.3)))(rolldown@1.6.0)(rollup@4.52.5)(vite@8.4.6(@types/node@20.4.2)(esbuild@0.27.2)(sass@1.80.3)(terser@5.51.4)(yaml@2.9.0))(vue@3.5.47(typescript@5.9.3)))(vue@3.5.47(typescript@5.9.3)))(axios@1.22.0)(vue-router@5.6.1(@vue/compiler-sfc@3.5.47)(esbuild@0.27.2)(pinia@4.1.1(@vue/devtools-api@8.2.1)(typescript@5.9.3)(vue@3.5.47(typescript@5.9.3)))(rolldown@1.6.0)(rollup@4.52.5)(vite@8.4.6(@types/node@20.4.2)(esbuild@0.27.2)(sass@1.80.3)(terser@5.51.4)(yaml@2.9.0))(vue@3.5.47(typescript@5.9.3)))(vue@3.5.47(typescript@5.9.3))':
+  '@kong-ui-public/entities-keys@3.19.1(@kong-ui-public/entities-shared@3.76.1(0434bb85b16bb0e006f6716113b21fac))(@kong-ui-public/i18n@2.5.2(vue@3.5.48(typescript@5.9.3)))(@kong/icons@1.65.0(vue@3.5.48(typescript@5.9.3)))(@kong/kongponents@9.66.19(vue-router@5.6.1(@vue/compiler-sfc@3.5.48)(esbuild@0.27.2)(pinia@4.1.1(@vue/devtools-api@8.2.1)(typescript@5.9.3)(vue@3.5.48(typescript@5.9.3)))(rolldown@1.6.0)(rollup@4.52.5)(vite@8.4.6(@types/node@20.4.2)(esbuild@0.27.2)(sass@1.80.3)(terser@5.51.4)(yaml@2.9.0))(vue@3.5.48(typescript@5.9.3)))(vue@3.5.48(typescript@5.9.3)))(axios@1.22.0)(vue-router@5.6.1(@vue/compiler-sfc@3.5.48)(esbuild@0.27.2)(pinia@4.1.1(@vue/devtools-api@8.2.1)(typescript@5.9.3)(vue@3.5.48(typescript@5.9.3)))(rolldown@1.6.0)(rollup@4.52.5)(vite@8.4.6(@types/node@20.4.2)(esbuild@0.27.2)(sass@1.80.3)(terser@5.51.4)(yaml@2.9.0))(vue@3.5.48(typescript@5.9.3)))(vue@3.5.48(typescript@5.9.3))':
     dependencies:
-      '@kong-ui-public/entities-shared': 3.76.1(4cf17781a8880ccc0e319e3813cc3d9d)
-      '@kong-ui-public/i18n': 2.5.2(vue@3.5.47(typescript@5.9.3))
-      '@kong/icons': 1.65.0(vue@3.5.47(typescript@5.9.3))
-      '@kong/kongponents': 9.66.19(vue-router@5.6.1(@vue/compiler-sfc@3.5.47)(esbuild@0.27.2)(pinia@4.1.1(@vue/devtools-api@8.2.1)(typescript@5.9.3)(vue@3.5.47(typescript@5.9.3)))(rolldown@1.6.0)(rollup@4.52.5)(vite@8.4.6(@types/node@20.4.2)(esbuild@0.27.2)(sass@1.80.3)(terser@5.51.4)(yaml@2.9.0))(vue@3.5.47(typescript@5.9.3)))(vue@3.5.47(typescript@5.9.3))
+      '@kong-ui-public/entities-shared': 3.76.1(0434bb85b16bb0e006f6716113b21fac)
+      '@kong-ui-public/i18n': 2.5.2(vue@3.5.48(typescript@5.9.3))
+      '@kong/icons': 1.65.0(vue@3.5.48(typescript@5.9.3))
+      '@kong/kongponents': 9.66.19(vue-router@5.6.1(@vue/compiler-sfc@3.5.48)(esbuild@0.27.2)(pinia@4.1.1(@vue/devtools-api@8.2.1)(typescript@5.9.3)(vue@3.5.48(typescript@5.9.3)))(rolldown@1.6.0)(rollup@4.52.5)(vite@8.4.6(@types/node@20.4.2)(esbuild@0.27.2)(sass@1.80.3)(terser@5.51.4)(yaml@2.9.0))(vue@3.5.48(typescript@5.9.3)))(vue@3.5.48(typescript@5.9.3))
       axios: 1.22.0
-      vue: 3.5.47(typescript@5.9.3)
-      vue-router: 5.6.1(@vue/compiler-sfc@3.5.47)(esbuild@0.27.2)(pinia@4.1.1(@vue/devtools-api@8.2.1)(typescript@5.9.3)(vue@3.5.47(typescript@5.9.3)))(rolldown@1.6.0)(rollup@4.52.5)(vite@8.4.6(@types/node@20.4.2)(esbuild@0.27.2)(sass@1.80.3)(terser@5.51.4)(yaml@2.9.0))(vue@3.5.47(typescript@5.9.3))
+      vue: 3.5.48(typescript@5.9.3)
+      vue-router: 5.6.1(@vue/compiler-sfc@3.5.48)(esbuild@0.27.2)(pinia@4.1.1(@vue/devtools-api@8.2.1)(typescript@5.9.3)(vue@3.5.48(typescript@5.9.3)))(rolldown@1.6.0)(rollup@4.52.5)(vite@8.4.6(@types/node@20.4.2)(esbuild@0.27.2)(sass@1.80.3)(terser@5.51.4)(yaml@2.9.0))(vue@3.5.48(typescript@5.9.3))
 
-  '@kong-ui-public/entities-plugins-icon@1.9.0(@kong-ui-public/entities-plugins-metadata@1.19.0)(vue@3.5.47(typescript@5.9.3))':
+  '@kong-ui-public/entities-plugins-icon@1.9.0(@kong-ui-public/entities-plugins-metadata@1.19.0)(vue@3.5.48(typescript@5.9.3))':
     dependencies:
       '@kong-ui-public/entities-plugins-metadata': 1.19.0
-      vue: 3.5.47(typescript@5.9.3)
+      vue: 3.5.48(typescript@5.9.3)
 
-  '@kong-ui-public/entities-plugins-icon@1.9.1(@kong-ui-public/entities-plugins-metadata@1.19.0)(vue@3.5.47(typescript@5.9.3))':
+  '@kong-ui-public/entities-plugins-icon@1.9.1(@kong-ui-public/entities-plugins-metadata@1.19.0)(vue@3.5.48(typescript@5.9.3))':
     dependencies:
       '@kong-ui-public/entities-plugins-metadata': 1.19.0
-      vue: 3.5.47(typescript@5.9.3)
+      vue: 3.5.48(typescript@5.9.3)
 
   '@kong-ui-public/entities-plugins-metadata@1.19.0': {}
 
-  '@kong-ui-public/entities-plugins@10.4.2(d49f2e4c294a5a09e5dfc73cc1a0eec9)':
+  '@kong-ui-public/entities-plugins@10.4.2(375e28f7c5be6c9ed9ef2556c8171596)':
     dependencies:
-      '@kong-ui-public/entities-consumer-groups': 4.9.11(@kong-ui-public/entities-shared@3.76.1(4cf17781a8880ccc0e319e3813cc3d9d))(@kong-ui-public/i18n@2.5.2(vue@3.5.47(typescript@5.9.3)))(@kong/icons@1.65.0(vue@3.5.47(typescript@5.9.3)))(@kong/kongponents@9.66.19(vue-router@5.6.1(@vue/compiler-sfc@3.5.47)(esbuild@0.27.2)(pinia@4.1.1(@vue/devtools-api@8.2.1)(typescript@5.9.3)(vue@3.5.47(typescript@5.9.3)))(rolldown@1.6.0)(rollup@4.52.5)(vite@8.4.6(@types/node@20.4.2)(esbuild@0.27.2)(sass@1.80.3)(terser@5.51.4)(yaml@2.9.0))(vue@3.5.47(typescript@5.9.3)))(vue@3.5.47(typescript@5.9.3)))(axios@1.22.0)(vue-router@5.6.1(@vue/compiler-sfc@3.5.47)(esbuild@0.27.2)(pinia@4.1.1(@vue/devtools-api@8.2.1)(typescript@5.9.3)(vue@3.5.47(typescript@5.9.3)))(rolldown@1.6.0)(rollup@4.52.5)(vite@8.4.6(@types/node@20.4.2)(esbuild@0.27.2)(sass@1.80.3)(terser@5.51.4)(yaml@2.9.0))(vue@3.5.47(typescript@5.9.3)))(vue@3.5.47(typescript@5.9.3))
-      '@kong-ui-public/entities-consumers': 4.11.1(@kong-ui-public/entities-shared@3.76.1(4cf17781a8880ccc0e319e3813cc3d9d))(@kong-ui-public/i18n@2.5.2(vue@3.5.47(typescript@5.9.3)))(@kong/icons@1.65.0(vue@3.5.47(typescript@5.9.3)))(@kong/kongponents@9.66.19(vue-router@5.6.1(@vue/compiler-sfc@3.5.47)(esbuild@0.27.2)(pinia@4.1.1(@vue/devtools-api@8.2.1)(typescript@5.9.3)(vue@3.5.47(typescript@5.9.3)))(rolldown@1.6.0)(rollup@4.52.5)(vite@8.4.6(@types/node@20.4.2)(esbuild@0.27.2)(sass@1.80.3)(terser@5.51.4)(yaml@2.9.0))(vue@3.5.47(typescript@5.9.3)))(vue@3.5.47(typescript@5.9.3)))(axios@1.22.0)(vue-router@5.6.1(@vue/compiler-sfc@3.5.47)(esbuild@0.27.2)(pinia@4.1.1(@vue/devtools-api@8.2.1)(typescript@5.9.3)(vue@3.5.47(typescript@5.9.3)))(rolldown@1.6.0)(rollup@4.52.5)(vite@8.4.6(@types/node@20.4.2)(esbuild@0.27.2)(sass@1.80.3)(terser@5.51.4)(yaml@2.9.0))(vue@3.5.47(typescript@5.9.3)))(vue@3.5.47(typescript@5.9.3))
-      '@kong-ui-public/entities-gateway-services': 3.32.2(@kong-ui-public/entities-shared@3.76.1(4cf17781a8880ccc0e319e3813cc3d9d))(@kong-ui-public/i18n@2.5.2(vue@3.5.47(typescript@5.9.3)))(@kong/icons@1.65.0(vue@3.5.47(typescript@5.9.3)))(@kong/kongponents@9.66.19(vue-router@5.6.1(@vue/compiler-sfc@3.5.47)(esbuild@0.27.2)(pinia@4.1.1(@vue/devtools-api@8.2.1)(typescript@5.9.3)(vue@3.5.47(typescript@5.9.3)))(rolldown@1.6.0)(rollup@4.52.5)(vite@8.4.6(@types/node@20.4.2)(esbuild@0.27.2)(sass@1.80.3)(terser@5.51.4)(yaml@2.9.0))(vue@3.5.47(typescript@5.9.3)))(vue@3.5.47(typescript@5.9.3)))(@peculiar/asn1-schema@2.11.1)(asn1js@3.1.0)(axios@1.22.0)(vue-router@5.6.1(@vue/compiler-sfc@3.5.47)(esbuild@0.27.2)(pinia@4.1.1(@vue/devtools-api@8.2.1)(typescript@5.9.3)(vue@3.5.47(typescript@5.9.3)))(rolldown@1.6.0)(rollup@4.52.5)(vite@8.4.6(@types/node@20.4.2)(esbuild@0.27.2)(sass@1.80.3)(terser@5.51.4)(yaml@2.9.0))(vue@3.5.47(typescript@5.9.3)))(vue@3.5.47(typescript@5.9.3))
-      '@kong-ui-public/entities-plugins-icon': 1.9.0(@kong-ui-public/entities-plugins-metadata@1.19.0)(vue@3.5.47(typescript@5.9.3))
+      '@kong-ui-public/entities-consumer-groups': 4.9.11(@kong-ui-public/entities-shared@3.76.1(0434bb85b16bb0e006f6716113b21fac))(@kong-ui-public/i18n@2.5.2(vue@3.5.48(typescript@5.9.3)))(@kong/icons@1.65.0(vue@3.5.48(typescript@5.9.3)))(@kong/kongponents@9.66.19(vue-router@5.6.1(@vue/compiler-sfc@3.5.48)(esbuild@0.27.2)(pinia@4.1.1(@vue/devtools-api@8.2.1)(typescript@5.9.3)(vue@3.5.48(typescript@5.9.3)))(rolldown@1.6.0)(rollup@4.52.5)(vite@8.4.6(@types/node@20.4.2)(esbuild@0.27.2)(sass@1.80.3)(terser@5.51.4)(yaml@2.9.0))(vue@3.5.48(typescript@5.9.3)))(vue@3.5.48(typescript@5.9.3)))(axios@1.22.0)(vue-router@5.6.1(@vue/compiler-sfc@3.5.48)(esbuild@0.27.2)(pinia@4.1.1(@vue/devtools-api@8.2.1)(typescript@5.9.3)(vue@3.5.48(typescript@5.9.3)))(rolldown@1.6.0)(rollup@4.52.5)(vite@8.4.6(@types/node@20.4.2)(esbuild@0.27.2)(sass@1.80.3)(terser@5.51.4)(yaml@2.9.0))(vue@3.5.48(typescript@5.9.3)))(vue@3.5.48(typescript@5.9.3))
+      '@kong-ui-public/entities-consumers': 4.11.1(@kong-ui-public/entities-shared@3.76.1(0434bb85b16bb0e006f6716113b21fac))(@kong-ui-public/i18n@2.5.2(vue@3.5.48(typescript@5.9.3)))(@kong/icons@1.65.0(vue@3.5.48(typescript@5.9.3)))(@kong/kongponents@9.66.19(vue-router@5.6.1(@vue/compiler-sfc@3.5.48)(esbuild@0.27.2)(pinia@4.1.1(@vue/devtools-api@8.2.1)(typescript@5.9.3)(vue@3.5.48(typescript@5.9.3)))(rolldown@1.6.0)(rollup@4.52.5)(vite@8.4.6(@types/node@20.4.2)(esbuild@0.27.2)(sass@1.80.3)(terser@5.51.4)(yaml@2.9.0))(vue@3.5.48(typescript@5.9.3)))(vue@3.5.48(typescript@5.9.3)))(axios@1.22.0)(vue-router@5.6.1(@vue/compiler-sfc@3.5.48)(esbuild@0.27.2)(pinia@4.1.1(@vue/devtools-api@8.2.1)(typescript@5.9.3)(vue@3.5.48(typescript@5.9.3)))(rolldown@1.6.0)(rollup@4.52.5)(vite@8.4.6(@types/node@20.4.2)(esbuild@0.27.2)(sass@1.80.3)(terser@5.51.4)(yaml@2.9.0))(vue@3.5.48(typescript@5.9.3)))(vue@3.5.48(typescript@5.9.3))
+      '@kong-ui-public/entities-gateway-services': 3.32.2(@kong-ui-public/entities-shared@3.76.1(0434bb85b16bb0e006f6716113b21fac))(@kong-ui-public/i18n@2.5.2(vue@3.5.48(typescript@5.9.3)))(@kong/icons@1.65.0(vue@3.5.48(typescript@5.9.3)))(@kong/kongponents@9.66.19(vue-router@5.6.1(@vue/compiler-sfc@3.5.48)(esbuild@0.27.2)(pinia@4.1.1(@vue/devtools-api@8.2.1)(typescript@5.9.3)(vue@3.5.48(typescript@5.9.3)))(rolldown@1.6.0)(rollup@4.52.5)(vite@8.4.6(@types/node@20.4.2)(esbuild@0.27.2)(sass@1.80.3)(terser@5.51.4)(yaml@2.9.0))(vue@3.5.48(typescript@5.9.3)))(vue@3.5.48(typescript@5.9.3)))(@peculiar/asn1-schema@2.11.1)(asn1js@3.1.0)(axios@1.22.0)(vue-router@5.6.1(@vue/compiler-sfc@3.5.48)(esbuild@0.27.2)(pinia@4.1.1(@vue/devtools-api@8.2.1)(typescript@5.9.3)(vue@3.5.48(typescript@5.9.3)))(rolldown@1.6.0)(rollup@4.52.5)(vite@8.4.6(@types/node@20.4.2)(esbuild@0.27.2)(sass@1.80.3)(terser@5.51.4)(yaml@2.9.0))(vue@3.5.48(typescript@5.9.3)))(vue@3.5.48(typescript@5.9.3))
+      '@kong-ui-public/entities-plugins-icon': 1.9.0(@kong-ui-public/entities-plugins-metadata@1.19.0)(vue@3.5.48(typescript@5.9.3))
       '@kong-ui-public/entities-plugins-metadata': 1.19.0
-      '@kong-ui-public/entities-redis-configurations': 1.21.16(4c424f81a7ddf1fa8b73bbbd214c5413)
-      '@kong-ui-public/entities-routes': 3.30.1(48694f6539a325ca4e4313df9d14cb64)
-      '@kong-ui-public/entities-shared': 3.76.1(4cf17781a8880ccc0e319e3813cc3d9d)
-      '@kong-ui-public/entities-vaults': 4.21.1(c2b9d1357156c707a7893c992840c9b7)
-      '@kong-ui-public/forms': 4.36.37(96e6358cddc3c3d6b290869e66ad40ab)
-      '@kong-ui-public/freeform': 0.8.3(5b15463562b1b64286b812d727cc1e9d)
-      '@kong-ui-public/i18n': 2.5.2(vue@3.5.47(typescript@5.9.3))
-      '@kong-ui-public/misc-widgets': 2.7.14(@kong-ui-public/i18n@2.5.2(vue@3.5.47(typescript@5.9.3)))(@kong/icons@1.65.0(vue@3.5.47(typescript@5.9.3)))(@kong/kongponents@9.66.19(vue-router@5.6.1(@vue/compiler-sfc@3.5.47)(esbuild@0.27.2)(pinia@4.1.1(@vue/devtools-api@8.2.1)(typescript@5.9.3)(vue@3.5.47(typescript@5.9.3)))(rolldown@1.6.0)(rollup@4.52.5)(vite@8.4.6(@types/node@20.4.2)(esbuild@0.27.2)(sass@1.80.3)(terser@5.51.4)(yaml@2.9.0))(vue@3.5.47(typescript@5.9.3)))(vue@3.5.47(typescript@5.9.3)))(vue@3.5.47(typescript@5.9.3))
-      '@kong-ui-public/monaco-editor': 0.28.10(@kong-ui-public/i18n@2.5.2(vue@3.5.47(typescript@5.9.3)))(@kong/icons@1.65.0(vue@3.5.47(typescript@5.9.3)))(@kong/kongponents@9.66.19(vue-router@5.6.1(@vue/compiler-sfc@3.5.47)(esbuild@0.27.2)(pinia@4.1.1(@vue/devtools-api@8.2.1)(typescript@5.9.3)(vue@3.5.47(typescript@5.9.3)))(rolldown@1.6.0)(rollup@4.52.5)(vite@8.4.6(@types/node@20.4.2)(esbuild@0.27.2)(sass@1.80.3)(terser@5.51.4)(yaml@2.9.0))(vue@3.5.47(typescript@5.9.3)))(vue@3.5.47(typescript@5.9.3)))(@shikijs/monaco@4.5.0)(monaco-editor@0.52.2)(shiki@4.8.2)(vue@3.5.47(typescript@5.9.3))(zod@4.1.4)
-      '@kong/icons': 1.65.0(vue@3.5.47(typescript@5.9.3))
-      '@kong/kongponents': 9.66.19(vue-router@5.6.1(@vue/compiler-sfc@3.5.47)(esbuild@0.27.2)(pinia@4.1.1(@vue/devtools-api@8.2.1)(typescript@5.9.3)(vue@3.5.47(typescript@5.9.3)))(rolldown@1.6.0)(rollup@4.52.5)(vite@8.4.6(@types/node@20.4.2)(esbuild@0.27.2)(sass@1.80.3)(terser@5.51.4)(yaml@2.9.0))(vue@3.5.47(typescript@5.9.3)))(vue@3.5.47(typescript@5.9.3))
+      '@kong-ui-public/entities-redis-configurations': 1.21.16(9614219b49765b9290a59757f87c6891)
+      '@kong-ui-public/entities-routes': 3.30.1(d6e2114d384f2c91b5efe739f58e919e)
+      '@kong-ui-public/entities-shared': 3.76.1(0434bb85b16bb0e006f6716113b21fac)
+      '@kong-ui-public/entities-vaults': 4.21.1(bb6f5ab5f51626998308ca14302bf1e4)
+      '@kong-ui-public/forms': 4.36.37(b7af1866135e0c5a520100ccdead85f2)
+      '@kong-ui-public/freeform': 0.8.3(e611aa8ffbbeb202486d743b018d4697)
+      '@kong-ui-public/i18n': 2.5.2(vue@3.5.48(typescript@5.9.3))
+      '@kong-ui-public/misc-widgets': 2.7.14(@kong-ui-public/i18n@2.5.2(vue@3.5.48(typescript@5.9.3)))(@kong/icons@1.65.0(vue@3.5.48(typescript@5.9.3)))(@kong/kongponents@9.66.19(vue-router@5.6.1(@vue/compiler-sfc@3.5.48)(esbuild@0.27.2)(pinia@4.1.1(@vue/devtools-api@8.2.1)(typescript@5.9.3)(vue@3.5.48(typescript@5.9.3)))(rolldown@1.6.0)(rollup@4.52.5)(vite@8.4.6(@types/node@20.4.2)(esbuild@0.27.2)(sass@1.80.3)(terser@5.51.4)(yaml@2.9.0))(vue@3.5.48(typescript@5.9.3)))(vue@3.5.48(typescript@5.9.3)))(vue@3.5.48(typescript@5.9.3))
+      '@kong-ui-public/monaco-editor': 0.28.10(@kong-ui-public/i18n@2.5.2(vue@3.5.48(typescript@5.9.3)))(@kong/icons@1.65.0(vue@3.5.48(typescript@5.9.3)))(@kong/kongponents@9.66.19(vue-router@5.6.1(@vue/compiler-sfc@3.5.48)(esbuild@0.27.2)(pinia@4.1.1(@vue/devtools-api@8.2.1)(typescript@5.9.3)(vue@3.5.48(typescript@5.9.3)))(rolldown@1.6.0)(rollup@4.52.5)(vite@8.4.6(@types/node@20.4.2)(esbuild@0.27.2)(sass@1.80.3)(terser@5.51.4)(yaml@2.9.0))(vue@3.5.48(typescript@5.9.3)))(vue@3.5.48(typescript@5.9.3)))(@shikijs/monaco@4.5.0)(monaco-editor@0.52.2)(shiki@4.8.2)(vue@3.5.48(typescript@5.9.3))(zod@4.1.4)
+      '@kong/icons': 1.65.0(vue@3.5.48(typescript@5.9.3))
+      '@kong/kongponents': 9.66.19(vue-router@5.6.1(@vue/compiler-sfc@3.5.48)(esbuild@0.27.2)(pinia@4.1.1(@vue/devtools-api@8.2.1)(typescript@5.9.3)(vue@3.5.48(typescript@5.9.3)))(rolldown@1.6.0)(rollup@4.52.5)(vite@8.4.6(@types/node@20.4.2)(esbuild@0.27.2)(sass@1.80.3)(terser@5.51.4)(yaml@2.9.0))(vue@3.5.48(typescript@5.9.3)))(vue@3.5.48(typescript@5.9.3))
       '@shikijs/core': 4.8.2
       '@shikijs/engine-javascript': 4.8.2
       '@shikijs/langs': 4.8.2
       '@shikijs/themes': 4.8.2
-      '@vue-flow/background': 1.3.2(@vue-flow/core@1.48.1(vue@3.5.47(typescript@5.9.3)))(vue@3.5.47(typescript@5.9.3))
-      '@vue-flow/controls': 1.1.3(@vue-flow/core@1.48.1(vue@3.5.47(typescript@5.9.3)))(vue@3.5.47(typescript@5.9.3))
-      '@vue-flow/core': 1.48.1(vue@3.5.47(typescript@5.9.3))
-      '@vueuse/core': 15.1.0(vue@3.5.47(typescript@5.9.3))
-      '@vueuse/integrations': 13.5.0(axios@1.22.0)(focus-trap@7.8.0)(sortablejs@1.15.7)(vue@3.5.47(typescript@5.9.3))
+      '@vue-flow/background': 1.3.2(@vue-flow/core@1.48.1(vue@3.5.48(typescript@5.9.3)))(vue@3.5.48(typescript@5.9.3))
+      '@vue-flow/controls': 1.1.3(@vue-flow/core@1.48.1(vue@3.5.48(typescript@5.9.3)))(vue@3.5.48(typescript@5.9.3))
+      '@vue-flow/core': 1.48.1(vue@3.5.48(typescript@5.9.3))
+      '@vueuse/core': 15.1.0(vue@3.5.48(typescript@5.9.3))
+      '@vueuse/integrations': 13.5.0(axios@1.22.0)(focus-trap@7.8.0)(sortablejs@1.15.7)(vue@3.5.48(typescript@5.9.3))
       axios: 1.22.0
       dompurify: 3.5.1
       lodash-es: 4.18.1
       marked: 18.1.1
       monaco-editor: 0.52.2
-      vue: 3.5.47(typescript@5.9.3)
-      vue-router: 5.6.1(@vue/compiler-sfc@3.5.47)(esbuild@0.27.2)(pinia@4.1.1(@vue/devtools-api@8.2.1)(typescript@5.9.3)(vue@3.5.47(typescript@5.9.3)))(rolldown@1.6.0)(rollup@4.52.5)(vite@8.4.6(@types/node@20.4.2)(esbuild@0.27.2)(sass@1.80.3)(terser@5.51.4)(yaml@2.9.0))(vue@3.5.47(typescript@5.9.3))
+      vue: 3.5.48(typescript@5.9.3)
+      vue-router: 5.6.1(@vue/compiler-sfc@3.5.48)(esbuild@0.27.2)(pinia@4.1.1(@vue/devtools-api@8.2.1)(typescript@5.9.3)(vue@3.5.48(typescript@5.9.3)))(rolldown@1.6.0)(rollup@4.52.5)(vite@8.4.6(@types/node@20.4.2)(esbuild@0.27.2)(sass@1.80.3)(terser@5.51.4)(yaml@2.9.0))(vue@3.5.48(typescript@5.9.3))
       zod: 4.1.4
     optionalDependencies:
       '@playwright/test': 1.65.2
@@ -4210,155 +4216,155 @@ snapshots:
       - asn1js
       - swrv
 
-  '@kong-ui-public/entities-redis-configurations@1.21.16(4c424f81a7ddf1fa8b73bbbd214c5413)':
+  '@kong-ui-public/entities-redis-configurations@1.21.16(9614219b49765b9290a59757f87c6891)':
     dependencies:
-      '@kong-ui-public/entities-plugins-icon': 1.9.1(@kong-ui-public/entities-plugins-metadata@1.19.0)(vue@3.5.47(typescript@5.9.3))
-      '@kong-ui-public/entities-shared': 3.76.1(4cf17781a8880ccc0e319e3813cc3d9d)
-      '@kong-ui-public/entities-vaults': 4.21.1(c2b9d1357156c707a7893c992840c9b7)
-      '@kong-ui-public/forms': 4.36.37(96e6358cddc3c3d6b290869e66ad40ab)
-      '@kong-ui-public/i18n': 2.5.2(vue@3.5.47(typescript@5.9.3))
-      '@kong-ui-public/misc-widgets': 2.7.14(@kong-ui-public/i18n@2.5.2(vue@3.5.47(typescript@5.9.3)))(@kong/icons@1.65.0(vue@3.5.47(typescript@5.9.3)))(@kong/kongponents@9.66.19(vue-router@5.6.1(@vue/compiler-sfc@3.5.47)(esbuild@0.27.2)(pinia@4.1.1(@vue/devtools-api@8.2.1)(typescript@5.9.3)(vue@3.5.47(typescript@5.9.3)))(rolldown@1.6.0)(rollup@4.52.5)(vite@8.4.6(@types/node@20.4.2)(esbuild@0.27.2)(sass@1.80.3)(terser@5.51.4)(yaml@2.9.0))(vue@3.5.47(typescript@5.9.3)))(vue@3.5.47(typescript@5.9.3)))(vue@3.5.47(typescript@5.9.3))
-      '@kong/icons': 1.65.0(vue@3.5.47(typescript@5.9.3))
-      '@kong/kongponents': 9.66.19(vue-router@5.6.1(@vue/compiler-sfc@3.5.47)(esbuild@0.27.2)(pinia@4.1.1(@vue/devtools-api@8.2.1)(typescript@5.9.3)(vue@3.5.47(typescript@5.9.3)))(rolldown@1.6.0)(rollup@4.52.5)(vite@8.4.6(@types/node@20.4.2)(esbuild@0.27.2)(sass@1.80.3)(terser@5.51.4)(yaml@2.9.0))(vue@3.5.47(typescript@5.9.3)))(vue@3.5.47(typescript@5.9.3))
+      '@kong-ui-public/entities-plugins-icon': 1.9.1(@kong-ui-public/entities-plugins-metadata@1.19.0)(vue@3.5.48(typescript@5.9.3))
+      '@kong-ui-public/entities-shared': 3.76.1(0434bb85b16bb0e006f6716113b21fac)
+      '@kong-ui-public/entities-vaults': 4.21.1(bb6f5ab5f51626998308ca14302bf1e4)
+      '@kong-ui-public/forms': 4.36.37(b7af1866135e0c5a520100ccdead85f2)
+      '@kong-ui-public/i18n': 2.5.2(vue@3.5.48(typescript@5.9.3))
+      '@kong-ui-public/misc-widgets': 2.7.14(@kong-ui-public/i18n@2.5.2(vue@3.5.48(typescript@5.9.3)))(@kong/icons@1.65.0(vue@3.5.48(typescript@5.9.3)))(@kong/kongponents@9.66.19(vue-router@5.6.1(@vue/compiler-sfc@3.5.48)(esbuild@0.27.2)(pinia@4.1.1(@vue/devtools-api@8.2.1)(typescript@5.9.3)(vue@3.5.48(typescript@5.9.3)))(rolldown@1.6.0)(rollup@4.52.5)(vite@8.4.6(@types/node@20.4.2)(esbuild@0.27.2)(sass@1.80.3)(terser@5.51.4)(yaml@2.9.0))(vue@3.5.48(typescript@5.9.3)))(vue@3.5.48(typescript@5.9.3)))(vue@3.5.48(typescript@5.9.3))
+      '@kong/icons': 1.65.0(vue@3.5.48(typescript@5.9.3))
+      '@kong/kongponents': 9.66.19(vue-router@5.6.1(@vue/compiler-sfc@3.5.48)(esbuild@0.27.2)(pinia@4.1.1(@vue/devtools-api@8.2.1)(typescript@5.9.3)(vue@3.5.48(typescript@5.9.3)))(rolldown@1.6.0)(rollup@4.52.5)(vite@8.4.6(@types/node@20.4.2)(esbuild@0.27.2)(sass@1.80.3)(terser@5.51.4)(yaml@2.9.0))(vue@3.5.48(typescript@5.9.3)))(vue@3.5.48(typescript@5.9.3))
       axios: 1.22.0
       lodash-es: 4.18.1
-      swrv: 1.3.0(vue@3.5.47(typescript@5.9.3))
+      swrv: 1.3.0(vue@3.5.48(typescript@5.9.3))
       uuid: 14.0.2
-      vue: 3.5.47(typescript@5.9.3)
-      vue-router: 5.6.1(@vue/compiler-sfc@3.5.47)(esbuild@0.27.2)(pinia@4.1.1(@vue/devtools-api@8.2.1)(typescript@5.9.3)(vue@3.5.47(typescript@5.9.3)))(rolldown@1.6.0)(rollup@4.52.5)(vite@8.4.6(@types/node@20.4.2)(esbuild@0.27.2)(sass@1.80.3)(terser@5.51.4)(yaml@2.9.0))(vue@3.5.47(typescript@5.9.3))
+      vue: 3.5.48(typescript@5.9.3)
+      vue-router: 5.6.1(@vue/compiler-sfc@3.5.48)(esbuild@0.27.2)(pinia@4.1.1(@vue/devtools-api@8.2.1)(typescript@5.9.3)(vue@3.5.48(typescript@5.9.3)))(rolldown@1.6.0)(rollup@4.52.5)(vite@8.4.6(@types/node@20.4.2)(esbuild@0.27.2)(sass@1.80.3)(terser@5.51.4)(yaml@2.9.0))(vue@3.5.48(typescript@5.9.3))
     transitivePeerDependencies:
       - '@kong-ui-public/entities-plugins-metadata'
 
-  '@kong-ui-public/entities-routes@3.30.1(48694f6539a325ca4e4313df9d14cb64)':
+  '@kong-ui-public/entities-routes@3.30.1(d6e2114d384f2c91b5efe739f58e919e)':
     dependencies:
-      '@kong-ui-public/entities-shared': 3.76.1(4cf17781a8880ccc0e319e3813cc3d9d)
-      '@kong-ui-public/expressions': 1.8.31(6a6f69b1b4e9457bb3936c10844dec58)
-      '@kong-ui-public/i18n': 2.5.2(vue@3.5.47(typescript@5.9.3))
-      '@kong/icons': 1.65.0(vue@3.5.47(typescript@5.9.3))
-      '@kong/kongponents': 9.66.19(vue-router@5.6.1(@vue/compiler-sfc@3.5.47)(esbuild@0.27.2)(pinia@4.1.1(@vue/devtools-api@8.2.1)(typescript@5.9.3)(vue@3.5.47(typescript@5.9.3)))(rolldown@1.6.0)(rollup@4.52.5)(vite@8.4.6(@types/node@20.4.2)(esbuild@0.27.2)(sass@1.80.3)(terser@5.51.4)(yaml@2.9.0))(vue@3.5.47(typescript@5.9.3)))(vue@3.5.47(typescript@5.9.3))
+      '@kong-ui-public/entities-shared': 3.76.1(0434bb85b16bb0e006f6716113b21fac)
+      '@kong-ui-public/expressions': 1.8.31(fe712f39be23ba675a7ba404f7b2371d)
+      '@kong-ui-public/i18n': 2.5.2(vue@3.5.48(typescript@5.9.3))
+      '@kong/icons': 1.65.0(vue@3.5.48(typescript@5.9.3))
+      '@kong/kongponents': 9.66.19(vue-router@5.6.1(@vue/compiler-sfc@3.5.48)(esbuild@0.27.2)(pinia@4.1.1(@vue/devtools-api@8.2.1)(typescript@5.9.3)(vue@3.5.48(typescript@5.9.3)))(rolldown@1.6.0)(rollup@4.52.5)(vite@8.4.6(@types/node@20.4.2)(esbuild@0.27.2)(sass@1.80.3)(terser@5.51.4)(yaml@2.9.0))(vue@3.5.48(typescript@5.9.3)))(vue@3.5.48(typescript@5.9.3))
       axios: 1.22.0
       lodash.isequal: 4.5.0
-      vue: 3.5.47(typescript@5.9.3)
-      vue-router: 5.6.1(@vue/compiler-sfc@3.5.47)(esbuild@0.27.2)(pinia@4.1.1(@vue/devtools-api@8.2.1)(typescript@5.9.3)(vue@3.5.47(typescript@5.9.3)))(rolldown@1.6.0)(rollup@4.52.5)(vite@8.4.6(@types/node@20.4.2)(esbuild@0.27.2)(sass@1.80.3)(terser@5.51.4)(yaml@2.9.0))(vue@3.5.47(typescript@5.9.3))
+      vue: 3.5.48(typescript@5.9.3)
+      vue-router: 5.6.1(@vue/compiler-sfc@3.5.48)(esbuild@0.27.2)(pinia@4.1.1(@vue/devtools-api@8.2.1)(typescript@5.9.3)(vue@3.5.48(typescript@5.9.3)))(rolldown@1.6.0)(rollup@4.52.5)(vite@8.4.6(@types/node@20.4.2)(esbuild@0.27.2)(sass@1.80.3)(terser@5.51.4)(yaml@2.9.0))(vue@3.5.48(typescript@5.9.3))
     transitivePeerDependencies:
       - '@kong-ui-public/monaco-editor'
       - monaco-editor
 
-  '@kong-ui-public/entities-shared@3.76.1(4cf17781a8880ccc0e319e3813cc3d9d)':
+  '@kong-ui-public/entities-shared@3.76.1(0434bb85b16bb0e006f6716113b21fac)':
     dependencies:
-      '@kong-ui-public/core': 1.13.22(axios@1.22.0)(vue@3.5.47(typescript@5.9.3))
-      '@kong-ui-public/i18n': 2.5.2(vue@3.5.47(typescript@5.9.3))
-      '@kong-ui-public/misc-widgets': 2.7.14(@kong-ui-public/i18n@2.5.2(vue@3.5.47(typescript@5.9.3)))(@kong/icons@1.65.0(vue@3.5.47(typescript@5.9.3)))(@kong/kongponents@9.66.19(vue-router@5.6.1(@vue/compiler-sfc@3.5.47)(esbuild@0.27.2)(pinia@4.1.1(@vue/devtools-api@8.2.1)(typescript@5.9.3)(vue@3.5.47(typescript@5.9.3)))(rolldown@1.6.0)(rollup@4.52.5)(vite@8.4.6(@types/node@20.4.2)(esbuild@0.27.2)(sass@1.80.3)(terser@5.51.4)(yaml@2.9.0))(vue@3.5.47(typescript@5.9.3)))(vue@3.5.47(typescript@5.9.3)))(vue@3.5.47(typescript@5.9.3))
-      '@kong-ui-public/monaco-editor': 0.28.10(@kong-ui-public/i18n@2.5.2(vue@3.5.47(typescript@5.9.3)))(@kong/icons@1.65.0(vue@3.5.47(typescript@5.9.3)))(@kong/kongponents@9.66.19(vue-router@5.6.1(@vue/compiler-sfc@3.5.47)(esbuild@0.27.2)(pinia@4.1.1(@vue/devtools-api@8.2.1)(typescript@5.9.3)(vue@3.5.47(typescript@5.9.3)))(rolldown@1.6.0)(rollup@4.52.5)(vite@8.4.6(@types/node@20.4.2)(esbuild@0.27.2)(sass@1.80.3)(terser@5.51.4)(yaml@2.9.0))(vue@3.5.47(typescript@5.9.3)))(vue@3.5.47(typescript@5.9.3)))(@shikijs/monaco@4.5.0)(monaco-editor@0.52.2)(shiki@4.8.2)(vue@3.5.47(typescript@5.9.3))(zod@4.1.4)
-      '@kong/icons': 1.65.0(vue@3.5.47(typescript@5.9.3))
-      '@kong/kongponents': 9.66.19(vue-router@5.6.1(@vue/compiler-sfc@3.5.47)(esbuild@0.27.2)(pinia@4.1.1(@vue/devtools-api@8.2.1)(typescript@5.9.3)(vue@3.5.47(typescript@5.9.3)))(rolldown@1.6.0)(rollup@4.52.5)(vite@8.4.6(@types/node@20.4.2)(esbuild@0.27.2)(sass@1.80.3)(terser@5.51.4)(yaml@2.9.0))(vue@3.5.47(typescript@5.9.3)))(vue@3.5.47(typescript@5.9.3))
-      '@vueuse/core': 15.1.0(vue@3.5.47(typescript@5.9.3))
+      '@kong-ui-public/core': 1.13.22(axios@1.22.0)(vue@3.5.48(typescript@5.9.3))
+      '@kong-ui-public/i18n': 2.5.2(vue@3.5.48(typescript@5.9.3))
+      '@kong-ui-public/misc-widgets': 2.7.14(@kong-ui-public/i18n@2.5.2(vue@3.5.48(typescript@5.9.3)))(@kong/icons@1.65.0(vue@3.5.48(typescript@5.9.3)))(@kong/kongponents@9.66.19(vue-router@5.6.1(@vue/compiler-sfc@3.5.48)(esbuild@0.27.2)(pinia@4.1.1(@vue/devtools-api@8.2.1)(typescript@5.9.3)(vue@3.5.48(typescript@5.9.3)))(rolldown@1.6.0)(rollup@4.52.5)(vite@8.4.6(@types/node@20.4.2)(esbuild@0.27.2)(sass@1.80.3)(terser@5.51.4)(yaml@2.9.0))(vue@3.5.48(typescript@5.9.3)))(vue@3.5.48(typescript@5.9.3)))(vue@3.5.48(typescript@5.9.3))
+      '@kong-ui-public/monaco-editor': 0.28.10(@kong-ui-public/i18n@2.5.2(vue@3.5.48(typescript@5.9.3)))(@kong/icons@1.65.0(vue@3.5.48(typescript@5.9.3)))(@kong/kongponents@9.66.19(vue-router@5.6.1(@vue/compiler-sfc@3.5.48)(esbuild@0.27.2)(pinia@4.1.1(@vue/devtools-api@8.2.1)(typescript@5.9.3)(vue@3.5.48(typescript@5.9.3)))(rolldown@1.6.0)(rollup@4.52.5)(vite@8.4.6(@types/node@20.4.2)(esbuild@0.27.2)(sass@1.80.3)(terser@5.51.4)(yaml@2.9.0))(vue@3.5.48(typescript@5.9.3)))(vue@3.5.48(typescript@5.9.3)))(@shikijs/monaco@4.5.0)(monaco-editor@0.52.2)(shiki@4.8.2)(vue@3.5.48(typescript@5.9.3))(zod@4.1.4)
+      '@kong/icons': 1.65.0(vue@3.5.48(typescript@5.9.3))
+      '@kong/kongponents': 9.66.19(vue-router@5.6.1(@vue/compiler-sfc@3.5.48)(esbuild@0.27.2)(pinia@4.1.1(@vue/devtools-api@8.2.1)(typescript@5.9.3)(vue@3.5.48(typescript@5.9.3)))(rolldown@1.6.0)(rollup@4.52.5)(vite@8.4.6(@types/node@20.4.2)(esbuild@0.27.2)(sass@1.80.3)(terser@5.51.4)(yaml@2.9.0))(vue@3.5.48(typescript@5.9.3)))(vue@3.5.48(typescript@5.9.3))
+      '@vueuse/core': 15.1.0(vue@3.5.48(typescript@5.9.3))
       axios: 1.22.0
       compare-versions: 6.1.1
       monaco-editor: 0.52.2
       shiki: 4.8.2
-      vue: 3.5.47(typescript@5.9.3)
-      vue-router: 5.6.1(@vue/compiler-sfc@3.5.47)(esbuild@0.27.2)(pinia@4.1.1(@vue/devtools-api@8.2.1)(typescript@5.9.3)(vue@3.5.47(typescript@5.9.3)))(rolldown@1.6.0)(rollup@4.52.5)(vite@8.4.6(@types/node@20.4.2)(esbuild@0.27.2)(sass@1.80.3)(terser@5.51.4)(yaml@2.9.0))(vue@3.5.47(typescript@5.9.3))
+      vue: 3.5.48(typescript@5.9.3)
+      vue-router: 5.6.1(@vue/compiler-sfc@3.5.48)(esbuild@0.27.2)(pinia@4.1.1(@vue/devtools-api@8.2.1)(typescript@5.9.3)(vue@3.5.48(typescript@5.9.3)))(rolldown@1.6.0)(rollup@4.52.5)(vite@8.4.6(@types/node@20.4.2)(esbuild@0.27.2)(sass@1.80.3)(terser@5.51.4)(yaml@2.9.0))(vue@3.5.48(typescript@5.9.3))
 
-  '@kong-ui-public/entities-snis@3.17.1(@kong-ui-public/entities-shared@3.76.1(4cf17781a8880ccc0e319e3813cc3d9d))(@kong-ui-public/i18n@2.5.2(vue@3.5.47(typescript@5.9.3)))(@kong/icons@1.65.0(vue@3.5.47(typescript@5.9.3)))(@kong/kongponents@9.66.19(vue-router@5.6.1(@vue/compiler-sfc@3.5.47)(esbuild@0.27.2)(pinia@4.1.1(@vue/devtools-api@8.2.1)(typescript@5.9.3)(vue@3.5.47(typescript@5.9.3)))(rolldown@1.6.0)(rollup@4.52.5)(vite@8.4.6(@types/node@20.4.2)(esbuild@0.27.2)(sass@1.80.3)(terser@5.51.4)(yaml@2.9.0))(vue@3.5.47(typescript@5.9.3)))(vue@3.5.47(typescript@5.9.3)))(axios@1.22.0)(vue-router@5.6.1(@vue/compiler-sfc@3.5.47)(esbuild@0.27.2)(pinia@4.1.1(@vue/devtools-api@8.2.1)(typescript@5.9.3)(vue@3.5.47(typescript@5.9.3)))(rolldown@1.6.0)(rollup@4.52.5)(vite@8.4.6(@types/node@20.4.2)(esbuild@0.27.2)(sass@1.80.3)(terser@5.51.4)(yaml@2.9.0))(vue@3.5.47(typescript@5.9.3)))(vue@3.5.47(typescript@5.9.3))':
+  '@kong-ui-public/entities-snis@3.17.1(@kong-ui-public/entities-shared@3.76.1(0434bb85b16bb0e006f6716113b21fac))(@kong-ui-public/i18n@2.5.2(vue@3.5.48(typescript@5.9.3)))(@kong/icons@1.65.0(vue@3.5.48(typescript@5.9.3)))(@kong/kongponents@9.66.19(vue-router@5.6.1(@vue/compiler-sfc@3.5.48)(esbuild@0.27.2)(pinia@4.1.1(@vue/devtools-api@8.2.1)(typescript@5.9.3)(vue@3.5.48(typescript@5.9.3)))(rolldown@1.6.0)(rollup@4.52.5)(vite@8.4.6(@types/node@20.4.2)(esbuild@0.27.2)(sass@1.80.3)(terser@5.51.4)(yaml@2.9.0))(vue@3.5.48(typescript@5.9.3)))(vue@3.5.48(typescript@5.9.3)))(axios@1.22.0)(vue-router@5.6.1(@vue/compiler-sfc@3.5.48)(esbuild@0.27.2)(pinia@4.1.1(@vue/devtools-api@8.2.1)(typescript@5.9.3)(vue@3.5.48(typescript@5.9.3)))(rolldown@1.6.0)(rollup@4.52.5)(vite@8.4.6(@types/node@20.4.2)(esbuild@0.27.2)(sass@1.80.3)(terser@5.51.4)(yaml@2.9.0))(vue@3.5.48(typescript@5.9.3)))(vue@3.5.48(typescript@5.9.3))':
     dependencies:
-      '@kong-ui-public/entities-shared': 3.76.1(4cf17781a8880ccc0e319e3813cc3d9d)
-      '@kong-ui-public/i18n': 2.5.2(vue@3.5.47(typescript@5.9.3))
-      '@kong/icons': 1.65.0(vue@3.5.47(typescript@5.9.3))
-      '@kong/kongponents': 9.66.19(vue-router@5.6.1(@vue/compiler-sfc@3.5.47)(esbuild@0.27.2)(pinia@4.1.1(@vue/devtools-api@8.2.1)(typescript@5.9.3)(vue@3.5.47(typescript@5.9.3)))(rolldown@1.6.0)(rollup@4.52.5)(vite@8.4.6(@types/node@20.4.2)(esbuild@0.27.2)(sass@1.80.3)(terser@5.51.4)(yaml@2.9.0))(vue@3.5.47(typescript@5.9.3)))(vue@3.5.47(typescript@5.9.3))
+      '@kong-ui-public/entities-shared': 3.76.1(0434bb85b16bb0e006f6716113b21fac)
+      '@kong-ui-public/i18n': 2.5.2(vue@3.5.48(typescript@5.9.3))
+      '@kong/icons': 1.65.0(vue@3.5.48(typescript@5.9.3))
+      '@kong/kongponents': 9.66.19(vue-router@5.6.1(@vue/compiler-sfc@3.5.48)(esbuild@0.27.2)(pinia@4.1.1(@vue/devtools-api@8.2.1)(typescript@5.9.3)(vue@3.5.48(typescript@5.9.3)))(rolldown@1.6.0)(rollup@4.52.5)(vite@8.4.6(@types/node@20.4.2)(esbuild@0.27.2)(sass@1.80.3)(terser@5.51.4)(yaml@2.9.0))(vue@3.5.48(typescript@5.9.3)))(vue@3.5.48(typescript@5.9.3))
       axios: 1.22.0
-      vue: 3.5.47(typescript@5.9.3)
-      vue-router: 5.6.1(@vue/compiler-sfc@3.5.47)(esbuild@0.27.2)(pinia@4.1.1(@vue/devtools-api@8.2.1)(typescript@5.9.3)(vue@3.5.47(typescript@5.9.3)))(rolldown@1.6.0)(rollup@4.52.5)(vite@8.4.6(@types/node@20.4.2)(esbuild@0.27.2)(sass@1.80.3)(terser@5.51.4)(yaml@2.9.0))(vue@3.5.47(typescript@5.9.3))
+      vue: 3.5.48(typescript@5.9.3)
+      vue-router: 5.6.1(@vue/compiler-sfc@3.5.48)(esbuild@0.27.2)(pinia@4.1.1(@vue/devtools-api@8.2.1)(typescript@5.9.3)(vue@3.5.48(typescript@5.9.3)))(rolldown@1.6.0)(rollup@4.52.5)(vite@8.4.6(@types/node@20.4.2)(esbuild@0.27.2)(sass@1.80.3)(terser@5.51.4)(yaml@2.9.0))(vue@3.5.48(typescript@5.9.3))
 
-  '@kong-ui-public/entities-upstreams-targets@3.21.1(@kong-ui-public/entities-shared@3.76.1(4cf17781a8880ccc0e319e3813cc3d9d))(@kong-ui-public/i18n@2.5.2(vue@3.5.47(typescript@5.9.3)))(@kong/icons@1.65.0(vue@3.5.47(typescript@5.9.3)))(@kong/kongponents@9.66.19(vue-router@5.6.1(@vue/compiler-sfc@3.5.47)(esbuild@0.27.2)(pinia@4.1.1(@vue/devtools-api@8.2.1)(typescript@5.9.3)(vue@3.5.47(typescript@5.9.3)))(rolldown@1.6.0)(rollup@4.52.5)(vite@8.4.6(@types/node@20.4.2)(esbuild@0.27.2)(sass@1.80.3)(terser@5.51.4)(yaml@2.9.0))(vue@3.5.47(typescript@5.9.3)))(vue@3.5.47(typescript@5.9.3)))(axios@1.22.0)(vue-router@5.6.1(@vue/compiler-sfc@3.5.47)(esbuild@0.27.2)(pinia@4.1.1(@vue/devtools-api@8.2.1)(typescript@5.9.3)(vue@3.5.47(typescript@5.9.3)))(rolldown@1.6.0)(rollup@4.52.5)(vite@8.4.6(@types/node@20.4.2)(esbuild@0.27.2)(sass@1.80.3)(terser@5.51.4)(yaml@2.9.0))(vue@3.5.47(typescript@5.9.3)))(vue@3.5.47(typescript@5.9.3))':
+  '@kong-ui-public/entities-upstreams-targets@3.21.1(@kong-ui-public/entities-shared@3.76.1(0434bb85b16bb0e006f6716113b21fac))(@kong-ui-public/i18n@2.5.2(vue@3.5.48(typescript@5.9.3)))(@kong/icons@1.65.0(vue@3.5.48(typescript@5.9.3)))(@kong/kongponents@9.66.19(vue-router@5.6.1(@vue/compiler-sfc@3.5.48)(esbuild@0.27.2)(pinia@4.1.1(@vue/devtools-api@8.2.1)(typescript@5.9.3)(vue@3.5.48(typescript@5.9.3)))(rolldown@1.6.0)(rollup@4.52.5)(vite@8.4.6(@types/node@20.4.2)(esbuild@0.27.2)(sass@1.80.3)(terser@5.51.4)(yaml@2.9.0))(vue@3.5.48(typescript@5.9.3)))(vue@3.5.48(typescript@5.9.3)))(axios@1.22.0)(vue-router@5.6.1(@vue/compiler-sfc@3.5.48)(esbuild@0.27.2)(pinia@4.1.1(@vue/devtools-api@8.2.1)(typescript@5.9.3)(vue@3.5.48(typescript@5.9.3)))(rolldown@1.6.0)(rollup@4.52.5)(vite@8.4.6(@types/node@20.4.2)(esbuild@0.27.2)(sass@1.80.3)(terser@5.51.4)(yaml@2.9.0))(vue@3.5.48(typescript@5.9.3)))(vue@3.5.48(typescript@5.9.3))':
     dependencies:
-      '@kong-ui-public/entities-shared': 3.76.1(4cf17781a8880ccc0e319e3813cc3d9d)
-      '@kong-ui-public/i18n': 2.5.2(vue@3.5.47(typescript@5.9.3))
-      '@kong/icons': 1.65.0(vue@3.5.47(typescript@5.9.3))
-      '@kong/kongponents': 9.66.19(vue-router@5.6.1(@vue/compiler-sfc@3.5.47)(esbuild@0.27.2)(pinia@4.1.1(@vue/devtools-api@8.2.1)(typescript@5.9.3)(vue@3.5.47(typescript@5.9.3)))(rolldown@1.6.0)(rollup@4.52.5)(vite@8.4.6(@types/node@20.4.2)(esbuild@0.27.2)(sass@1.80.3)(terser@5.51.4)(yaml@2.9.0))(vue@3.5.47(typescript@5.9.3)))(vue@3.5.47(typescript@5.9.3))
+      '@kong-ui-public/entities-shared': 3.76.1(0434bb85b16bb0e006f6716113b21fac)
+      '@kong-ui-public/i18n': 2.5.2(vue@3.5.48(typescript@5.9.3))
+      '@kong/icons': 1.65.0(vue@3.5.48(typescript@5.9.3))
+      '@kong/kongponents': 9.66.19(vue-router@5.6.1(@vue/compiler-sfc@3.5.48)(esbuild@0.27.2)(pinia@4.1.1(@vue/devtools-api@8.2.1)(typescript@5.9.3)(vue@3.5.48(typescript@5.9.3)))(rolldown@1.6.0)(rollup@4.52.5)(vite@8.4.6(@types/node@20.4.2)(esbuild@0.27.2)(sass@1.80.3)(terser@5.51.4)(yaml@2.9.0))(vue@3.5.48(typescript@5.9.3)))(vue@3.5.48(typescript@5.9.3))
       axios: 1.22.0
-      vue: 3.5.47(typescript@5.9.3)
-      vue-router: 5.6.1(@vue/compiler-sfc@3.5.47)(esbuild@0.27.2)(pinia@4.1.1(@vue/devtools-api@8.2.1)(typescript@5.9.3)(vue@3.5.47(typescript@5.9.3)))(rolldown@1.6.0)(rollup@4.52.5)(vite@8.4.6(@types/node@20.4.2)(esbuild@0.27.2)(sass@1.80.3)(terser@5.51.4)(yaml@2.9.0))(vue@3.5.47(typescript@5.9.3))
+      vue: 3.5.48(typescript@5.9.3)
+      vue-router: 5.6.1(@vue/compiler-sfc@3.5.48)(esbuild@0.27.2)(pinia@4.1.1(@vue/devtools-api@8.2.1)(typescript@5.9.3)(vue@3.5.48(typescript@5.9.3)))(rolldown@1.6.0)(rollup@4.52.5)(vite@8.4.6(@types/node@20.4.2)(esbuild@0.27.2)(sass@1.80.3)(terser@5.51.4)(yaml@2.9.0))(vue@3.5.48(typescript@5.9.3))
 
-  '@kong-ui-public/entities-vaults@4.21.1(c2b9d1357156c707a7893c992840c9b7)':
+  '@kong-ui-public/entities-vaults@4.21.1(bb6f5ab5f51626998308ca14302bf1e4)':
     dependencies:
-      '@kong-ui-public/entities-shared': 3.76.1(4cf17781a8880ccc0e319e3813cc3d9d)
-      '@kong-ui-public/i18n': 2.5.2(vue@3.5.47(typescript@5.9.3))
-      '@kong-ui-public/misc-widgets': 2.7.14(@kong-ui-public/i18n@2.5.2(vue@3.5.47(typescript@5.9.3)))(@kong/icons@1.65.0(vue@3.5.47(typescript@5.9.3)))(@kong/kongponents@9.66.19(vue-router@5.6.1(@vue/compiler-sfc@3.5.47)(esbuild@0.27.2)(pinia@4.1.1(@vue/devtools-api@8.2.1)(typescript@5.9.3)(vue@3.5.47(typescript@5.9.3)))(rolldown@1.6.0)(rollup@4.52.5)(vite@8.4.6(@types/node@20.4.2)(esbuild@0.27.2)(sass@1.80.3)(terser@5.51.4)(yaml@2.9.0))(vue@3.5.47(typescript@5.9.3)))(vue@3.5.47(typescript@5.9.3)))(vue@3.5.47(typescript@5.9.3))
-      '@kong/icons': 1.65.0(vue@3.5.47(typescript@5.9.3))
-      '@kong/kongponents': 9.66.19(vue-router@5.6.1(@vue/compiler-sfc@3.5.47)(esbuild@0.27.2)(pinia@4.1.1(@vue/devtools-api@8.2.1)(typescript@5.9.3)(vue@3.5.47(typescript@5.9.3)))(rolldown@1.6.0)(rollup@4.52.5)(vite@8.4.6(@types/node@20.4.2)(esbuild@0.27.2)(sass@1.80.3)(terser@5.51.4)(yaml@2.9.0))(vue@3.5.47(typescript@5.9.3)))(vue@3.5.47(typescript@5.9.3))
+      '@kong-ui-public/entities-shared': 3.76.1(0434bb85b16bb0e006f6716113b21fac)
+      '@kong-ui-public/i18n': 2.5.2(vue@3.5.48(typescript@5.9.3))
+      '@kong-ui-public/misc-widgets': 2.7.14(@kong-ui-public/i18n@2.5.2(vue@3.5.48(typescript@5.9.3)))(@kong/icons@1.65.0(vue@3.5.48(typescript@5.9.3)))(@kong/kongponents@9.66.19(vue-router@5.6.1(@vue/compiler-sfc@3.5.48)(esbuild@0.27.2)(pinia@4.1.1(@vue/devtools-api@8.2.1)(typescript@5.9.3)(vue@3.5.48(typescript@5.9.3)))(rolldown@1.6.0)(rollup@4.52.5)(vite@8.4.6(@types/node@20.4.2)(esbuild@0.27.2)(sass@1.80.3)(terser@5.51.4)(yaml@2.9.0))(vue@3.5.48(typescript@5.9.3)))(vue@3.5.48(typescript@5.9.3)))(vue@3.5.48(typescript@5.9.3))
+      '@kong/icons': 1.65.0(vue@3.5.48(typescript@5.9.3))
+      '@kong/kongponents': 9.66.19(vue-router@5.6.1(@vue/compiler-sfc@3.5.48)(esbuild@0.27.2)(pinia@4.1.1(@vue/devtools-api@8.2.1)(typescript@5.9.3)(vue@3.5.48(typescript@5.9.3)))(rolldown@1.6.0)(rollup@4.52.5)(vite@8.4.6(@types/node@20.4.2)(esbuild@0.27.2)(sass@1.80.3)(terser@5.51.4)(yaml@2.9.0))(vue@3.5.48(typescript@5.9.3)))(vue@3.5.48(typescript@5.9.3))
       axios: 1.22.0
-      vue: 3.5.47(typescript@5.9.3)
-      vue-router: 5.6.1(@vue/compiler-sfc@3.5.47)(esbuild@0.27.2)(pinia@4.1.1(@vue/devtools-api@8.2.1)(typescript@5.9.3)(vue@3.5.47(typescript@5.9.3)))(rolldown@1.6.0)(rollup@4.52.5)(vite@8.4.6(@types/node@20.4.2)(esbuild@0.27.2)(sass@1.80.3)(terser@5.51.4)(yaml@2.9.0))(vue@3.5.47(typescript@5.9.3))
+      vue: 3.5.48(typescript@5.9.3)
+      vue-router: 5.6.1(@vue/compiler-sfc@3.5.48)(esbuild@0.27.2)(pinia@4.1.1(@vue/devtools-api@8.2.1)(typescript@5.9.3)(vue@3.5.48(typescript@5.9.3)))(rolldown@1.6.0)(rollup@4.52.5)(vite@8.4.6(@types/node@20.4.2)(esbuild@0.27.2)(sass@1.80.3)(terser@5.51.4)(yaml@2.9.0))(vue@3.5.48(typescript@5.9.3))
 
-  '@kong-ui-public/expressions@1.8.31(6a6f69b1b4e9457bb3936c10844dec58)':
+  '@kong-ui-public/expressions@1.8.31(fe712f39be23ba675a7ba404f7b2371d)':
     dependencies:
-      '@kong-ui-public/core': 1.13.22(axios@1.22.0)(vue@3.5.47(typescript@5.9.3))
-      '@kong-ui-public/i18n': 2.5.2(vue@3.5.47(typescript@5.9.3))
-      '@kong-ui-public/monaco-editor': 0.28.10(@kong-ui-public/i18n@2.5.2(vue@3.5.47(typescript@5.9.3)))(@kong/icons@1.65.0(vue@3.5.47(typescript@5.9.3)))(@kong/kongponents@9.66.19(vue-router@5.6.1(@vue/compiler-sfc@3.5.47)(esbuild@0.27.2)(pinia@4.1.1(@vue/devtools-api@8.2.1)(typescript@5.9.3)(vue@3.5.47(typescript@5.9.3)))(rolldown@1.6.0)(rollup@4.52.5)(vite@8.4.6(@types/node@20.4.2)(esbuild@0.27.2)(sass@1.80.3)(terser@5.51.4)(yaml@2.9.0))(vue@3.5.47(typescript@5.9.3)))(vue@3.5.47(typescript@5.9.3)))(@shikijs/monaco@4.5.0)(monaco-editor@0.52.2)(shiki@4.8.2)(vue@3.5.47(typescript@5.9.3))(zod@4.1.4)
-      '@kong/icons': 1.65.0(vue@3.5.47(typescript@5.9.3))
-      '@kong/kongponents': 9.66.19(vue-router@5.6.1(@vue/compiler-sfc@3.5.47)(esbuild@0.27.2)(pinia@4.1.1(@vue/devtools-api@8.2.1)(typescript@5.9.3)(vue@3.5.47(typescript@5.9.3)))(rolldown@1.6.0)(rollup@4.52.5)(vite@8.4.6(@types/node@20.4.2)(esbuild@0.27.2)(sass@1.80.3)(terser@5.51.4)(yaml@2.9.0))(vue@3.5.47(typescript@5.9.3)))(vue@3.5.47(typescript@5.9.3))
+      '@kong-ui-public/core': 1.13.22(axios@1.22.0)(vue@3.5.48(typescript@5.9.3))
+      '@kong-ui-public/i18n': 2.5.2(vue@3.5.48(typescript@5.9.3))
+      '@kong-ui-public/monaco-editor': 0.28.10(@kong-ui-public/i18n@2.5.2(vue@3.5.48(typescript@5.9.3)))(@kong/icons@1.65.0(vue@3.5.48(typescript@5.9.3)))(@kong/kongponents@9.66.19(vue-router@5.6.1(@vue/compiler-sfc@3.5.48)(esbuild@0.27.2)(pinia@4.1.1(@vue/devtools-api@8.2.1)(typescript@5.9.3)(vue@3.5.48(typescript@5.9.3)))(rolldown@1.6.0)(rollup@4.52.5)(vite@8.4.6(@types/node@20.4.2)(esbuild@0.27.2)(sass@1.80.3)(terser@5.51.4)(yaml@2.9.0))(vue@3.5.48(typescript@5.9.3)))(vue@3.5.48(typescript@5.9.3)))(@shikijs/monaco@4.5.0)(monaco-editor@0.52.2)(shiki@4.8.2)(vue@3.5.48(typescript@5.9.3))(zod@4.1.4)
+      '@kong/icons': 1.65.0(vue@3.5.48(typescript@5.9.3))
+      '@kong/kongponents': 9.66.19(vue-router@5.6.1(@vue/compiler-sfc@3.5.48)(esbuild@0.27.2)(pinia@4.1.1(@vue/devtools-api@8.2.1)(typescript@5.9.3)(vue@3.5.48(typescript@5.9.3)))(rolldown@1.6.0)(rollup@4.52.5)(vite@8.4.6(@types/node@20.4.2)(esbuild@0.27.2)(sass@1.80.3)(terser@5.51.4)(yaml@2.9.0))(vue@3.5.48(typescript@5.9.3)))(vue@3.5.48(typescript@5.9.3))
       monaco-editor: 0.52.2
       uuid: 14.0.3
-      vue: 3.5.47(typescript@5.9.3)
+      vue: 3.5.48(typescript@5.9.3)
     transitivePeerDependencies:
       - axios
 
-  '@kong-ui-public/forms@4.36.37(96e6358cddc3c3d6b290869e66ad40ab)':
+  '@kong-ui-public/forms@4.36.37(b7af1866135e0c5a520100ccdead85f2)':
     dependencies:
-      '@kong-ui-public/entities-shared': 3.76.1(4cf17781a8880ccc0e319e3813cc3d9d)
-      '@kong-ui-public/i18n': 2.5.2(vue@3.5.47(typescript@5.9.3))
-      '@kong-ui-public/misc-widgets': 2.7.14(@kong-ui-public/i18n@2.5.2(vue@3.5.47(typescript@5.9.3)))(@kong/icons@1.65.0(vue@3.5.47(typescript@5.9.3)))(@kong/kongponents@9.66.19(vue-router@5.6.1(@vue/compiler-sfc@3.5.47)(esbuild@0.27.2)(pinia@4.1.1(@vue/devtools-api@8.2.1)(typescript@5.9.3)(vue@3.5.47(typescript@5.9.3)))(rolldown@1.6.0)(rollup@4.52.5)(vite@8.4.6(@types/node@20.4.2)(esbuild@0.27.2)(sass@1.80.3)(terser@5.51.4)(yaml@2.9.0))(vue@3.5.47(typescript@5.9.3)))(vue@3.5.47(typescript@5.9.3)))(vue@3.5.47(typescript@5.9.3))
-      '@kong/icons': 1.65.0(vue@3.5.47(typescript@5.9.3))
-      '@kong/kongponents': 9.66.19(vue-router@5.6.1(@vue/compiler-sfc@3.5.47)(esbuild@0.27.2)(pinia@4.1.1(@vue/devtools-api@8.2.1)(typescript@5.9.3)(vue@3.5.47(typescript@5.9.3)))(rolldown@1.6.0)(rollup@4.52.5)(vite@8.4.6(@types/node@20.4.2)(esbuild@0.27.2)(sass@1.80.3)(terser@5.51.4)(yaml@2.9.0))(vue@3.5.47(typescript@5.9.3)))(vue@3.5.47(typescript@5.9.3))
+      '@kong-ui-public/entities-shared': 3.76.1(0434bb85b16bb0e006f6716113b21fac)
+      '@kong-ui-public/i18n': 2.5.2(vue@3.5.48(typescript@5.9.3))
+      '@kong-ui-public/misc-widgets': 2.7.14(@kong-ui-public/i18n@2.5.2(vue@3.5.48(typescript@5.9.3)))(@kong/icons@1.65.0(vue@3.5.48(typescript@5.9.3)))(@kong/kongponents@9.66.19(vue-router@5.6.1(@vue/compiler-sfc@3.5.48)(esbuild@0.27.2)(pinia@4.1.1(@vue/devtools-api@8.2.1)(typescript@5.9.3)(vue@3.5.48(typescript@5.9.3)))(rolldown@1.6.0)(rollup@4.52.5)(vite@8.4.6(@types/node@20.4.2)(esbuild@0.27.2)(sass@1.80.3)(terser@5.51.4)(yaml@2.9.0))(vue@3.5.48(typescript@5.9.3)))(vue@3.5.48(typescript@5.9.3)))(vue@3.5.48(typescript@5.9.3))
+      '@kong/icons': 1.65.0(vue@3.5.48(typescript@5.9.3))
+      '@kong/kongponents': 9.66.19(vue-router@5.6.1(@vue/compiler-sfc@3.5.48)(esbuild@0.27.2)(pinia@4.1.1(@vue/devtools-api@8.2.1)(typescript@5.9.3)(vue@3.5.48(typescript@5.9.3)))(rolldown@1.6.0)(rollup@4.52.5)(vite@8.4.6(@types/node@20.4.2)(esbuild@0.27.2)(sass@1.80.3)(terser@5.51.4)(yaml@2.9.0))(vue@3.5.48(typescript@5.9.3)))(vue@3.5.48(typescript@5.9.3))
       axios: 1.22.0
       dompurify: 3.5.1
       fecha: 4.2.3
       lodash-es: 4.18.1
-      vue: 3.5.47(typescript@5.9.3)
+      vue: 3.5.48(typescript@5.9.3)
 
-  '@kong-ui-public/freeform@0.8.3(5b15463562b1b64286b812d727cc1e9d)':
+  '@kong-ui-public/freeform@0.8.3(e611aa8ffbbeb202486d743b018d4697)':
     dependencies:
-      '@kong-ui-public/forms': 4.36.37(96e6358cddc3c3d6b290869e66ad40ab)
-      '@kong-ui-public/i18n': 2.5.2(vue@3.5.47(typescript@5.9.3))
-      '@kong-ui-public/misc-widgets': 2.7.14(@kong-ui-public/i18n@2.5.2(vue@3.5.47(typescript@5.9.3)))(@kong/icons@1.65.0(vue@3.5.47(typescript@5.9.3)))(@kong/kongponents@9.66.19(vue-router@5.6.1(@vue/compiler-sfc@3.5.47)(esbuild@0.27.2)(pinia@4.1.1(@vue/devtools-api@8.2.1)(typescript@5.9.3)(vue@3.5.47(typescript@5.9.3)))(rolldown@1.6.0)(rollup@4.52.5)(vite@8.4.6(@types/node@20.4.2)(esbuild@0.27.2)(sass@1.80.3)(terser@5.51.4)(yaml@2.9.0))(vue@3.5.47(typescript@5.9.3)))(vue@3.5.47(typescript@5.9.3)))(vue@3.5.47(typescript@5.9.3))
+      '@kong-ui-public/forms': 4.36.37(b7af1866135e0c5a520100ccdead85f2)
+      '@kong-ui-public/i18n': 2.5.2(vue@3.5.48(typescript@5.9.3))
+      '@kong-ui-public/misc-widgets': 2.7.14(@kong-ui-public/i18n@2.5.2(vue@3.5.48(typescript@5.9.3)))(@kong/icons@1.65.0(vue@3.5.48(typescript@5.9.3)))(@kong/kongponents@9.66.19(vue-router@5.6.1(@vue/compiler-sfc@3.5.48)(esbuild@0.27.2)(pinia@4.1.1(@vue/devtools-api@8.2.1)(typescript@5.9.3)(vue@3.5.48(typescript@5.9.3)))(rolldown@1.6.0)(rollup@4.52.5)(vite@8.4.6(@types/node@20.4.2)(esbuild@0.27.2)(sass@1.80.3)(terser@5.51.4)(yaml@2.9.0))(vue@3.5.48(typescript@5.9.3)))(vue@3.5.48(typescript@5.9.3)))(vue@3.5.48(typescript@5.9.3))
       '@kong/design-tokens': 3.6.1
-      '@kong/icons': 1.65.0(vue@3.5.47(typescript@5.9.3))
-      '@kong/kongponents': 9.66.19(vue-router@5.6.1(@vue/compiler-sfc@3.5.47)(esbuild@0.27.2)(pinia@4.1.1(@vue/devtools-api@8.2.1)(typescript@5.9.3)(vue@3.5.47(typescript@5.9.3)))(rolldown@1.6.0)(rollup@4.52.5)(vite@8.4.6(@types/node@20.4.2)(esbuild@0.27.2)(sass@1.80.3)(terser@5.51.4)(yaml@2.9.0))(vue@3.5.47(typescript@5.9.3)))(vue@3.5.47(typescript@5.9.3))
-      '@vueuse/core': 15.1.0(vue@3.5.47(typescript@5.9.3))
+      '@kong/icons': 1.65.0(vue@3.5.48(typescript@5.9.3))
+      '@kong/kongponents': 9.66.19(vue-router@5.6.1(@vue/compiler-sfc@3.5.48)(esbuild@0.27.2)(pinia@4.1.1(@vue/devtools-api@8.2.1)(typescript@5.9.3)(vue@3.5.48(typescript@5.9.3)))(rolldown@1.6.0)(rollup@4.52.5)(vite@8.4.6(@types/node@20.4.2)(esbuild@0.27.2)(sass@1.80.3)(terser@5.51.4)(yaml@2.9.0))(vue@3.5.48(typescript@5.9.3)))(vue@3.5.48(typescript@5.9.3))
+      '@vueuse/core': 15.1.0(vue@3.5.48(typescript@5.9.3))
       compare-versions: 6.1.1
       dompurify: 3.5.1
       lodash-es: 4.18.1
       marked: 18.1.1
-      vue: 3.5.47(typescript@5.9.3)
+      vue: 3.5.48(typescript@5.9.3)
     optionalDependencies:
       '@playwright/test': 1.65.2
 
-  '@kong-ui-public/i18n@2.5.2(vue@3.5.47(typescript@5.9.3))':
+  '@kong-ui-public/i18n@2.5.2(vue@3.5.48(typescript@5.9.3))':
     dependencies:
       '@formatjs/intl': 6.2.1
       flat: 6.0.1
       intl-messageformat: 12.2.1
-      vue: 3.5.47(typescript@5.9.3)
+      vue: 3.5.48(typescript@5.9.3)
 
-  '@kong-ui-public/misc-widgets@2.7.14(@kong-ui-public/i18n@2.5.2(vue@3.5.47(typescript@5.9.3)))(@kong/icons@1.65.0(vue@3.5.47(typescript@5.9.3)))(@kong/kongponents@9.66.19(vue-router@5.6.1(@vue/compiler-sfc@3.5.47)(esbuild@0.27.2)(pinia@4.1.1(@vue/devtools-api@8.2.1)(typescript@5.9.3)(vue@3.5.47(typescript@5.9.3)))(rolldown@1.6.0)(rollup@4.52.5)(vite@8.4.6(@types/node@20.4.2)(esbuild@0.27.2)(sass@1.80.3)(terser@5.51.4)(yaml@2.9.0))(vue@3.5.47(typescript@5.9.3)))(vue@3.5.47(typescript@5.9.3)))(vue@3.5.47(typescript@5.9.3))':
+  '@kong-ui-public/misc-widgets@2.7.14(@kong-ui-public/i18n@2.5.2(vue@3.5.48(typescript@5.9.3)))(@kong/icons@1.65.0(vue@3.5.48(typescript@5.9.3)))(@kong/kongponents@9.66.19(vue-router@5.6.1(@vue/compiler-sfc@3.5.48)(esbuild@0.27.2)(pinia@4.1.1(@vue/devtools-api@8.2.1)(typescript@5.9.3)(vue@3.5.48(typescript@5.9.3)))(rolldown@1.6.0)(rollup@4.52.5)(vite@8.4.6(@types/node@20.4.2)(esbuild@0.27.2)(sass@1.80.3)(terser@5.51.4)(yaml@2.9.0))(vue@3.5.48(typescript@5.9.3)))(vue@3.5.48(typescript@5.9.3)))(vue@3.5.48(typescript@5.9.3))':
     dependencies:
-      '@kong-ui-public/i18n': 2.5.2(vue@3.5.47(typescript@5.9.3))
-      '@kong/icons': 1.65.0(vue@3.5.47(typescript@5.9.3))
-      '@kong/kongponents': 9.66.19(vue-router@5.6.1(@vue/compiler-sfc@3.5.47)(esbuild@0.27.2)(pinia@4.1.1(@vue/devtools-api@8.2.1)(typescript@5.9.3)(vue@3.5.47(typescript@5.9.3)))(rolldown@1.6.0)(rollup@4.52.5)(vite@8.4.6(@types/node@20.4.2)(esbuild@0.27.2)(sass@1.80.3)(terser@5.51.4)(yaml@2.9.0))(vue@3.5.47(typescript@5.9.3)))(vue@3.5.47(typescript@5.9.3))
-      vue: 3.5.47(typescript@5.9.3)
+      '@kong-ui-public/i18n': 2.5.2(vue@3.5.48(typescript@5.9.3))
+      '@kong/icons': 1.65.0(vue@3.5.48(typescript@5.9.3))
+      '@kong/kongponents': 9.66.19(vue-router@5.6.1(@vue/compiler-sfc@3.5.48)(esbuild@0.27.2)(pinia@4.1.1(@vue/devtools-api@8.2.1)(typescript@5.9.3)(vue@3.5.48(typescript@5.9.3)))(rolldown@1.6.0)(rollup@4.52.5)(vite@8.4.6(@types/node@20.4.2)(esbuild@0.27.2)(sass@1.80.3)(terser@5.51.4)(yaml@2.9.0))(vue@3.5.48(typescript@5.9.3)))(vue@3.5.48(typescript@5.9.3))
+      vue: 3.5.48(typescript@5.9.3)
 
-  '@kong-ui-public/monaco-editor@0.28.10(@kong-ui-public/i18n@2.5.2(vue@3.5.47(typescript@5.9.3)))(@kong/icons@1.65.0(vue@3.5.47(typescript@5.9.3)))(@kong/kongponents@9.66.19(vue-router@5.6.1(@vue/compiler-sfc@3.5.47)(esbuild@0.27.2)(pinia@4.1.1(@vue/devtools-api@8.2.1)(typescript@5.9.3)(vue@3.5.47(typescript@5.9.3)))(rolldown@1.6.0)(rollup@4.52.5)(vite@8.4.6(@types/node@20.4.2)(esbuild@0.27.2)(sass@1.80.3)(terser@5.51.4)(yaml@2.9.0))(vue@3.5.47(typescript@5.9.3)))(vue@3.5.47(typescript@5.9.3)))(@shikijs/monaco@4.5.0)(monaco-editor@0.52.2)(shiki@4.8.2)(vue@3.5.47(typescript@5.9.3))(zod@4.1.4)':
+  '@kong-ui-public/monaco-editor@0.28.10(@kong-ui-public/i18n@2.5.2(vue@3.5.48(typescript@5.9.3)))(@kong/icons@1.65.0(vue@3.5.48(typescript@5.9.3)))(@kong/kongponents@9.66.19(vue-router@5.6.1(@vue/compiler-sfc@3.5.48)(esbuild@0.27.2)(pinia@4.1.1(@vue/devtools-api@8.2.1)(typescript@5.9.3)(vue@3.5.48(typescript@5.9.3)))(rolldown@1.6.0)(rollup@4.52.5)(vite@8.4.6(@types/node@20.4.2)(esbuild@0.27.2)(sass@1.80.3)(terser@5.51.4)(yaml@2.9.0))(vue@3.5.48(typescript@5.9.3)))(vue@3.5.48(typescript@5.9.3)))(@shikijs/monaco@4.5.0)(monaco-editor@0.52.2)(shiki@4.8.2)(vue@3.5.48(typescript@5.9.3))(zod@4.1.4)':
     dependencies:
-      '@kong-ui-public/i18n': 2.5.2(vue@3.5.47(typescript@5.9.3))
-      '@kong/icons': 1.65.0(vue@3.5.47(typescript@5.9.3))
-      '@kong/kongponents': 9.66.19(vue-router@5.6.1(@vue/compiler-sfc@3.5.47)(esbuild@0.27.2)(pinia@4.1.1(@vue/devtools-api@8.2.1)(typescript@5.9.3)(vue@3.5.47(typescript@5.9.3)))(rolldown@1.6.0)(rollup@4.52.5)(vite@8.4.6(@types/node@20.4.2)(esbuild@0.27.2)(sass@1.80.3)(terser@5.51.4)(yaml@2.9.0))(vue@3.5.47(typescript@5.9.3)))(vue@3.5.47(typescript@5.9.3))
+      '@kong-ui-public/i18n': 2.5.2(vue@3.5.48(typescript@5.9.3))
+      '@kong/icons': 1.65.0(vue@3.5.48(typescript@5.9.3))
+      '@kong/kongponents': 9.66.19(vue-router@5.6.1(@vue/compiler-sfc@3.5.48)(esbuild@0.27.2)(pinia@4.1.1(@vue/devtools-api@8.2.1)(typescript@5.9.3)(vue@3.5.48(typescript@5.9.3)))(rolldown@1.6.0)(rollup@4.52.5)(vite@8.4.6(@types/node@20.4.2)(esbuild@0.27.2)(sass@1.80.3)(terser@5.51.4)(yaml@2.9.0))(vue@3.5.48(typescript@5.9.3)))(vue@3.5.48(typescript@5.9.3))
       '@shikijs/monaco': 4.5.0
-      '@vueuse/core': 15.1.0(vue@3.5.47(typescript@5.9.3))
+      '@vueuse/core': 15.1.0(vue@3.5.48(typescript@5.9.3))
       monaco-editor: 0.52.2
       shiki: 4.8.2
       shiki-codegen: 4.8.2
-      vue: 3.5.47(typescript@5.9.3)
+      vue: 3.5.48(typescript@5.9.3)
       zod: 4.1.4
 
   '@kong/design-tokens@3.6.1': {}
@@ -4391,29 +4397,29 @@ snapshots:
     optionalDependencies:
       vue-eslint-parser: 10.2.0(eslint@9.9.1)
 
-  '@kong/icons@1.65.0(vue@3.5.47(typescript@5.9.3))':
+  '@kong/icons@1.65.0(vue@3.5.48(typescript@5.9.3))':
     dependencies:
-      vue: 3.5.47(typescript@5.9.3)
+      vue: 3.5.48(typescript@5.9.3)
 
-  '@kong/kongponents@9.66.19(vue-router@5.6.1(@vue/compiler-sfc@3.5.47)(esbuild@0.27.2)(pinia@4.1.1(@vue/devtools-api@8.2.1)(typescript@5.9.3)(vue@3.5.47(typescript@5.9.3)))(rolldown@1.6.0)(rollup@4.52.5)(vite@8.4.6(@types/node@20.4.2)(esbuild@0.27.2)(sass@1.80.3)(terser@5.51.4)(yaml@2.9.0))(vue@3.5.47(typescript@5.9.3)))(vue@3.5.47(typescript@5.9.3))':
+  '@kong/kongponents@9.66.19(vue-router@5.6.1(@vue/compiler-sfc@3.5.48)(esbuild@0.27.2)(pinia@4.1.1(@vue/devtools-api@8.2.1)(typescript@5.9.3)(vue@3.5.48(typescript@5.9.3)))(rolldown@1.6.0)(rollup@4.52.5)(vite@8.4.6(@types/node@20.4.2)(esbuild@0.27.2)(sass@1.80.3)(terser@5.51.4)(yaml@2.9.0))(vue@3.5.48(typescript@5.9.3)))(vue@3.5.48(typescript@5.9.3))':
     dependencies:
-      '@floating-ui/vue': 1.1.11(vue@3.5.47(typescript@5.9.3))
-      '@kong/icons': 1.65.0(vue@3.5.47(typescript@5.9.3))
+      '@floating-ui/vue': 1.1.11(vue@3.5.48(typescript@5.9.3))
+      '@kong/icons': 1.65.0(vue@3.5.48(typescript@5.9.3))
       '@popperjs/core': 2.11.8
       date-fns: 2.30.0
       date-fns-tz: 2.0.1(date-fns@2.30.0)
       focus-trap: 7.8.0
-      focus-trap-vue: 4.1.0(focus-trap@7.8.0)(vue@3.5.47(typescript@5.9.3))
+      focus-trap-vue: 4.1.0(focus-trap@7.8.0)(vue@3.5.48(typescript@5.9.3))
       lodash-es: 4.18.1
       nanoid: 5.1.16
       sortablejs: 1.15.7
-      swrv: 1.3.0(vue@3.5.47(typescript@5.9.3))
-      v-calendar: 3.1.2(@popperjs/core@2.11.8)(vue@3.5.47(typescript@5.9.3))
-      virtua: 0.53.6(vue@3.5.47(typescript@5.9.3))
-      vue: 3.5.47(typescript@5.9.3)
-      vue-clamp: 1.7.2(vue@3.5.47(typescript@5.9.3))
-      vue-draggable-next: 2.3.0(sortablejs@1.15.7)(vue@3.5.47(typescript@5.9.3))
-      vue-router: 5.6.1(@vue/compiler-sfc@3.5.47)(esbuild@0.27.2)(pinia@4.1.1(@vue/devtools-api@8.2.1)(typescript@5.9.3)(vue@3.5.47(typescript@5.9.3)))(rolldown@1.6.0)(rollup@4.52.5)(vite@8.4.6(@types/node@20.4.2)(esbuild@0.27.2)(sass@1.80.3)(terser@5.51.4)(yaml@2.9.0))(vue@3.5.47(typescript@5.9.3))
+      swrv: 1.3.0(vue@3.5.48(typescript@5.9.3))
+      v-calendar: 3.1.2(@popperjs/core@2.11.8)(vue@3.5.48(typescript@5.9.3))
+      virtua: 0.53.6(vue@3.5.48(typescript@5.9.3))
+      vue: 3.5.48(typescript@5.9.3)
+      vue-clamp: 1.7.2(vue@3.5.48(typescript@5.9.3))
+      vue-draggable-next: 2.3.0(sortablejs@1.15.7)(vue@3.5.48(typescript@5.9.3))
+      vue-router: 5.6.1(@vue/compiler-sfc@3.5.48)(esbuild@0.27.2)(pinia@4.1.1(@vue/devtools-api@8.2.1)(typescript@5.9.3)(vue@3.5.48(typescript@5.9.3)))(rolldown@1.6.0)(rollup@4.52.5)(vite@8.4.6(@types/node@20.4.2)(esbuild@0.27.2)(sass@1.80.3)(terser@5.51.4)(yaml@2.9.0))(vue@3.5.48(typescript@5.9.3))
     transitivePeerDependencies:
       - '@angular/common'
       - '@angular/core'
@@ -4946,11 +4952,11 @@ snapshots:
 
   '@ungap/structured-clone@1.3.0': {}
 
-  '@vitejs/plugin-vue@6.0.11(vite@8.4.6(@types/node@20.4.2)(esbuild@0.27.2)(sass@1.80.3)(terser@5.51.4)(yaml@2.9.0))(vue@3.5.47(typescript@5.9.3))':
+  '@vitejs/plugin-vue@6.0.11(vite@8.4.6(@types/node@20.4.2)(esbuild@0.27.2)(sass@1.80.3)(terser@5.51.4)(yaml@2.9.0))(vue@3.5.48(typescript@5.9.3))':
     dependencies:
       '@rolldown/pluginutils': 1.0.1
       vite: 8.4.6(@types/node@20.4.2)(esbuild@0.27.2)(sass@1.80.3)(terser@5.51.4)(yaml@2.9.0)
-      vue: 3.5.47(typescript@5.9.3)
+      vue: 3.5.48(typescript@5.9.3)
 
   '@volar/language-core@2.4.30':
     dependencies:
@@ -4976,28 +4982,28 @@ snapshots:
     optionalDependencies:
       typescript: 5.9.3
 
-  '@vue-flow/background@1.3.2(@vue-flow/core@1.48.1(vue@3.5.47(typescript@5.9.3)))(vue@3.5.47(typescript@5.9.3))':
+  '@vue-flow/background@1.3.2(@vue-flow/core@1.48.1(vue@3.5.48(typescript@5.9.3)))(vue@3.5.48(typescript@5.9.3))':
     dependencies:
-      '@vue-flow/core': 1.48.1(vue@3.5.47(typescript@5.9.3))
-      vue: 3.5.47(typescript@5.9.3)
+      '@vue-flow/core': 1.48.1(vue@3.5.48(typescript@5.9.3))
+      vue: 3.5.48(typescript@5.9.3)
 
-  '@vue-flow/controls@1.1.3(@vue-flow/core@1.48.1(vue@3.5.47(typescript@5.9.3)))(vue@3.5.47(typescript@5.9.3))':
+  '@vue-flow/controls@1.1.3(@vue-flow/core@1.48.1(vue@3.5.48(typescript@5.9.3)))(vue@3.5.48(typescript@5.9.3))':
     dependencies:
-      '@vue-flow/core': 1.48.1(vue@3.5.47(typescript@5.9.3))
-      vue: 3.5.47(typescript@5.9.3)
+      '@vue-flow/core': 1.48.1(vue@3.5.48(typescript@5.9.3))
+      vue: 3.5.48(typescript@5.9.3)
 
-  '@vue-flow/core@1.48.1(vue@3.5.47(typescript@5.9.3))':
+  '@vue-flow/core@1.48.1(vue@3.5.48(typescript@5.9.3))':
     dependencies:
-      '@vueuse/core': 10.11.1(vue@3.5.47(typescript@5.9.3))
+      '@vueuse/core': 10.11.1(vue@3.5.48(typescript@5.9.3))
       d3-drag: 3.0.0
       d3-interpolate: 3.0.1
       d3-selection: 3.0.0
       d3-zoom: 3.0.0
-      vue: 3.5.47(typescript@5.9.3)
+      vue: 3.5.48(typescript@5.9.3)
     transitivePeerDependencies:
       - '@vue/composition-api'
 
-  '@vue-macros/common@3.1.4(vue@3.5.47(typescript@5.9.3))':
+  '@vue-macros/common@3.1.4(vue@3.5.48(typescript@5.9.3))':
     dependencies:
       '@vue/compiler-sfc': 3.5.47
       ast-kit: 2.2.0
@@ -5005,15 +5011,7 @@ snapshots:
       magic-string-ast: 1.0.3
       unplugin-utils: 0.3.2
     optionalDependencies:
-      vue: 3.5.47(typescript@5.9.3)
-
-  '@vue/compiler-core@3.5.44':
-    dependencies:
-      '@babel/parser': 7.29.13
-      '@vue/shared': 3.5.44
-      entities: 7.0.1
-      estree-walker: 2.0.2
-      source-map-js: 1.3.0
+      vue: 3.5.48(typescript@5.9.3)
 
   '@vue/compiler-core@3.5.47':
     dependencies:
@@ -5023,15 +5021,23 @@ snapshots:
       estree-walker: 2.0.2
       source-map-js: 1.3.0
 
-  '@vue/compiler-dom@3.5.44':
+  '@vue/compiler-core@3.5.48':
     dependencies:
-      '@vue/compiler-core': 3.5.44
-      '@vue/shared': 3.5.44
+      '@babel/parser': 7.29.13
+      '@vue/shared': 3.5.48
+      entities: 7.0.1
+      estree-walker: 2.0.2
+      source-map-js: 1.3.0
 
   '@vue/compiler-dom@3.5.47':
     dependencies:
       '@vue/compiler-core': 3.5.47
       '@vue/shared': 3.5.47
+
+  '@vue/compiler-dom@3.5.48':
+    dependencies:
+      '@vue/compiler-core': 3.5.48
+      '@vue/shared': 3.5.48
 
   '@vue/compiler-sfc@3.5.47':
     dependencies:
@@ -5045,10 +5051,27 @@ snapshots:
       postcss: 8.5.32
       source-map-js: 1.3.0
 
+  '@vue/compiler-sfc@3.5.48':
+    dependencies:
+      '@babel/parser': 7.29.13
+      '@vue/compiler-core': 3.5.48
+      '@vue/compiler-dom': 3.5.48
+      '@vue/compiler-ssr': 3.5.48
+      '@vue/shared': 3.5.48
+      estree-walker: 2.0.2
+      magic-string: 0.30.21
+      postcss: 8.5.35
+      source-map-js: 1.3.0
+
   '@vue/compiler-ssr@3.5.47':
     dependencies:
       '@vue/compiler-dom': 3.5.47
       '@vue/shared': 3.5.47
+
+  '@vue/compiler-ssr@3.5.48':
+    dependencies:
+      '@vue/compiler-dom': 3.5.48
+      '@vue/shared': 3.5.48
 
   '@vue/devtools-api@8.2.1':
     dependencies:
@@ -5066,73 +5089,73 @@ snapshots:
   '@vue/language-core@3.3.14':
     dependencies:
       '@volar/language-core': 2.4.30
-      '@vue/compiler-dom': 3.5.44
-      '@vue/shared': 3.5.44
+      '@vue/compiler-dom': 3.5.47
+      '@vue/shared': 3.5.47
       alien-signals: 3.2.1
       muggle-string: 0.4.1
       path-browserify: 1.0.1
       picomatch: 4.0.7
 
-  '@vue/reactivity@3.5.47':
+  '@vue/reactivity@3.5.48':
     dependencies:
-      '@vue/shared': 3.5.47
+      '@vue/shared': 3.5.48
 
-  '@vue/runtime-core@3.5.47':
+  '@vue/runtime-core@3.5.48':
     dependencies:
-      '@vue/reactivity': 3.5.47
-      '@vue/shared': 3.5.47
+      '@vue/reactivity': 3.5.48
+      '@vue/shared': 3.5.48
 
-  '@vue/runtime-dom@3.5.47':
+  '@vue/runtime-dom@3.5.48':
     dependencies:
-      '@vue/reactivity': 3.5.47
-      '@vue/runtime-core': 3.5.47
-      '@vue/shared': 3.5.47
+      '@vue/reactivity': 3.5.48
+      '@vue/runtime-core': 3.5.48
+      '@vue/shared': 3.5.48
       csstype: 3.2.4
 
-  '@vue/server-renderer@3.5.47':
+  '@vue/server-renderer@3.5.48':
     dependencies:
-      '@vue/compiler-ssr': 3.5.47
-      '@vue/runtime-dom': 3.5.47
-      '@vue/shared': 3.5.47
-
-  '@vue/shared@3.5.44': {}
+      '@vue/compiler-ssr': 3.5.48
+      '@vue/runtime-dom': 3.5.48
+      '@vue/shared': 3.5.48
 
   '@vue/shared@3.5.47': {}
 
-  '@vue/tsconfig@0.9.1(typescript@5.9.3)(vue@3.5.47(typescript@5.9.3))':
+  '@vue/shared@3.5.48': {}
+
+  '@vue/tsconfig@0.9.1(typescript@5.9.3)(vue@3.5.48(typescript@5.9.3))':
     optionalDependencies:
       typescript: 5.9.3
-      vue: 3.5.47(typescript@5.9.3)
+      vue: 3.5.48(typescript@5.9.3)
 
-  '@vueuse/core@10.11.1(vue@3.5.47(typescript@5.9.3))':
+  '@vueuse/core@10.11.1(vue@3.5.48(typescript@5.9.3))':
     dependencies:
       '@types/web-bluetooth': 0.0.20
       '@vueuse/metadata': 10.11.1
-      '@vueuse/shared': 10.11.1(vue@3.5.47(typescript@5.9.3))
-      vue-demi: 0.14.10(vue@3.5.47(typescript@5.9.3))
+      '@vueuse/shared': 10.11.1(vue@3.5.48(typescript@5.9.3))
+      vue-demi: 0.14.10(vue@3.5.48(typescript@5.9.3))
     transitivePeerDependencies:
       - '@vue/composition-api'
       - vue
 
-  '@vueuse/core@13.5.0(vue@3.5.47(typescript@5.9.3))':
+  '@vueuse/core@13.5.0(vue@3.5.48(typescript@5.9.3))':
     dependencies:
       '@types/web-bluetooth': 0.0.21
       '@vueuse/metadata': 13.5.0
-      '@vueuse/shared': 13.5.0(vue@3.5.47(typescript@5.9.3))
-      vue: 3.5.47(typescript@5.9.3)
+      '@vueuse/shared': 13.5.0(vue@3.5.48(typescript@5.9.3))
+      vue: 3.5.48(typescript@5.9.3)
 
-  '@vueuse/core@15.1.0(vue@3.5.47(typescript@5.9.3))':
+  '@vueuse/core@15.1.0(vue@3.5.48(typescript@5.9.3))':
     dependencies:
       '@types/web-bluetooth': 0.0.22
       '@vueuse/metadata': 15.1.0
-      '@vueuse/shared': 15.1.0(vue@3.5.47(typescript@5.9.3))
-      vue: 3.5.47(typescript@5.9.3)
+      '@vueuse/shared': 15.1.0(vue@3.5.48(typescript@5.9.3))
+      vue: 3.5.48(typescript@5.9.3)
 
-  '@vueuse/integrations@13.5.0(axios@1.22.0)(focus-trap@7.8.0)(sortablejs@1.15.7)(vue@3.5.47(typescript@5.9.3))':
+  '@vueuse/integrations@13.5.0(axios@1.22.0)(focus-trap@7.8.0)(sortablejs@1.15.7)(vue@3.5.48(typescript@5.9.3))':
     dependencies:
-      '@vueuse/core': 13.5.0(vue@3.5.47(typescript@5.9.3))
-      '@vueuse/shared': 13.5.0(vue@3.5.47(typescript@5.9.3))
-      vue: 3.5.47(typescript@5.9.3)
+      '@vueuse/core': 13.5.0(vue@3.5.48(typescript@5.9.3))
+      '@vueuse/shared': 13.5.0(vue@3.5.48(typescript@5.9.3))
+      vue: 3.5.48(typescript@5.9.3)
     optionalDependencies:
       axios: 1.22.0
       focus-trap: 7.8.0
@@ -5144,20 +5167,20 @@ snapshots:
 
   '@vueuse/metadata@15.1.0': {}
 
-  '@vueuse/shared@10.11.1(vue@3.5.47(typescript@5.9.3))':
+  '@vueuse/shared@10.11.1(vue@3.5.48(typescript@5.9.3))':
     dependencies:
-      vue-demi: 0.14.10(vue@3.5.47(typescript@5.9.3))
+      vue-demi: 0.14.10(vue@3.5.48(typescript@5.9.3))
     transitivePeerDependencies:
       - '@vue/composition-api'
       - vue
 
-  '@vueuse/shared@13.5.0(vue@3.5.47(typescript@5.9.3))':
+  '@vueuse/shared@13.5.0(vue@3.5.48(typescript@5.9.3))':
     dependencies:
-      vue: 3.5.47(typescript@5.9.3)
+      vue: 3.5.48(typescript@5.9.3)
 
-  '@vueuse/shared@15.1.0(vue@3.5.47(typescript@5.9.3))':
+  '@vueuse/shared@15.1.0(vue@3.5.48(typescript@5.9.3))':
     dependencies:
-      vue: 3.5.47(typescript@5.9.3)
+      vue: 3.5.48(typescript@5.9.3)
 
   acorn-jsx@5.3.2(acorn@8.12.0):
     dependencies:
@@ -5950,15 +5973,15 @@ snapshots:
 
   flatted@3.4.2: {}
 
-  focus-trap-vue@4.1.0(focus-trap@7.8.0)(vue@3.5.47(typescript@5.9.3)):
+  focus-trap-vue@4.1.0(focus-trap@7.8.0)(vue@3.5.48(typescript@5.9.3)):
     dependencies:
       focus-trap: 7.8.0
-      vue: 3.5.47(typescript@5.9.3)
+      vue: 3.5.48(typescript@5.9.3)
 
-  focus-trap-vue@4.1.0(focus-trap@8.2.6)(vue@3.5.47(typescript@5.9.3)):
+  focus-trap-vue@4.1.0(focus-trap@8.2.6)(vue@3.5.48(typescript@5.9.3)):
     dependencies:
       focus-trap: 8.2.6
-      vue: 3.5.47(typescript@5.9.3)
+      vue: 3.5.48(typescript@5.9.3)
 
   focus-trap@7.8.0:
     dependencies:
@@ -6580,11 +6603,11 @@ snapshots:
 
   pidtree@0.6.0: {}
 
-  pinia@4.1.1(@vue/devtools-api@8.2.1)(typescript@5.9.3)(vue@3.5.47(typescript@5.9.3)):
+  pinia@4.1.1(@vue/devtools-api@8.2.1)(typescript@5.9.3)(vue@3.5.48(typescript@5.9.3)):
     dependencies:
       '@vue/devtools-api': 8.2.1
       nostics: 1.4.0
-      vue: 3.5.47(typescript@5.9.3)
+      vue: 3.5.48(typescript@5.9.3)
     optionalDependencies:
       typescript: 5.9.3
 
@@ -6610,16 +6633,16 @@ snapshots:
     dependencies:
       htmlparser2: 8.0.2
       js-tokens: 9.0.1
-      postcss: 8.5.32
-      postcss-safe-parser: 6.0.0(postcss@8.5.32)
+      postcss: 8.5.35
+      postcss-safe-parser: 6.0.0(postcss@8.5.35)
 
   postcss-media-query-parser@0.2.3: {}
 
   postcss-resolve-nested-selector@0.1.6: {}
 
-  postcss-safe-parser@6.0.0(postcss@8.5.32):
+  postcss-safe-parser@6.0.0(postcss@8.5.35):
     dependencies:
-      postcss: 8.5.32
+      postcss: 8.5.35
 
   postcss-safe-parser@7.0.0(postcss@8.5.26):
     dependencies:
@@ -6974,9 +6997,9 @@ snapshots:
 
   svg-tags@1.0.0: {}
 
-  swrv@1.3.0(vue@3.5.47(typescript@5.9.3)):
+  swrv@1.3.0(vue@3.5.48(typescript@5.9.3)):
     dependencies:
-      vue: 3.5.47(typescript@5.9.3)
+      vue: 3.5.48(typescript@5.9.3)
 
   synckit@0.11.11:
     dependencies:
@@ -7110,7 +7133,7 @@ snapshots:
 
   uuid@14.0.3: {}
 
-  v-calendar@3.1.2(@popperjs/core@2.11.8)(vue@3.5.47(typescript@5.9.3)):
+  v-calendar@3.1.2(@popperjs/core@2.11.8)(vue@3.5.48(typescript@5.9.3)):
     dependencies:
       '@popperjs/core': 2.11.8
       '@types/lodash': 4.17.21
@@ -7118,8 +7141,8 @@ snapshots:
       date-fns: 2.30.0
       date-fns-tz: 2.0.1(date-fns@2.30.0)
       lodash: 4.18.1
-      vue: 3.5.47(typescript@5.9.3)
-      vue-screen-utils: 1.0.0-beta.13(vue@3.5.47(typescript@5.9.3))
+      vue: 3.5.48(typescript@5.9.3)
+      vue-screen-utils: 1.0.0-beta.13(vue@3.5.48(typescript@5.9.3))
 
   vfile-message@4.0.3:
     dependencies:
@@ -7131,9 +7154,9 @@ snapshots:
       '@types/unist': 3.0.3
       vfile-message: 4.0.3
 
-  virtua@0.53.6(vue@3.5.47(typescript@5.9.3)):
+  virtua@0.53.6(vue@3.5.48(typescript@5.9.3)):
     optionalDependencies:
-      vue: 3.5.47(typescript@5.9.3)
+      vue: 3.5.48(typescript@5.9.3)
 
   vite-plugin-html@3.2.2(vite@8.4.6(@types/node@20.4.2)(esbuild@0.27.2)(sass@1.80.3)(terser@5.51.4)(yaml@2.9.0)):
     dependencies:
@@ -7180,19 +7203,19 @@ snapshots:
 
   vscode-uri@3.0.8: {}
 
-  vue-clamp@1.7.2(vue@3.5.47(typescript@5.9.3)):
+  vue-clamp@1.7.2(vue@3.5.48(typescript@5.9.3)):
     dependencies:
       '@chenglou/pretext': 0.0.9
-      vue: 3.5.47(typescript@5.9.3)
+      vue: 3.5.48(typescript@5.9.3)
 
-  vue-demi@0.14.10(vue@3.5.47(typescript@5.9.3)):
+  vue-demi@0.14.10(vue@3.5.48(typescript@5.9.3)):
     dependencies:
-      vue: 3.5.47(typescript@5.9.3)
+      vue: 3.5.48(typescript@5.9.3)
 
-  vue-draggable-next@2.3.0(sortablejs@1.15.7)(vue@3.5.47(typescript@5.9.3)):
+  vue-draggable-next@2.3.0(sortablejs@1.15.7)(vue@3.5.48(typescript@5.9.3)):
     dependencies:
       sortablejs: 1.15.7
-      vue: 3.5.47(typescript@5.9.3)
+      vue: 3.5.48(typescript@5.9.3)
 
   vue-eslint-parser@10.2.0(eslint@9.9.1):
     dependencies:
@@ -7219,9 +7242,9 @@ snapshots:
     transitivePeerDependencies:
       - supports-color
 
-  vue-router@5.6.1(@vue/compiler-sfc@3.5.47)(esbuild@0.27.2)(pinia@4.1.1(@vue/devtools-api@8.2.1)(typescript@5.9.3)(vue@3.5.47(typescript@5.9.3)))(rolldown@1.6.0)(rollup@4.52.5)(vite@8.4.6(@types/node@20.4.2)(esbuild@0.27.2)(sass@1.80.3)(terser@5.51.4)(yaml@2.9.0))(vue@3.5.47(typescript@5.9.3)):
+  vue-router@5.6.1(@vue/compiler-sfc@3.5.48)(esbuild@0.27.2)(pinia@4.1.1(@vue/devtools-api@8.2.1)(typescript@5.9.3)(vue@3.5.48(typescript@5.9.3)))(rolldown@1.6.0)(rollup@4.52.5)(vite@8.4.6(@types/node@20.4.2)(esbuild@0.27.2)(sass@1.80.3)(terser@5.51.4)(yaml@2.9.0))(vue@3.5.48(typescript@5.9.3)):
     dependencies:
-      '@vue-macros/common': 3.1.4(vue@3.5.47(typescript@5.9.3))
+      '@vue-macros/common': 3.1.4(vue@3.5.48(typescript@5.9.3))
       '@vue/devtools-api': 8.2.1
       ast-walker-scope: 0.10.0
       chokidar: 6.0.0
@@ -7237,10 +7260,10 @@ snapshots:
       tinyglobby: 0.2.17
       unplugin: 3.7.0(esbuild@0.27.2)(rolldown@1.6.0)(rollup@4.52.5)(vite@8.4.6(@types/node@20.4.2)(esbuild@0.27.2)(sass@1.80.3)(terser@5.51.4)(yaml@2.9.0))
       unplugin-utils: 0.3.2
-      vue: 3.5.47(typescript@5.9.3)
+      vue: 3.5.48(typescript@5.9.3)
     optionalDependencies:
-      '@vue/compiler-sfc': 3.5.47
-      pinia: 4.1.1(@vue/devtools-api@8.2.1)(typescript@5.9.3)(vue@3.5.47(typescript@5.9.3))
+      '@vue/compiler-sfc': 3.5.48
+      pinia: 4.1.1(@vue/devtools-api@8.2.1)(typescript@5.9.3)(vue@3.5.48(typescript@5.9.3))
       vite: 8.4.6(@types/node@20.4.2)(esbuild@0.27.2)(sass@1.80.3)(terser@5.51.4)(yaml@2.9.0)
     transitivePeerDependencies:
       - '@farmfe/core'
@@ -7253,9 +7276,9 @@ snapshots:
       - unloader
       - webpack
 
-  vue-screen-utils@1.0.0-beta.13(vue@3.5.47(typescript@5.9.3)):
+  vue-screen-utils@1.0.0-beta.13(vue@3.5.48(typescript@5.9.3)):
     dependencies:
-      vue: 3.5.47(typescript@5.9.3)
+      vue: 3.5.48(typescript@5.9.3)
 
   vue-tsc@3.3.14(typescript@5.9.3):
     dependencies:
@@ -7263,13 +7286,13 @@ snapshots:
       '@vue/language-core': 3.3.14
       typescript: 5.9.3
 
-  vue@3.5.47(typescript@5.9.3):
+  vue@3.5.48(typescript@5.9.3):
     dependencies:
-      '@vue/compiler-dom': 3.5.47
-      '@vue/compiler-sfc': 3.5.47
-      '@vue/runtime-dom': 3.5.47
-      '@vue/server-renderer': 3.5.47
-      '@vue/shared': 3.5.47
+      '@vue/compiler-dom': 3.5.48
+      '@vue/compiler-sfc': 3.5.48
+      '@vue/runtime-dom': 3.5.48
+      '@vue/server-renderer': 3.5.48
+      '@vue/shared': 3.5.48
     optionalDependencies:
       typescript: 5.9.3
 
